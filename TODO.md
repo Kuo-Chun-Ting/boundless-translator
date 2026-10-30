@@ -1,5 +1,11 @@
 # TODO
 
+- [ ] 上架後每月查看 [App Store Connect Analytics](https://appstoreconnect.apple.com/analytics) 的各地區下載、免費試用、付費訂閱與收入，決定優先補哪些語言的商品介紹、圖片文案及訂閱方案名稱與說明。先以繁中、簡中、英文上架；評估時分開看試用與實際付費，也留意下載多但付費少的地區。商店地區不等於使用語言，不只依既有付費人數決定。
+
+- [ ] 建立多語言文案同步流程：在專案維護各語言文字，手動執行腳本批次更新 App Store 商品介紹與訂閱方案名稱、說明，省去逐頁填寫。商品頁採 fastlane，訂閱文字使用 Apple 官方 API；同步後讀回核對，再由使用者到後台目視檢查並手動送審。腳本不自動送審或發布；更新仍須遵守各欄位的可編輯狀態與審查要求。
+
+- [x] 清除誤從垃圾桶還原的 53 個舊檔：重複 VS Code 設定、舊圖示與截圖、未採用的教學程式及測試、效能日誌。已核對引用；正式程式、素材與製作腳本未變，保留 `.vscode/launch.json`。未執行 App 測試、未產生 DMG。
+
 - [x] 補上三個訂閱畫面 Component 情境：未訂閱的方案與購買／恢復操作、已訂閱資訊與管理連結、同一視窗內雙向切換訂閱狀態。使用 Stub／Mock，不依賴 Apple 購買服務；SubscriptionView 只增加商品內容注入接點，正式入口仍使用原本商品畫面。既有多語系排版改共用正式 View，移除測試重複組裝的狀態分支。完整 Unit 246 項、Component 210 項通過；未新增 GUI／E2E／StoreKit 案例，未產生 DMG。
 
 - [x] 定位並修正 Xcode 27.1 下 GUI 縮放測試失敗：原 `press(forDuration:thenDragTo:)` 無法讓視窗改變大小；更換邊界落點仍失敗。同座標改用滑鼠 API `click(forDuration:thenDragTo:)` 後，寬高、內容及提示卡斷言全數通過。已統一兩份 GUI 測試共三處呼叫，完整 GUI 15 案通過（本機提示 4 案、截圖互動 11 案），結果在 `Build/GUI/Results.PgRJTQ/`。未改正式程式、未重跑其他驗證層、未產生 DMG；StoreKit 維持既有停用。
