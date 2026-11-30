@@ -195,6 +195,16 @@ These directories belong to one executable target, not separate Swift packages. 
 - Provide localized product metadata, screenshots, support contact information, age rating, review notes, and instructions for testing the shortcut, screenshot flow, and subscription.
 - Validate the complete permission, translation, screenshot, trial, purchase, expiration, and restore flows with an App Store-signed TestFlight build before submission.
 
+## Support Website
+
+- `docs/` is a Jekyll site with Home, Support and Privacy pages in English, Traditional Chinese and Simplified Chinese. Shared labels live in `docs/_data/home.yml`; page text lives in each language's Markdown.
+- Match the App Store images: pale blue-white background, a faint sky-blue diagonal light at the edge, bold navy headings with tight tracking, slate-blue secondary text. A header button switches light and dark; the default follows the system and a manual choice is remembered in the browser. Dark mode uses a soft gray navy. The download button is bright brand blue. No gradient text, heavy shadows or decorative motion.
+- Keep text short. Each page leads with what the visitor needs, and details stay one click away.
+- Home: App name, one-line value statement and Mac App Store link, then Selected Text Translation and Screenshot Translation stacked, each a title, one sentence and a full-width video. Footer links Support, Privacy and the support email.
+- Support: one-line requirements; the first-time setup video with three steps whose timestamps seek the video; a shortcut table; questions about languages, dictionaries, recognition, subscription and contact in collapsible answers.
+- Privacy: four short key points first, then the complete policy in concise wording. Shortening must not remove any disclosure the App Store privacy-policy URL relies on.
+- Approaches considered: restyling only kept every word and still read as text-heavy; restyling with concise rewrites in all three languages was chosen.
+
 ## Build and Release
 
 - `BoundlessTranslator.xcodeproj` owns the macOS App target, resource membership, build configurations, signing inputs, and archives. `Configurations/BoundlessTranslator.xcconfig` provides the App Store identity and the distinct DMGRelease identity, while allowing the E2E build to override that identity without renaming dependency targets. Installed App names and bundle identifiers distinguish the editions; shared UI wording keeps the production brand. `DMGRelease` builds the subscription-free Developer ID edition for the DMG Test and E2E editions; `AppStoreRelease` enables `SUBSCRIPTION_REQUIRED` and builds the App Store edition. `Package.swift` remains the source of SwiftPM unit and component tests.

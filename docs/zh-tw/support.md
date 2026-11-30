@@ -2,14 +2,10 @@
 layout: page
 kind: support
 title: 支援
+lead: 需要 Apple 晶片（M1 或更新）與 macOS 15 或更新版本。Mac App Store 版的翻譯功能需要年訂閱。
 lang: zh-TW
 permalink: /zh-tw/support/
 ---
-
-## 使用前須知
-
-- 需要 Apple 晶片（M1 或更新）及 macOS 15 或更新版本，不支援 Intel Mac。
-- Mac App Store 版本的翻譯功能需要年訂閱，價格與試用資格以購買畫面為準。若出現訂閱畫面，先完成購買或恢復購買。
 
 ## 首次設定
 
@@ -42,53 +38,65 @@ permalink: /zh-tw/support/
 </div>
 </div>
 
-### 語言下載與辭典設定
+## 快捷鍵與操作
 
-- 第一次使用某個語言時，macOS 可能會提示下載翻譯資料。請連上網路，等下載完成後再翻譯。
-  - 也可到「系統設定」→「一般」→「語言與地區」→「翻譯語言」管理下載。參考 [Apple 的語言下載說明](https://support.apple.com/zh-tw/guide/mac-help/mchldd8b3c15/mac)。
-- 如果找不到需要的辭典，打開 Mac 的「辭典」App，在「辭典」→「設定」勾選需要的辭典。下載完成後，回到 Boundless Translator 查字。
-  - 參考 [Apple 辭典使用手冊](https://support.apple.com/zh-tw/guide/dictionary/dic34880/mac)。
+| 功能 | 操作 |
+| --- | --- |
+| 選字翻譯 | 選取文字，按 `⌘ ⇧ 1` |
+| 截圖翻譯 | 按 `⌘ ⇧ 2` 框選畫面，滑鼠停在單字上或選取文字 |
+| 查字典 | 在原文選取字詞，點書本圖示 |
+| 朗讀 | 點原文或譯文旁的喇叭按鈕 |
 
-## 使用方式
-
-以下為預設快捷鍵，可在「偏好設定」更改；點「?」可查看操作說明。
-
-- 在其他 App 選字，按 Command-Shift-1 翻譯。
-- 無法直接選字時，按 Command-Shift-2 框選畫面。
-  - 滑鼠停在截圖中的單字上，或選取一段文字，即可查看翻譯。
-- 在翻譯視窗的原文中選取單字或詞語，點書本圖示查字典。
-- 點朗讀按鈕可朗讀原文或譯文。截圖翻譯卡片也提供查字典與朗讀原文的按鈕。
+快捷鍵可在「偏好設定」更改，點「?」可查看操作說明。
 
 ## 常見問題
 
-- 圖片辨識很久：
-  - macOS 可能需要先編譯辨識模型，讓模型能在這台 Mac 上執行。辨識會用到數個模型，之後用到尚未編譯的模型時，也可能需要等待。
-  - 出現「正在準備辨識模型…」時，請等提示消失後再操作。
-- 自動偵測無法判斷原文語言：
-  - [Apple 翻譯功能](https://developer.apple.com/documentation/translation/translationsession/configuration/source)會根據原文判斷語言；無法確定時，會請你手動選擇。
-  - 若反覆出現提示，將「翻譯來源」從「自動偵測」改成原文的語言。
-- 「偏好設定」與翻譯視窗的語言設定：偏好設定會儲存新視窗使用的預設語言；在翻譯視窗內切換語言，只影響目前視窗，不會更改預設值。
+<details markdown="1">
+<summary markdown="span">第一次翻譯某個語言時，要求下載資料</summary>
 
-## 支援語言
+請連上網路，等下載完成後再翻譯。也可以到「系統設定」→「一般」→「語言與地區」→「翻譯語言」管理下載，見 [Apple 說明](https://support.apple.com/zh-tw/guide/mac-help/mchldd8b3c15/mac)。
+</details>
 
-Boundless Translator 使用 macOS 內建的翻譯與文字辨識功能，可用的語言會隨 macOS 版本而不同。
+<details markdown="1">
+<summary markdown="span">找不到需要的辭典</summary>
 
-- **選字翻譯**：支援 macOS 可以翻譯的語言，見 [Apple 翻譯語言清單](https://www.apple.com/macos/feature-availability/#translate-system-wide-translation)。
-  - 若 macOS 提示下載語言資料，請依照[首次設定](#首次設定)完成下載。
-  - 有些語言需要 Apple Intelligence。到「系統設定」→「Apple Intelligence 與 Siri」啟用，並等模型下載完成。使用條件見 [Apple 說明](https://support.apple.com/zh-tw/121115)。
-- **截圖翻譯**：圖片裡的原文必須是 macOS 能辨識、也能翻譯的語言，翻譯目標跟選字翻譯一樣。
-  - 「翻譯來源」指定的語言（不是自動偵測）不支援文字辨識時，截圖視窗會顯示提示。
-- **App 介面**：目前支援所有 macOS 系統語言，見 [Apple 系統語言清單](https://www.apple.com/macos/feature-availability/#system-language)。預設跟隨 macOS，可在「偏好設定」→「介面語言」切換。
+打開 Mac 的「辭典」App，在「辭典」→「設定」勾選需要的辭典，下載完成後回到 Boundless Translator 查字。見 [Apple 辭典使用手冊](https://support.apple.com/zh-tw/guide/dictionary/dic34880/mac)。
+</details>
 
-安裝 App 後，「偏好設定」的「翻譯來源」與「翻譯目標」選單會列出這台 Mac 目前能選的語言。
+<details markdown="1">
+<summary markdown="span">截圖辨識要等很久</summary>
 
-## 訂閱管理
+macOS 需要先在這台 Mac 上準備辨識模型。辨識會用到數個模型，第一次用到某個模型時都可能需要等待。看到「正在準備辨識模型…」時，等提示消失再操作。
+</details>
 
-- 從選單列或「偏好設定」開啟「訂閱」，即可購買、恢復購買或管理訂閱。
-- 取消續訂時，[開啟 Apple 訂閱管理](https://apps.apple.com/account/subscriptions)，選擇 Boundless Translator，再選「取消訂閱」。參考 [Apple 的取消訂閱說明](https://support.apple.com/zh-tw/118428)。
-  - 請使用購買時的 Apple 帳號。刪除 App 不會取消訂閱。
+<details markdown="1">
+<summary markdown="span">一直要我手動選擇原文語言</summary>
+
+自動偵測無法確定語言時會請你選擇。如果經常出現，把「翻譯來源」從「自動偵測」改成原文的語言。
+</details>
+
+<details markdown="1">
+<summary markdown="span">偏好設定和翻譯視窗的語言有什麼不同</summary>
+
+「偏好設定」的語言是新視窗的預設值；在翻譯視窗內切換語言，只影響目前的視窗。
+</details>
+
+<details markdown="1">
+<summary markdown="span">支援哪些語言</summary>
+
+可用語言依 macOS 版本而定。「偏好設定」的「翻譯來源」與「翻譯目標」會列出這台 Mac 目前能用的語言。
+
+- **選字翻譯**：macOS 能翻譯的語言，見 [Apple 翻譯語言清單](https://www.apple.com/macos/feature-availability/#translate-system-wide-translation)。部分語言需要啟用 Apple Intelligence，見 [Apple 說明](https://support.apple.com/zh-tw/121115)。
+- **截圖翻譯**：原文必須是 macOS 能辨識、也能翻譯的語言。
+- **App 介面**：支援所有 macOS 系統語言，預設跟隨 macOS，可在「偏好設定」→「介面語言」切換。
+</details>
+
+<details markdown="1">
+<summary markdown="span">購買、恢復或取消訂閱</summary>
+
+從選單列或「偏好設定」開啟「訂閱」，即可購買或恢復購買。取消續訂請到 [Apple 訂閱管理](https://apps.apple.com/account/subscriptions)，使用購買時的 Apple 帳號，見 [Apple 說明](https://support.apple.com/zh-tw/118428)。刪除 App 不會取消訂閱。
+</details>
 
 ## 聯絡我們
 
-- 如需協助，請寄信至 [halila@me.com](mailto:halila@me.com)，附上 App 版本、macOS 版本與問題發生步驟。
-  - App 版本與 Build 編號位於「偏好設定」→「?」的右下角，例如 `Version 1.0 (49)`。
+寄信至 [halila@me.com](mailto:halila@me.com)，附上 App 版本（「偏好設定」→「?」右下角）、macOS 版本和發生問題的步驟。

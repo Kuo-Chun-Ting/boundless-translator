@@ -2,14 +2,10 @@
 layout: page
 kind: support
 title: 支持
+lead: 需要 Apple 芯片（M1 或更新）与 macOS 15 或更高版本。Mac App Store 版本的翻译功能需要年订阅。
 lang: zh-CN
 permalink: /zh-cn/support/
 ---
-
-## 使用前须知
-
-- 需要 Apple 芯片（M1 或更新）及 macOS 15 或更高版本，不支持 Intel Mac。
-- Mac App Store 版本的翻译功能需要年订阅，价格与试用资格以购买画面为准。如果出现订阅画面，先完成购买或恢复购买。
 
 ## 首次设置
 
@@ -42,53 +38,65 @@ permalink: /zh-cn/support/
 </div>
 </div>
 
-### 语言下载与词典设置
+## 快捷键与操作
 
-- 首次使用某种语言时，macOS 可能会提示下载翻译资源。请联网下载，完成后再翻译。
-  - 也可到“系统设置”→“通用”→“语言与地区”→“翻译语言”管理下载。参考 [Apple 的语言下载说明](https://support.apple.com/zh-cn/guide/mac-help/mchldd8b3c15/mac)。
-- 如果找不到需要的词典，打开 Mac 上的“词典”App，在“词典”→“设置”中勾选需要的词典。下载完成后，回到 Boundless Translator 查词。
-  - 参考 [Apple 词典使用手册](https://support.apple.com/zh-cn/guide/dictionary/dic34880/mac)。
+| 功能 | 操作 |
+| --- | --- |
+| 选词翻译 | 选中文字，按 `⌘ ⇧ 1` |
+| 截图翻译 | 按 `⌘ ⇧ 2` 框选屏幕，将鼠标停在单词上或选中文字 |
+| 查词典 | 在原文中选中字词，点击书本图标 |
+| 朗读 | 点击原文或译文旁的扬声器按钮 |
 
-## 使用方式
-
-以下为默认快捷键，可在“设置”中更改；点击“?”可查看操作说明。
-
-- 在其他 App 中选字，按 Command-Shift-1 翻译。
-- 无法直接选字时，按 Command-Shift-2 框选屏幕区域。
-  - 将鼠标停在截图中的单词上，或选取一段文字，即可查看翻译。
-- 在翻译窗口的原文中选取单词或词语，点击书本图标查词典。
-- 点击朗读按钮可朗读原文或译文。截图翻译卡片也提供查词典和朗读原文的按钮。
+快捷键可在“设置”中更改，点击“?”可查看操作说明。
 
 ## 常见问题
 
-- 图片识别很久：
-  - macOS 可能需要先编译识别模型，让模型能在这台 Mac 上运行。识别会用到数个模型，之后用到尚未编译的模型时，也可能需要等待。
-  - 出现“正在准备识别模型…”时，请等待提示消失后再操作。
-- 自动检测无法判断原文语言：
-  - [Apple 翻译功能](https://developer.apple.com/documentation/translation/translationsession/configuration/source)会根据原文判断语言；无法确定时，会请你手动选择。
-  - 如果反复出现提示，将“翻译来源”从“自动检测”改成原文的语言。
-- “设置”与翻译窗口的语言设置：设置会保存新窗口使用的默认语言；在翻译窗口内切换语言，只影响当前窗口，不会更改默认值。
+<details markdown="1">
+<summary markdown="span">首次翻译某种语言时，提示下载资源</summary>
 
-## 支持的语言
+请联网，等下载完成后再翻译。也可以到“系统设置”→“通用”→“语言与地区”→“翻译语言”管理下载，见 [Apple 说明](https://support.apple.com/zh-cn/guide/mac-help/mchldd8b3c15/mac)。
+</details>
 
-Boundless Translator 使用 macOS 内置的翻译与文字识别功能，可用的语言会随 macOS 版本而不同。
+<details markdown="1">
+<summary markdown="span">找不到需要的词典</summary>
 
-- **选字翻译**：支持 macOS 可以翻译的语言，见 [Apple 翻译语言列表](https://www.apple.com/macos/feature-availability/#translate-system-wide-translation)。
-  - 如果 macOS 提示下载语言资料，请按照[首次设置](#首次设置)完成下载。
-  - 有些语言需要 Apple 智能（Apple Intelligence）。到“系统设置”→“Apple 智能与 Siri”启用，并等待模型下载完成。使用条件见 [Apple 说明](https://support.apple.com/zh-cn/121115)。
-- **截图翻译**：图片里的原文必须是 macOS 能识别、也能翻译的语言，翻译目标跟选字翻译一样。
-  - “翻译来源”指定的语言（不是自动检测）不支持文字识别时，截图窗口会显示提示。
-- **App 界面**：目前支持所有 macOS 系统语言，见 [Apple 系统语言列表](https://www.apple.com/macos/feature-availability/#system-language)。默认跟随 macOS，可在“设置”→“界面语言”切换。
+打开 Mac 上的“词典”App，在“词典”→“设置”中勾选需要的词典，下载完成后回到 Boundless Translator 查词。见 [Apple 词典使用手册](https://support.apple.com/zh-cn/guide/dictionary/dic34880/mac)。
+</details>
 
-安装 App 后，“设置”的“翻译来源”与“翻译目标”菜单会列出这台 Mac 目前能选的语言。
+<details markdown="1">
+<summary markdown="span">截图识别要等很久</summary>
 
-## 订阅管理
+macOS 需要先在这台 Mac 上准备识别模型。识别会用到数个模型，首次用到某个模型时都可能需要等待。看到“正在准备识别模型…”时，等提示消失再操作。
+</details>
 
-- 从菜单栏或“设置”打开“订阅”，即可购买、恢复购买或管理订阅。
-- 取消续订时，[打开 Apple 订阅管理](https://apps.apple.com/account/subscriptions)，选择 Boundless Translator，再选择“取消订阅”。参考 [Apple 的取消订阅说明](https://support.apple.com/zh-cn/118428)。
-  - 请使用购买时的 Apple 账号。删除 App 不会取消订阅。
+<details markdown="1">
+<summary markdown="span">总是要我手动选择原文语言</summary>
+
+自动检测无法确定语言时会请你选择。如果经常出现，将“翻译来源”从“自动检测”改成原文的语言。
+</details>
+
+<details markdown="1">
+<summary markdown="span">“设置”和翻译窗口的语言有什么不同</summary>
+
+“设置”中的语言是新窗口的默认值；在翻译窗口内切换语言，只影响当前窗口。
+</details>
+
+<details markdown="1">
+<summary markdown="span">支持哪些语言</summary>
+
+可用语言取决于 macOS 版本。“设置”中的“翻译来源”与“翻译目标”会列出这台 Mac 当前能用的语言。
+
+- **选词翻译**：macOS 能翻译的语言，见 [Apple 翻译语言列表](https://www.apple.com/macos/feature-availability/#translate-system-wide-translation)。部分语言需要启用 Apple 智能，见 [Apple 说明](https://support.apple.com/zh-cn/121115)。
+- **截图翻译**：原文必须是 macOS 能识别、也能翻译的语言。
+- **App 界面**：支持所有 macOS 系统语言，默认跟随 macOS，可在“设置”→“界面语言”切换。
+</details>
+
+<details markdown="1">
+<summary markdown="span">购买、恢复或取消订阅</summary>
+
+从菜单栏或“设置”打开“订阅”，即可购买或恢复购买。取消续订请前往 [Apple 订阅管理](https://apps.apple.com/account/subscriptions)，使用购买时的 Apple 账号，见 [Apple 说明](https://support.apple.com/zh-cn/118428)。删除 App 不会取消订阅。
+</details>
 
 ## 联系我们
 
-- 如需帮助，请发送邮件至 [halila@me.com](mailto:halila@me.com)，提供 App 版本、macOS 版本与问题发生时的操作步骤。
-  - App 版本和 Build 编号位于“设置”→“?”的右下角，例如 `Version 1.0 (49)`。
+发送邮件至 [halila@me.com](mailto:halila@me.com)，附上 App 版本（“设置”→“?”右下角）、macOS 版本和问题发生时的操作步骤。
