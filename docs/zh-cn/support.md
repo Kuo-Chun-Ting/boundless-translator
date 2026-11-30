@@ -9,21 +9,44 @@ permalink: /zh-cn/support/
 ## 使用前须知
 
 - 需要 Apple 芯片（M1 或更新）及 macOS 15 或更高版本，不支持 Intel Mac。
-- Mac App Store 版本的翻译功能需要年订阅，价格与试用资格以购买画面为准。
+- Mac App Store 版本的翻译功能需要年订阅，价格与试用资格以购买画面为准。如果出现订阅画面，先完成购买或恢复购买。
 
 ## 首次设置
 
-- 打开 App，在“设置”中选好“翻译来源”和“翻译目标”。
-  - 如果出现订阅画面，先完成购买或恢复购买。
-- 在其他 App 中选字，按 Command-Shift-1，按引导开启“辅助功能”权限。
-  - 如果列表中找不到 App，点击“+”添加已安装的 App。
-  - 授权后回到原来的 App，重新选字并按一次快捷键。
-- 如果 macOS 提示下载翻译资料，请连接网络，按提示完成下载后再翻译。
+<div class="setup-guide" markdown="0">
+{% include setup-video.html title="首次设置" %}
+<div class="setup-steps" markdown="1">
+
+### 选择翻译语言 <button type="button" data-start="0" aria-controls="setup-video">0:00</button>
+
+1. 打开 Boundless Translator。首次打开时会看到语言设置。
+2. 在“翻译来源”中选择原文的语言。
+3. 在“翻译目标”中选择想翻成的语言。
+
+### 开启辅助功能权限 <button type="button" data-start="12.033333" aria-controls="setup-video">0:12</button>
+
+1. 在其他 App 中选中一段文字，按下 `⌘ ⇧ 1`。
+2. 在“允许辅助功能”窗口中点击“打开系统设置”。
+3. 如果列表中没有 Boundless Translator，点击下方的“＋”。如果 macOS 要求验证，使用触控 ID 或输入密码，然后从“应用程序”中添加 Boundless Translator。
+4. 确认 Boundless Translator 旁边的开关已打开，关闭“系统设置”。
+5. 回到原来的 App，重新选中文字，再按一次 `⌘ ⇧ 1` 查看译文。
+
+### 开启屏幕录制权限 <button type="button" data-start="40.466667" aria-controls="setup-video">0:40</button>
+
+1. 在需要翻译的界面按下 `⌘ ⇧ 2`。在 Boundless 的“允许屏幕录制”窗口中点击“允许”，再按 macOS 的提示打开“系统设置”。
+2. 打开 Boundless Translator 旁边的开关。如果 macOS 要求验证，使用触控 ID 或输入密码。
+3. 看到重启提示时，选择退出并重新打开 App。App 重启后，回到需要翻译的界面。
+4. 再按一次 `⌘ ⇧ 2`，框选要翻译的区域。前几次使用截图翻译时，Mac 可能需要一点时间准备文字识别模型。等“正在准备识别模型…”的提示消失，就可以选词翻译。
+5. 将鼠标停在单词上查看翻译，或拖动选中一段文字来翻译。
+
+</div>
+</div>
+
+### 语言下载与词典设置
+
+- 首次使用某种语言时，macOS 可能会提示下载翻译资源。请联网下载，完成后再翻译。
   - 也可到“系统设置”→“通用”→“语言与地区”→“翻译语言”管理下载。参考 [Apple 的语言下载说明](https://support.apple.com/zh-cn/guide/mac-help/mchldd8b3c15/mac)。
-- 按 Command-Shift-2，按引导开启“屏幕录制”权限。
-  - 如果 macOS 要求重新启动，退出并重新打开 App。
-  - 完成后再按一次快捷键，即可框选屏幕区域。
-- 如需查词典，打开 Mac 的“词典”App →“词典”→“设置”，勾选需要的词典来源，等待下载完成后再查询。
+- 如果找不到需要的词典，打开 Mac 上的“词典”App，在“词典”→“设置”中勾选需要的词典。下载完成后，回到 Boundless Translator 查词。
   - 参考 [Apple 词典使用手册](https://support.apple.com/zh-cn/guide/dictionary/dic34880/mac)。
 
 ## 使用方式

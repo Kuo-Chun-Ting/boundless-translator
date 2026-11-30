@@ -9,21 +9,44 @@ permalink: /zh-tw/support/
 ## 使用前須知
 
 - 需要 Apple 晶片（M1 或更新）及 macOS 15 或更新版本，不支援 Intel Mac。
-- Mac App Store 版本的翻譯功能需要年訂閱，價格與試用資格以購買畫面為準。
+- Mac App Store 版本的翻譯功能需要年訂閱，價格與試用資格以購買畫面為準。若出現訂閱畫面，先完成購買或恢復購買。
 
 ## 首次設定
 
-- 開啟 App，在「偏好設定」選好「翻譯來源」與「翻譯目標」。
-  - 若出現訂閱畫面，先完成購買或恢復購買。
-- 在其他 App 選字，按 Command-Shift-1，依引導開啟「輔助使用」權限。
-  - 清單裡找不到 App 時，按「+」加入已安裝的 App。
-  - 授權後回到原本的 App，重新選字並按一次快捷鍵。
-- 若 macOS 提示下載翻譯資料，請連上網路，依提示完成下載後再翻譯。
+<div class="setup-guide" markdown="0">
+{% include setup-video.html title="首次設定" %}
+<div class="setup-steps" markdown="1">
+
+### 選擇翻譯語言 <button type="button" data-start="0" aria-controls="setup-video">0:00</button>
+
+1. 打開 Boundless Translator。首次開啟時會看到語言設定。
+2. 在「翻譯來源」選擇原文的語言。
+3. 在「翻譯目標」選擇想翻成的語言。
+
+### 開啟輔助使用權限 <button type="button" data-start="12.033333" aria-controls="setup-video">0:12</button>
+
+1. 在其他 App 選取一段文字，按下 `⌘ ⇧ 1`。
+2. 在「允許輔助使用」視窗點「打開系統設定」。
+3. 如果清單裡沒有 Boundless Translator，點下方的「＋」。若 macOS 要求驗證，使用 Touch ID 或輸入密碼，再從「應用程式」加入 Boundless Translator。
+4. 確認 Boundless Translator 旁的開關已打開，關閉「系統設定」。
+5. 回到原本的 App，重新選取文字，再按一次 `⌘ ⇧ 1` 查看譯文。
+
+### 開啟螢幕錄製權限 <button type="button" data-start="40.466667" aria-controls="setup-video">0:40</button>
+
+1. 在想翻譯的畫面按下 `⌘ ⇧ 2`。在 Boundless 的「允許螢幕錄製」視窗點「允許」，再從 macOS 的提示打開「系統設定」。
+2. 打開 Boundless Translator 旁的開關。若 macOS 要求驗證，使用 Touch ID 或輸入密碼。
+3. 看到重新啟動提示時，選擇「結束並重新打開」。App 重開後，回到想翻譯的畫面。
+4. 再按一次 `⌘ ⇧ 2`，框選要翻譯的區域。前幾次使用截圖翻譯時，Mac 可能需要一點時間準備文字辨識模型。等「正在準備辨識模型…」的提示消失，就可以選字翻譯。
+5. 把滑鼠停在單字上查看翻譯，或拖曳選取一段文字來翻譯。
+
+</div>
+</div>
+
+### 語言下載與辭典設定
+
+- 第一次使用某個語言時，macOS 可能會提示下載翻譯資料。請連上網路，等下載完成後再翻譯。
   - 也可到「系統設定」→「一般」→「語言與地區」→「翻譯語言」管理下載。參考 [Apple 的語言下載說明](https://support.apple.com/zh-tw/guide/mac-help/mchldd8b3c15/mac)。
-- 按 Command-Shift-2，依引導開啟「螢幕錄製」權限。
-  - 如果 macOS 要求重新啟動，結束並重新開啟 App。
-  - 完成後再按一次快捷鍵，即可框選畫面。
-- 若要查字典，開啟 Mac 的「辭典」App →「辭典」→「設定」，勾選需要的辭典來源，等下載完成後再查詢。
+- 如果找不到需要的辭典，打開 Mac 的「辭典」App，在「辭典」→「設定」勾選需要的辭典。下載完成後，回到 Boundless Translator 查字。
   - 參考 [Apple 辭典使用手冊](https://support.apple.com/zh-tw/guide/dictionary/dic34880/mac)。
 
 ## 使用方式

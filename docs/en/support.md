@@ -9,21 +9,44 @@ permalink: /en/support/
 ## Before you start
 
 - Requires Apple silicon (M1 or later) and macOS 15 or later. Intel Macs are not supported.
-- Translation in the Mac App Store edition requires an annual subscription. Check the purchase screen for pricing and trial eligibility.
+- Translation in the Mac App Store edition requires an annual subscription. Check the purchase screen for pricing and trial eligibility. If the subscription screen appears, purchase or restore your subscription.
 
 ## Initial setup
 
-- Open the app and choose Translate From and Translate To in Preferences.
-  - If the subscription screen appears, purchase or restore your subscription.
-- Select text in another app and press Command-Shift-1. Follow the guide to allow Accessibility.
-  - If the app is missing from the list, click “+” and add the installed app.
-  - After granting permission, return to the original app, select the text again, and press the shortcut.
-- If macOS asks to download translation resources, connect to the internet and let the downloads finish before translating.
+<div class="setup-guide" markdown="0">
+{% include setup-video.html title="Initial setup" %}
+<div class="setup-steps" markdown="1">
+
+### Choose your languages <button type="button" data-start="0" aria-controls="setup-video">0:00</button>
+
+1. Open Boundless Translator. The language settings appear on first launch.
+2. Under Translate From, choose the language of the original text.
+3. Under Translate To, choose the language you want to read.
+
+### Allow Accessibility access <button type="button" data-start="12.033333" aria-controls="setup-video">0:12</button>
+
+1. Select some text in another app and press `⌘ ⇧ 1`.
+2. In the Allow Accessibility window, click Open System Settings.
+3. If Boundless Translator is missing from the list, click the + below it. Use Touch ID or enter your password if prompted, then add Boundless Translator from Applications.
+4. Make sure the switch next to Boundless Translator is on, then close System Settings.
+5. Return to the original app, select the text again, and press `⌘ ⇧ 1` to see the translation.
+
+### Allow Screen Recording <button type="button" data-start="40.466667" aria-controls="setup-video">0:40</button>
+
+1. With the content you want to translate on screen, press `⌘ ⇧ 2`. Click Allow in the Boundless Translator window, then click Open System Settings in the macOS prompt.
+2. Turn on the switch next to Boundless Translator. Use Touch ID or enter your password if prompted.
+3. If macOS asks you to restart the app, click Quit & Reopen. Once the app reopens, return to the content you want to translate.
+4. Press `⌘ ⇧ 2` again and drag to capture the area. The first few times you use screenshot translation, your Mac may need time to prepare its text recognition models. When “Preparing recognition models…” disappears, you can select text to translate.
+5. Hover over a word to see its translation, or drag to translate a passage.
+
+</div>
+</div>
+
+### Language downloads and dictionaries
+
+- The first time you use a language, macOS may ask you to download it. Connect to the internet and wait for the download to finish before translating.
   - You can also manage downloads in System Settings → General → Language & Region → Translation Languages. See [Apple’s language download instructions](https://support.apple.com/guide/mac-help/mchldd8b3c15/mac).
-- Press Command-Shift-2 and follow the guide to allow Screen Recording.
-  - Quit and reopen the app if macOS requests it.
-  - Press the shortcut again to capture an area.
-- To look up words, open the Dictionary app on your Mac, choose Dictionary → Settings, select the dictionary sources you need, and wait for the downloads to finish before looking up a word.
+- If the dictionary you need is missing, open the Dictionary app on your Mac. Choose Dictionary → Settings and select the dictionary you want. Once it downloads, return to Boundless Translator to look up a word.
   - See [Apple’s Dictionary User Guide](https://support.apple.com/guide/dictionary/dic34880/mac).
 
 ## How to use

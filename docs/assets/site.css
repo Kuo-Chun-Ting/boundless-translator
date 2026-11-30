@@ -44,3 +44,12 @@ code { font-family: ui-monospace, monospace; font-size: .9em; }
 @media (prefers-color-scheme: dark) {
   :root { color: #ececec; background: #1b1b1d; --muted: #b6b6bd; --line: #424246; --link: #8cc5ff; }
 }
+
+.setup-guide video { width: 100%; height: auto; display: block; border-radius: 10px; background: #111; }
+.setup-steps h3 { margin: 24px 0 8px; }
+.setup-steps code { white-space: nowrap; }
+.setup-steps ol { margin: 0; }
+.setup-steps li + li { margin-top: 4px; }
+.setup-steps button { font: inherit; font-size: .875rem; min-height: 32px; min-width: 44px; font-weight: normal; color: var(--link); background: none; border: 0; text-decoration: underline; text-underline-offset: 3px; cursor: pointer; }
+
+.setup-guide + h3, .setup-guide + h3 + ul { margin-left: 0; }
