@@ -1,0 +1,25 @@
+.home-intro h1 {
+  width: fit-content;
+  font-size: clamp(2.25rem,4.4vw,3.5rem);
+  font-weight: 700;
+  line-height: 1.15;
+  letter-spacing: -.025em;
+  color: var(--ink);
+}
+@supports (background-clip: text) {
+  @media (forced-colors: none) {
+    .home-intro h1 {
+      background: linear-gradient(110deg, var(--link), var(--ink) 75%);
+      background-clip: text;
+      color: transparent;
+    }
+  }
+}
+.home-intro p { margin: 12px 0 20px; font-size: clamp(1rem,1.5vw,1.2rem); text-wrap: balance; }
+.store { display: inline-block; flex: none; border-radius: 7px; padding: 8px 20px; color: var(--button-text); background: var(--button); font-weight: 600; text-decoration: none; }
+.examples { display: grid; grid-template-columns: repeat(2,minmax(0,1fr)); gap: clamp(18px,3.5vw,48px); padding-block: clamp(28px,4vw,54px); }
+.examples figure { margin: 0; min-width: 0; }
+.examples figcaption { font-size: clamp(1.15rem,1.8vw,1.5rem); margin-bottom: 12px; }
+@media (max-width: 670px) {
+  .examples { grid-template-columns: 1fr; gap: 26px; }
+}

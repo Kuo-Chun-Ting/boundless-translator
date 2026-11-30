@@ -1,0 +1,39 @@
+en:
+  language: English
+  play: Play
+  lang_label: Language
+  nav: Site navigation
+  skip: Skip to content
+  contents: On this page
+  support: Support
+  privacy: Privacy Policy
+  headline: Translator for Mac
+  description: Select text or take a screenshot to translate without switching windows.
+  selected: Selected text
+  screenshot: Screenshots
+zh-TW:
+  language: 繁體中文
+  play: 播放
+  lang_label: 語言
+  nav: 網站導覽
+  skip: 跳至內容
+  contents: 本頁目錄
+  support: 支援
+  privacy: 隱私權政策
+  headline: Mac 翻譯工具
+  description: 不用切換視窗，選字或截圖就能翻譯。
+  selected: 選字翻譯
+  screenshot: 截圖翻譯
+zh-CN:
+  language: 简体中文
+  play: 播放
+  lang_label: 语言
+  nav: 网站导航
+  skip: 跳至内容
+  contents: 本页目录
+  support: 支持
+  privacy: 隐私政策
+  headline: Mac 翻译工具
+  description: 不用切换窗口，选中文字或截图就能翻译。
+  selected: 选词翻译
+  screenshot: 截图翻译

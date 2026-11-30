@@ -1,0 +1,25 @@
+---
+layout: page
+---
+{% assign t = site.data.home[page.lang] %}
+{% assign demos = 'selected,screenshot' | split: ',' %}
+<div class="mast">
+  <div class="frame mast-inner home-intro">
+    <h1>{{ t.headline }}</h1>
+    <p>{{ t.description }}</p>
+    <a class="store" href="https://apps.apple.com/app/id6810727652">App Store</a>
+  </div>
+</div>
+<div class="examples frame">
+  {% for demo in demos %}
+    {% assign asset = '/assets/home/' | append: demo %}
+    <figure>
+      <figcaption id="{{ demo }}-title">{{ t[demo] }}</figcaption>
+      <div class="demo-player">
+        <video controls playsinline preload="none" width="1600" height="900" aria-labelledby="{{ demo }}-title"
+               poster="{{ asset | append: '-poster.jpg' | relative_url }}?v={{ site.time | date: '%s' }}" src="{{ asset | append: '.mp4' | relative_url }}"></video>
+        <button type="button" hidden aria-label="{{ t.play }} {{ t[demo] }}"><span aria-hidden="true">▶</span></button>
+      </div>
+    </figure>
+  {% endfor %}
+</div>
