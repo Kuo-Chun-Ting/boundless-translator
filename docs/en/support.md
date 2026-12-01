@@ -44,16 +44,14 @@ permalink: /en/support/
 </div>
 </div>
 
-## Shortcuts and actions
+## Features
 
-| Feature | How |
-| --- | --- |
-| Selected text | Select text and press `⌘ ⇧ 1` |
-| Screenshot | Press `⌘ ⇧ 2`, drag over an area, then hover over a word or select text |
-| Dictionary | Select a word in the source text and click the book icon |
-| Read aloud | Click the speaker button next to the source or translation |
-
-Change shortcuts in Preferences, or click “?” for instructions.
+- **Selected text** Select text and press `⌘ ⇧ 1`.
+- **Screenshot** Press `⌘ ⇧ 2`, drag over an area, then hover over a word or select text.
+- **Dictionary** Select a word in the source text and click the book icon.
+- **Read aloud** Click the speaker button next to the source or translation.
+- **Custom shortcuts** Go to Preferences. Click “?” there for instructions.
+{: .labels}
 
 ## Common questions
 
