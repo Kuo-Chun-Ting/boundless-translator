@@ -6,8 +6,9 @@ layout: page
 <section class="hero">
   <div class="frame">
     <img class="hero-icon" src="{{ '/assets/home/ghost.png' | relative_url }}" width="96" height="96" alt="">
-    <h1>{{ t.headline }}</h1>
-    <p>{{ t.description }}</p>
+    <h1>{{ site.title }}</h1>
+    {% assign phrases = t.description | split: '，' %}
+    <p>{% for phrase in phrases %}<span>{{ phrase }}{% unless forloop.last %}，{% endunless %}</span>{% endfor %}</p>
     <a class="store" href="https://apps.apple.com/app/id6810727652">{{ t.download }}</a>
   </div>
 </section>
