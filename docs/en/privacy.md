@@ -19,7 +19,7 @@ Boundless Translator does not require an account, and the developer operates no 
 
 ## Handling translation content
 
-- **Selected text** Read through macOS Accessibility. If needed, the app simulates Command-C to get the text from the clipboard. Your existing clipboard contents are held only in memory and restored right after the text is read. Other copy operations at the same time or later can affect restoration.
+- **Selected text** Read through macOS Accessibility. If needed, the app simulates Command-C to get the text from the clipboard. Your existing clipboard contents are held only in memory and restored right after the text is read, if the clipboard has not changed again. Other copy operations at the same time or later can still affect restoration.
 - **Screenshots** Captured with the macOS region-capture tool and recognized on device with Apple Vision. The temporary file is deleted after capture. No screenshot or translation history is kept or sent to the developer.
 - **System services** Translation, speech, and Lookup are provided by Apple system features and services, which Apple handles under the [Apple Privacy Policy](https://www.apple.com/legal/privacy/).
 {: .labels}

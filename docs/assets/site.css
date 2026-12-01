@@ -6,14 +6,14 @@
   font: 100%/1.7 -apple-system, BlinkMacSystemFont, "Helvetica Neue", var(--cjk-font), sans-serif;
   --page: #f4f8fe; --surface: #fff; --ink: #12295a; --body: #2c3b57; --muted: #5b6b86;
   --link: #1b62c4; --line: #dbe4f1; --beam: #9fd6f7; --beam-line: #d2eefd;
-  --button: #2a7de1; --button-text: #fff; --shadow: 0 18px 40px -24px #12295a55;
+  --button: #2271d6; --button-text: #fff; --shadow: 0 18px 40px -24px #12295a55;
   color: var(--body); background: var(--page);
 }
 :root[data-theme="dark"] {
   color-scheme: dark;
   --page: #1b2130; --surface: #232a3b; --ink: #f1f4fa; --body: #cdd4e1; --muted: #9aa4b7;
   --link: #8cc6ff; --line: #313a4e; --beam: #3a5878; --beam-line: #3b4f6b;
-  --button: #3b8bea; --button-text: #fff; --shadow: 0 18px 40px -24px #0009;
+  --shadow: 0 18px 40px -24px #0009;
 }
 :root:lang(zh) { --tracking: .01em; }
 :root:lang(zh-CN) { --cjk-font: "PingFang SC"; }

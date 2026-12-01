@@ -7,12 +7,12 @@ en:
   skip: Skip to content
   support: Support
   privacy: Privacy Policy
-  description: Translate without switching windows or copying and pasting. Select text or take a screenshot on your Mac, then press a shortcut.
+  description: Translate without switching windows or copying and pasting. Select text or take a screenshot on your Mac.
   download: Download on the App Store
   selected: Selected Text Translation
   screenshot: Screenshot Translation
   selected_summary: Select text in any app. Press a shortcut to translate.
-  screenshot_summary: If you can’t select text, take a screenshot to translate it.
+  screenshot_summary: If you can’t select text, press a shortcut to take a screenshot and translate it.
 zh-TW:
   language: 繁體中文
   dark_mode: 深色模式
@@ -22,12 +22,12 @@ zh-TW:
   skip: 跳至內容
   support: 支援
   privacy: 隱私權政策
-  description: 不用切換視窗或複製貼上，在 Mac 上選取文字或截圖，按下快捷鍵就能翻譯。
+  description: 不用切換視窗，也不用複製貼上，在 Mac 上選取文字或截圖就能翻譯。
   download: 在 App Store 下載
   selected: 選字翻譯
   screenshot: 截圖翻譯
-  selected_summary: 在任何 App 選字，按快捷鍵翻譯。
-  screenshot_summary: 無法選字時，截圖就能翻譯。
+  selected_summary: 在任何 App 選字，按下快捷鍵就能翻譯。
+  screenshot_summary: 無法選字時，按下快捷鍵截圖就能翻譯。
 zh-CN:
   language: 简体中文
   dark_mode: 深色模式
@@ -37,9 +37,9 @@ zh-CN:
   skip: 跳至内容
   support: 支持
   privacy: 隐私政策
-  description: 无需切换窗口或复制粘贴，在 Mac 上选中文字或截图，按下快捷键就能翻译。
+  description: 无需切换窗口，也无需复制粘贴，在 Mac 上选中文字或截图就能翻译。
   download: 在 App Store 下载
   selected: 选词翻译
   screenshot: 截图翻译
-  selected_summary: 在任何 App 中选中文字，按快捷键翻译。
-  screenshot_summary: 无法选中文字时，截图就能翻译。
+  selected_summary: 在任何 App 中选中文字，按下快捷键就能翻译。
+  screenshot_summary: 无法选中文字时，按下快捷键截图就能翻译。
