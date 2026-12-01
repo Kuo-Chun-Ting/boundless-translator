@@ -20,8 +20,8 @@
     <header class="site-header frame">
       <a class="brand" href="{{ home | relative_url }}"><img src="{{ '/assets/home/ghost.png' | relative_url }}" width="32" height="32" alt="">{{ site.title }}</a>
       <nav class="pages" aria-label="{{ t.nav }}">
+        <a href="{{ locale | append: 'setup/' | relative_url }}"{% if page.kind == 'setup' %} aria-current="page"{% endif %}>{{ t.setup }}</a>
         <a href="{{ locale | append: 'support/' | relative_url }}"{% if page.kind == 'support' %} aria-current="page"{% endif %}>{{ t.support }}</a>
-        <a href="{{ locale | append: 'privacy/' | relative_url }}"{% if page.kind == 'privacy' %} aria-current="page"{% endif %}>{{ t.privacy }}</a>
       </nav>
       <details class="languages">
         <summary>{{ t.language }} <span aria-hidden="true">⌄</span></summary>
@@ -55,6 +55,7 @@
     <footer class="site-footer frame">
       <span>© Chun Ting Kuo</span>
       <nav aria-label="{{ t.nav }}">
+        <a href="{{ locale | append: 'setup/' | relative_url }}">{{ t.setup }}</a>
         <a href="{{ locale | append: 'support/' | relative_url }}">{{ t.support }}</a>
         <a href="{{ locale | append: 'privacy/' | relative_url }}">{{ t.privacy }}</a>
         <a href="mailto:halila@me.com">halila@me.com</a>

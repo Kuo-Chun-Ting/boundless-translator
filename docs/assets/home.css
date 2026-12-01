@@ -13,8 +13,17 @@
 .hero p { margin: 14px auto 28px; max-width: 32em; text-wrap: balance; font-size: clamp(1.05rem, 2vw, 1.3rem); color: var(--muted); }
 .store { display: inline-block; padding: 12px 24px; border-radius: 999px; background: var(--button); color: var(--button-text); font-weight: 600; }
 .store:hover { text-decoration: none; background: color-mix(in srgb, var(--button) 85%, #000); }
-.feature { padding-top: clamp(40px, 7vw, 88px); text-align: center; }
-.feature h2 { margin: 0; font-size: clamp(1.8rem, 4vw, 2.6rem); }
-.feature p { margin: 8px 0 28px; color: var(--muted); font-size: clamp(1rem, 1.6vw, 1.15rem); }
-.feature .demo-player { text-align: left; }
-.hero p span { display: inline-block; }
+.features { padding-top: clamp(24px, 4vw, 48px); }
+.feature-tabs { display: flex; flex-wrap: wrap; justify-content: center; gap: 6px; margin-bottom: 24px; }
+.feature-tabs button { padding: 8px 16px; border: 1px solid transparent; border-radius: 999px; background: none; color: var(--muted); font: inherit; font-weight: 600; cursor: pointer; }
+.feature-tabs button:hover { color: var(--ink); }
+.feature-tabs [aria-selected="true"] { background: var(--surface); border-color: var(--line); color: var(--ink); box-shadow: var(--shadow); }
+.feature-track { position: relative; display: flex; gap: 24px; max-width: 720px; margin: 0 auto -32px; padding-bottom: 32px; overflow-x: auto; overscroll-behavior-x: contain; scroll-snap-type: x mandatory; scrollbar-width: none; }
+.feature-track::-webkit-scrollbar { display: none; }
+.feature-panel { flex: 0 0 100%; scroll-snap-align: center; scroll-snap-stop: always; }
+.feature-card { margin: 0; overflow: hidden; background: var(--surface); border: 1px solid var(--line); border-radius: 14px; box-shadow: var(--shadow); }
+.feature-card video, .feature-card .demo-player button, .demo-still { border: 0; border-radius: 0; box-shadow: none; }
+.demo-still { display: block; width: 100%; height: auto; aspect-ratio: 16 / 9; }
+.feature-card figcaption { padding: 16px 20px; border-top: 1px solid var(--line); color: var(--muted); text-align: center; text-wrap: balance; font-size: clamp(1rem, 1.6vw, 1.1rem); }
+.setup-link { margin: 32px 0 0; text-align: center; font-weight: 600; }
+.hero p span, .feature-card figcaption span { display: inline-block; }

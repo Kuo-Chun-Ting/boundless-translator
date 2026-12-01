@@ -59,7 +59,7 @@ npm run dev
 npm run render:setup -- setup-review.mp4
 ```
 
-成品會另存到 `../assets/recording/setup-review.mp4`。每次請用新檔名。支援頁使用 [first-time-setup.mp4](../../docs/assets/first-time-setup.mp4)，發布時再替換。
+成品會另存到 `../assets/recording/setup-review.mp4`。每次請用新檔名。官網「開始使用」頁使用 [first-time-setup.mp4](../../docs/assets/first-time-setup.mp4)，發布時再替換。
 
 | 想調整的內容 | 修改位置 |
 | --- | --- |

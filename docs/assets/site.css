@@ -47,7 +47,8 @@ h1, h2, h3 { color: var(--ink); font-weight: 700; letter-spacing: var(--tracking
 .theme-toggle .sun, [data-theme="dark"] .theme-toggle .moon { display: none; }
 [data-theme="dark"] .theme-toggle .sun { display: block; }
 .site-footer { display: flex; justify-content: space-between; flex-wrap: wrap; gap: 10px 22px; margin-top: 72px; padding-block: 26px; border-top: 1px solid var(--line); color: var(--muted); font-size: .85rem; }
-.site-footer a { color: var(--muted); }
+.site-footer nav { flex-wrap: wrap; row-gap: 8px; }
+.site-footer a { color: var(--muted); white-space: nowrap; }
 
 /* Support and privacy */
 .document { max-width: 720px; padding-top: clamp(28px, 5vw, 56px); }
@@ -82,7 +83,7 @@ h1, h2, h3 { color: var(--ink); font-weight: 700; letter-spacing: var(--tracking
 .demo-player button:hover span, .demo-player button:focus-visible span { transform: scale(1.06); background: #12295a; }
 
 /* First-time setup */
-.setup-guide { margin-bottom: 8px; }
+.setup-guide { margin-bottom: 24px; }
 .setup-steps { margin-top: 20px; }
 .setup-steps summary { display: flex; align-items: center; gap: 10px; }
 .setup-steps button { font: 500 .8rem/1 ui-monospace, monospace; color: var(--link); background: var(--surface); border: 1px solid var(--line); border-radius: 999px; padding: 6px 10px; cursor: pointer; }
