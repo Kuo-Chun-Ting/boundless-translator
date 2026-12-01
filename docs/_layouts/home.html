@@ -4,7 +4,7 @@ layout: page
 {% assign t = site.data.home[page.lang] %}
 {% assign locale = page.lang | downcase | prepend: '/' | append: '/' %}
 {% assign demos = 'selected,screenshot,dictionary,pin,shortcuts' | split: ',' %}
-{% assign videos = 'selected,screenshot' | split: ',' %}
+{% assign videos = 'selected,screenshot,pin' | split: ',' %}
 <section class="hero">
   <div class="frame">
     <img class="hero-icon" src="{{ '/assets/home/ghost.png' | relative_url }}" width="96" height="96" alt="">

@@ -76,3 +76,25 @@ npm run render:setup -- setup-review.mp4
 教學片尾的背景沿用商店預覽最後 45 格。`Titles.tsx` 透過 `Preview.tsx` 的 `PREVIEW_TOTAL_FRAMES` 定位；調整商店預覽長度時，也要檢查教學片尾。
 
 若修改章節起點，發布時請同步更新三語支援頁的 `data-start` 和顯示時間。
+
+## 首頁功能影片
+
+官網首頁功能切換區的影片放在 `src/website-demos/`，每支影片一個資料夾：
+
+| 位置 | 內容 |
+| --- | --- |
+| `src/website-demos/shared/WebsiteFilm.tsx` | 共用外框：玻璃背景、片尾品牌字卡（含配樂署名）與配樂。首頁旁邊已有功能名稱，所以沒有片頭標題。 |
+| `src/website-demos/pin-window/PinWindowDemo.tsx` | 釘選視窗：從譯文已顯示的翻譯視窗開始，選字與快捷鍵留給選字翻譯影片。時間軸、鏡頭、提示文字與音效都在這裡。錄影來源 `../assets/recording/pin window.mov`，各動作的畫格寫在檔案開頭的註解。 |
+
+提示泡泡、點擊標記、時間軸與停格規則沿用商店預覽的 `src/app-store-preview/components/` 與 `timeline/`，音效與配樂也相同。在 Studio 選 `website-pin-window` 可預覽。
+
+在本目錄執行：
+
+```sh
+./prepare-media.sh
+./render-website.sh pin-window pin 120
+```
+
+三個參數依序是影片資料夾、首頁檔名與封面取用的輸出格數。成品寫到 `../../docs/assets/home/pin.mp4`（1600 × 900）與 `pin-poster.jpg`（1440 × 810），檔案已存在即拒絕覆蓋；要更新時先移走舊檔。母帶放 `out/website-<影片>-master.mov`，不納入 Git。
+
+新增首頁影片時，在 `src/website-demos/` 開一個資料夾，用 `WebsiteFilm` 包住場景，在 `src/Root.tsx` 以 `website-<資料夾>` 註冊。首頁現有的選字翻譯、截圖翻譯影片是從商店預覽剪出的，尚未納入這個流程。
