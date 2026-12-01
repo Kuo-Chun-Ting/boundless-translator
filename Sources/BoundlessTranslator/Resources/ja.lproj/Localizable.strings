@@ -105,6 +105,7 @@
 "permission.openSystemSettings" = "システム設定を開く";
 "permission.screenRecordingGuide" = "選択した画面の範囲を取り込みます。";
 "permission.allowScreenRecording" = "許可";
+"permission.setupVideo" = "設定のビデオを見る";
 
 "usage.guidance" = "「？」をクリックして、選択したテキストやスクリーンショットの翻訳方法を確認できます。";
 

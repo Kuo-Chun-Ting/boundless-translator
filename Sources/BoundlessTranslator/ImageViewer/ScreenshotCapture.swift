@@ -21,9 +21,7 @@ struct SystemScreenshotCapture: ScreenshotCapturing {
     let runCapture: @MainActor (URL) async throws -> Int32
 
     init(
-        requestPermission: @escaping @MainActor () -> Bool = {
-            ScreenRecordingPermission.requestIfNeeded()
-        },
+        requestPermission: @escaping @MainActor () -> Bool,
         runCapture: @escaping @MainActor (URL) async throws -> Int32 = Self.runSystemCapture
     ) {
         self.requestPermission = requestPermission

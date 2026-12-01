@@ -2,8 +2,12 @@ import SwiftUI
 
 struct PermissionGuideView: View {
     let configuration: PermissionGuideConfiguration
-    let localization: AppLocalization
+    @ObservedObject var interfaceLanguageSettings: InterfaceLanguageSettings
     let onContinue: () -> Void
+
+    var localization: AppLocalization {
+        AppLocalization(languageIdentifier: interfaceLanguageSettings.resolvedLanguageIdentifier)
+    }
 
     var body: some View {
         VStack(spacing: 22) {
@@ -30,9 +34,19 @@ struct PermissionGuideView: View {
                 .foregroundStyle(.secondary)
                 .multilineTextAlignment(.center)
             }
+
+            // Opens the website's setup video in the browser; the guide stays
+            // open and its button keeps the Return key.
+            Link(
+                localization.string("permission.setupVideo"),
+                destination: WebsiteLink.setupGuide.url(languageIdentifier: localization.languageIdentifier)
+            )
+            .font(.callout)
+            .accessibilityIdentifier("permissionGuide.setupVideo")
         }
         .padding(32)
         .frame(width: 520)
+        .interfaceLanguage(interfaceLanguageSettings)
     }
 
     private var permissionCard: some View {

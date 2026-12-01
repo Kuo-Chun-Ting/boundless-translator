@@ -105,6 +105,7 @@
 "permission.openSystemSettings" = "פתיחת הגדרות המערכת";
 "permission.screenRecordingGuide" = "צילום אזור המסך שבחרת.";
 "permission.allowScreenRecording" = "לאפשר";
+"permission.setupVideo" = "צפייה בסרטון ההגדרה";
 
 "usage.guidance" = "לחץ על ? כדי לראות איך לתרגם טקסט מסומן וצילומי מסך.";
 

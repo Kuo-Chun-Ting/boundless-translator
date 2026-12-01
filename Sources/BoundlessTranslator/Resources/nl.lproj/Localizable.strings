@@ -105,6 +105,7 @@
 "permission.openSystemSettings" = "Open Systeeminstellingen";
 "permission.screenRecordingGuide" = "Legt het schermgedeelte vast dat je selecteert.";
 "permission.allowScreenRecording" = "Sta toe";
+"permission.setupVideo" = "Bekijk de configuratievideo";
 
 "usage.guidance" = "Klik op ? om te zien hoe je geselecteerde tekst en schermafbeeldingen vertaalt.";
 

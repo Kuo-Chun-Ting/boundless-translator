@@ -105,6 +105,7 @@
 "permission.openSystemSettings" = "Open System Settings";
 "permission.screenRecordingGuide" = "Capture the screen region you select.";
 "permission.allowScreenRecording" = "Allow";
+"permission.setupVideo" = "Watch Setup Video";
 
 "usage.guidance" = "Click ? to see how to translate selected text and screenshots.";
 

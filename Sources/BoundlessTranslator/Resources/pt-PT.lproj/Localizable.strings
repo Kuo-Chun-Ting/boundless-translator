@@ -105,6 +105,7 @@
 "permission.openSystemSettings" = "Abrir Definições do Sistema";
 "permission.screenRecordingGuide" = "Captura a área do ecrã que selecionar.";
 "permission.allowScreenRecording" = "Permitir";
+"permission.setupVideo" = "Ver o vídeo de configuração";
 
 "usage.guidance" = "Clique em ? para ver como traduzir texto selecionado e capturas de ecrã.";
 

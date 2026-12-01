@@ -5,62 +5,52 @@ import Testing
 @Test @MainActor
 func test_screenPermission_when_already_granted_then_skips_prompt() {
     // Arrange
-    var mock_calls: [String] = []
+    let guide = PermissionGuideSpy()
+    var mock_requested = false
 
     // Act
     let granted = ScreenRecordingPermission.requestIfNeeded(
-        isGranted: { true },
-        explain: { mock_calls.append("explain"); return true },
-        requestAccess: { mock_calls.append("request"); return true }
+        isGranted: { true }, guide: guide,
+        requestAccess: { mock_requested = true; return true }
     )
 
     // Assert
     #expect(granted)
-    #expect(mock_calls.isEmpty)
+    #expect(guide.shownPermissions.isEmpty)
+    #expect(!mock_requested)
 }
 
 @Test @MainActor
-func test_screenPermission_when_explanation_declined_then_does_not_request_system_permission() {
+func test_screenPermission_when_missing_then_shows_guide_without_requesting_system_permission() {
     // Arrange
-    var mock_calls: [String] = []
+    let guide = PermissionGuideSpy()
+    var mock_requested = false
 
     // Act
     let granted = ScreenRecordingPermission.requestIfNeeded(
-        isGranted: { false }, explain: { false },
-        requestAccess: { mock_calls.append("request"); return true }
+        isGranted: { false }, guide: guide,
+        requestAccess: { mock_requested = true; return true }
     )
 
     // Assert
     #expect(!granted)
-    #expect(mock_calls.isEmpty)
+    #expect(guide.shownPermissions == [.screenRecording])
+    #expect(!mock_requested)
 }
 
 @Test @MainActor
-func test_screenPermission_when_system_grants_access_then_returns_granted() {
+func test_screenPermission_when_user_continues_then_requests_system_permission() {
     // Arrange
-    let stub_requestAccess = true
-
-    // Act
-    let granted = ScreenRecordingPermission.requestIfNeeded(
-        isGranted: { false }, explain: { true }, requestAccess: { stub_requestAccess }
+    let guide = PermissionGuideSpy()
+    var mock_requested = false
+    _ = ScreenRecordingPermission.requestIfNeeded(
+        isGranted: { false }, guide: guide,
+        requestAccess: { mock_requested = true; return false }
     )
 
-    // Assert
-    #expect(granted)
-}
-
-@Test @MainActor
-func test_screenPermission_when_system_does_not_grant_access_then_leaves_navigation_to_system_prompt() {
-    // Arrange
-    var mock_calls: [String] = []
-
     // Act
-    let granted = ScreenRecordingPermission.requestIfNeeded(
-        isGranted: { false }, explain: { true },
-        requestAccess: { mock_calls.append("request"); return false }
-    )
+    guide.continueFromGuide()
 
     // Assert
-    #expect(!granted)
-    #expect(mock_calls == ["request"])
+    #expect(mock_requested)
 }

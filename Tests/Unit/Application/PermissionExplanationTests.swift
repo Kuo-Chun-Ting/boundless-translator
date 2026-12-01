@@ -2,33 +2,68 @@ import Testing
 @testable import BoundlessTranslator
 
 @Test @MainActor
-func test_requestPermission_when_already_granted_then_does_not_interrupt_user() {
+func test_requestPermission_when_already_granted_then_proceeds_and_dismisses_its_old_guide() {
     // Arrange
-    var explained = false
+    let guide = PermissionGuideSpy()
     var requested = false
 
     // Act
     let granted = PermissionExplanation.requestPermission(
-        isGranted: { true },
-        explain: { explained = true; return true },
-        request: { requested = true; return true }
+        .accessibility, isGranted: { true }, guide: guide,
+        request: { requested = true }
     )
 
     // Assert
     #expect(granted)
-    #expect(!explained)
+    #expect(guide.shownPermissions.isEmpty)
+    #expect(guide.dismissedPermissions == [.accessibility])
     #expect(!requested)
 }
 
 @Test @MainActor
-func test_requestPermission_when_user_declines_explanation_then_does_not_request_system_permission() {
+func test_requestPermission_when_missing_then_shows_guide_and_ends_request_without_asking_system() {
+    // Arrange
+    let guide = PermissionGuideSpy()
+    var requested = false
+
+    // Act
+    let granted = PermissionExplanation.requestPermission(
+        .screenRecording, isGranted: { false }, guide: guide,
+        request: { requested = true }
+    )
+
+    // Assert
+    #expect(!granted)
+    #expect(guide.shownPermissions == [.screenRecording])
+    #expect(!requested)
+}
+
+@Test @MainActor
+func test_requestPermission_when_user_continues_from_guide_then_requests_system_permission() {
+    // Arrange
+    let guide = PermissionGuideSpy()
+    var requested = false
+    _ = PermissionExplanation.requestPermission(
+        .screenRecording, isGranted: { false }, guide: guide,
+        request: { requested = true }
+    )
+
+    // Act
+    guide.continueFromGuide()
+
+    // Assert
+    #expect(requested)
+}
+
+@Test @MainActor
+func test_requestPermission_when_no_guide_is_available_then_reports_missing_permission() {
     // Arrange
     var requested = false
 
     // Act
     let granted = PermissionExplanation.requestPermission(
-        isGranted: { false }, explain: { false },
-        request: { requested = true; return true }
+        .accessibility, isGranted: { false }, guide: nil,
+        request: { requested = true }
     )
 
     // Assert
@@ -36,19 +71,22 @@ func test_requestPermission_when_user_declines_explanation_then_does_not_request
     #expect(!requested)
 }
 
-@Test @MainActor
-func test_requestPermission_when_user_continues_then_explains_before_request_and_returns_system_result() {
-    // Arrange
-    var calls: [String] = []
+@MainActor
+final class PermissionGuideSpy: PermissionGuiding {
+    private(set) var shownPermissions: [PermissionGuidePermission] = []
+    private(set) var dismissedPermissions: [PermissionGuidePermission] = []
+    private var onContinue: (@MainActor () -> Void)?
 
-    // Act
-    let granted = PermissionExplanation.requestPermission(
-        isGranted: { false },
-        explain: { calls.append("explain"); return true },
-        request: { calls.append("request"); return false }
-    )
+    func show(_ permission: PermissionGuidePermission, onContinue: @escaping @MainActor () -> Void) {
+        shownPermissions.append(permission)
+        self.onContinue = onContinue
+    }
 
-    // Assert
-    #expect(calls == ["explain", "request"])
-    #expect(!granted)
+    func dismiss(_ permission: PermissionGuidePermission) {
+        dismissedPermissions.append(permission)
+    }
+
+    func continueFromGuide() {
+        onContinue?()
+    }
 }

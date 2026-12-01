@@ -105,6 +105,7 @@
 "permission.openSystemSettings" = "فتح إعدادات النظام";
 "permission.screenRecordingGuide" = "التقاط منطقة الشاشة التي تحددها.";
 "permission.allowScreenRecording" = "السماح";
+"permission.setupVideo" = "مشاهدة فيديو الإعداد";
 
 "usage.guidance" = "انقر على ؟ لمعرفة كيفية ترجمة النص المحدد ولقطات الشاشة.";
 

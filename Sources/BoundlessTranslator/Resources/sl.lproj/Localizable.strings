@@ -105,6 +105,7 @@
 "permission.openSystemSettings" = "Odpri Sistemske nastavitve";
 "permission.screenRecordingGuide" = "Zajame izbrano območje zaslona.";
 "permission.allowScreenRecording" = "Dovoli";
+"permission.setupVideo" = "Oglejte si videoposnetek nastavitve";
 
 "usage.guidance" = "Kliknite ?, da si ogledate, kako prevesti izbrano besedilo in posnetke zaslona.";
 

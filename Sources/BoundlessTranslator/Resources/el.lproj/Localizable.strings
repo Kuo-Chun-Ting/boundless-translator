@@ -105,6 +105,7 @@
 "permission.openSystemSettings" = "Άνοιγμα Ρυθμίσεων συστήματος";
 "permission.screenRecordingGuide" = "Λήψη της περιοχής οθόνης που επιλέγετε.";
 "permission.allowScreenRecording" = "Αποδοχή";
+"permission.setupVideo" = "Παρακολούθηση βίντεο ρύθμισης";
 
 "usage.guidance" = "Κάντε κλικ στο ? για να δείτε πώς μεταφράζετε επιλεγμένο κείμενο και στιγμιότυπα οθόνης.";
 

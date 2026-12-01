@@ -105,6 +105,7 @@
 "permission.openSystemSettings" = "Mở Cài đặt hệ thống";
 "permission.screenRecordingGuide" = "Chụp vùng màn hình bạn chọn.";
 "permission.allowScreenRecording" = "Cho phép";
+"permission.setupVideo" = "Xem video thiết lập";
 
 "usage.guidance" = "Bấm ? để xem cách dịch văn bản đã chọn và ảnh chụp màn hình.";
 

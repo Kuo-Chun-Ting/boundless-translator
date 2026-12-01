@@ -4,13 +4,14 @@ import CoreGraphics
 enum ScreenRecordingPermission {
     static func requestIfNeeded(
         isGranted: () -> Bool = { CGPreflightScreenCaptureAccess() },
-        explain: () -> Bool = { PermissionExplanation.confirm(permission: .screenRecording) },
-        requestAccess: () -> Bool = { CGRequestScreenCaptureAccess() }
+        guide: (any PermissionGuiding)?,
+        requestAccess: @escaping @MainActor () -> Bool = { CGRequestScreenCaptureAccess() }
     ) -> Bool {
         PermissionExplanation.requestPermission(
+            .screenRecording,
             isGranted: isGranted,
-            explain: explain,
-            request: requestAccess
+            guide: guide,
+            request: { _ = requestAccess() }
         )
     }
 }

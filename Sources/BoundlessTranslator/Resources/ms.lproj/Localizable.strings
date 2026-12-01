@@ -105,6 +105,7 @@
 "permission.openSystemSettings" = "Buka Seting Sistem";
 "permission.screenRecordingGuide" = "Menangkap kawasan skrin yang anda pilih.";
 "permission.allowScreenRecording" = "Benarkan";
+"permission.setupVideo" = "Tonton video persediaan";
 
 "usage.guidance" = "Klik ? untuk melihat cara menterjemah teks yang dipilih dan tangkapan skrin.";
 

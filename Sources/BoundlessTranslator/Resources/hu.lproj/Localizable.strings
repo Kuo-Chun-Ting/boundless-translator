@@ -105,6 +105,7 @@
 "permission.openSystemSettings" = "Rendszerbeállítások megnyitása";
 "permission.screenRecordingGuide" = "Rögzíti a kijelölt képernyőterületet.";
 "permission.allowScreenRecording" = "Engedélyezés";
+"permission.setupVideo" = "Beállítási videó megtekintése";
 
 "usage.guidance" = "Kattints a ? gombra a kijelölt szöveg és a képernyőképek fordításának megismeréséhez.";
 

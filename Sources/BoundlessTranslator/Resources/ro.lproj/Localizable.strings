@@ -105,6 +105,7 @@
 "permission.openSystemSettings" = "Deschide Configurări sistem";
 "permission.screenRecordingGuide" = "Capturează zona de ecran pe care o selectezi.";
 "permission.allowScreenRecording" = "Permite";
+"permission.setupVideo" = "Vizionează videoclipul de configurare";
 
 "usage.guidance" = "Apasă pe ? pentru a vedea cum traduci textul selectat și capturile de ecran.";
 

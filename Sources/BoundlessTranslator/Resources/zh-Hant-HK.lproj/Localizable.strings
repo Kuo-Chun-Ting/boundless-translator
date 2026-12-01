@@ -105,6 +105,7 @@
 "permission.screenRecordingTitle" = "允許螢幕錄製";
 "permission.screenRecordingGuide" = "擷取你選擇的螢幕區域。";
 "permission.allowScreenRecording" = "允許";
+"permission.setupVideo" = "觀看設定教學影片";
 
 "usage.guidance" = "點「？」查看選字與截圖翻譯的使用方式。";
 

@@ -44,8 +44,7 @@ private func makeBrandedWindow(_ kind: BrandedWindowKind) throws -> NSWindow {
         ).window)
     case .permission:
         return try #require(PermissionGuideWindowController(
-            configuration: PermissionGuideConfiguration(permission: .accessibility),
-            localization: testEnglishLocalization
+            interfaceLanguageSettings: makeTestInterfaceLanguageSettings()
         ).window)
     case .subscription:
         return try #require(SubscriptionWindowController(

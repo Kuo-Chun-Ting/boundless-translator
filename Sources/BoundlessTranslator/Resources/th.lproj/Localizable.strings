@@ -105,6 +105,7 @@
 "permission.openSystemSettings" = "เปิดการตั้งค่าระบบ";
 "permission.screenRecordingGuide" = "จับภาพบริเวณหน้าจอที่คุณเลือก";
 "permission.allowScreenRecording" = "อนุญาต";
+"permission.setupVideo" = "ดูวิดีโอการตั้งค่า";
 
 "usage.guidance" = "คลิก ? เพื่อดูวิธีแปลข้อความที่เลือกและภาพหน้าจอ";
 

@@ -55,8 +55,8 @@ final class AppController {
             primaryReader: AccessibilitySelectedTextReader(),
             fallbackReader: ClipboardSelectedTextReader(copier: SystemSelectedTextCopier())
         ),
-        screenshotCapture: any ScreenshotCapturing = SystemScreenshotCapture(),
-        requestSelectionPermission: @escaping @MainActor () -> Bool = { AccessibilityPermission.requestIfNeeded() },
+        screenshotCapture: (any ScreenshotCapturing)? = nil,
+        requestSelectionPermission: (@MainActor () -> Bool)? = nil,
         imageViewerController: (any ImageViewerControlling)? = nil,
         interfaceLanguageSettings: InterfaceLanguageSettings = InterfaceLanguageSettings(),
         subscriptionAccess: SubscriptionAccessController? = nil,
@@ -72,8 +72,17 @@ final class AppController {
             loadLanguages: translationEngine.loadLanguages
         )
         self.interfaceLanguageSettings = interfaceLanguageSettings
-        self.screenshotCapture = screenshotCapture
-        self.requestSelectionPermission = requestSelectionPermission
+        // One guide for both permissions, following the App's interface language.
+        // Raw command-line executables show no guide.
+        let permissionGuide = Bundle.main.bundleURL.pathExtension == "app"
+            ? PermissionGuideWindowController(interfaceLanguageSettings: interfaceLanguageSettings)
+            : nil
+        self.screenshotCapture = screenshotCapture ?? SystemScreenshotCapture(requestPermission: {
+            ScreenRecordingPermission.requestIfNeeded(guide: permissionGuide)
+        })
+        self.requestSelectionPermission = requestSelectionPermission ?? {
+            AccessibilityPermission.requestIfNeeded(guide: permissionGuide)
+        }
         let resolvedImageViewerController = imageViewerController
             ?? ImageViewerWindowController(
                 interfaceLanguageSettings: interfaceLanguageSettings
@@ -177,7 +186,7 @@ final class AppController {
         switch error {
         case SelectedTextReadError.noSelection: break
         case SelectedTextReadError.accessibilityPermissionRequired:
-            AccessibilityPermission.requestIfNeeded()
+            _ = requestSelectionPermission()
         default: showError(.verbatim(error.localizedDescription))
         }
     }

@@ -105,6 +105,7 @@
 "permission.openSystemSettings" = "Avaa Järjestelmäasetukset";
 "permission.screenRecordingGuide" = "Kaappaa valitsemasi näytön alueen.";
 "permission.allowScreenRecording" = "Salli";
+"permission.setupVideo" = "Katso käyttöönottovideo";
 
 "usage.guidance" = "Näet valitun tekstin ja näyttökuvien kääntämisohjeet klikkaamalla ?-painiketta.";
 

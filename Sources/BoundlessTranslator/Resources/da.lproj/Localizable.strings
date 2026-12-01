@@ -105,6 +105,7 @@
 "permission.openSystemSettings" = "Åbn Systemindstillinger";
 "permission.screenRecordingGuide" = "Optager det område af skærmen, du vælger.";
 "permission.allowScreenRecording" = "Tillad";
+"permission.setupVideo" = "Se konfigurationsvideoen";
 
 "usage.guidance" = "Klik på ? for at se, hvordan du oversætter markeret tekst og skærmbilleder.";
 

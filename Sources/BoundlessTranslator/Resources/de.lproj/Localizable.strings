@@ -105,6 +105,7 @@
 "permission.openSystemSettings" = "Systemeinstellungen öffnen";
 "permission.screenRecordingGuide" = "Nimmt den ausgewählten Bildschirmbereich auf.";
 "permission.allowScreenRecording" = "Erlauben";
+"permission.setupVideo" = "Einrichtungsvideo ansehen";
 
 "usage.guidance" = "Klicke auf ?, um zu sehen, wie du ausgewählten Text und Screenshots übersetzt.";
 

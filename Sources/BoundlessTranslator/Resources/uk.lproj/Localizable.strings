@@ -105,6 +105,7 @@
 "permission.openSystemSettings" = "Відкрити Системні параметри";
 "permission.screenRecordingGuide" = "Знімає вибрану область екрана.";
 "permission.allowScreenRecording" = "Дозволити";
+"permission.setupVideo" = "Переглянути відео про налаштування";
 
 "usage.guidance" = "Натисніть ?, щоб дізнатися, як перекладати виділений текст і знімки екрана.";
 

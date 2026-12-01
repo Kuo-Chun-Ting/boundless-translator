@@ -105,6 +105,7 @@
 "permission.openSystemSettings" = "Otvoriť Systémové nastavenia";
 "permission.screenRecordingGuide" = "Zachytí vybranú oblasť obrazovky.";
 "permission.allowScreenRecording" = "Povoliť";
+"permission.setupVideo" = "Prehrať video o nastavení";
 
 "usage.guidance" = "Kliknutím na ? zistíte, ako prekladať vybraný text a snímky obrazovky.";
 

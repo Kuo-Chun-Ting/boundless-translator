@@ -105,6 +105,7 @@
 "permission.openSystemSettings" = "Sistem Ayarları’nı Aç";
 "permission.screenRecordingGuide" = "Seçtiğiniz ekran bölgesini yakalar.";
 "permission.allowScreenRecording" = "İzin Ver";
+"permission.setupVideo" = "Kurulum videosunu izle";
 
 "usage.guidance" = "Seçili metni ve ekran görüntülerini nasıl çevireceğinizi görmek için ? simgesine tıklayın.";
 
