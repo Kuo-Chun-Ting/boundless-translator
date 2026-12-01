@@ -8,6 +8,7 @@ import sys
 from tempfile import TemporaryDirectory
 
 PROJECT = Path(__file__).resolve().parent
+SETUP = PROJECT / "src/first-time-setup"
 DESTINATION = PROJECT.parent / "assets/recording"
 
 
@@ -51,9 +52,9 @@ def main():
     output = DESTINATION / args.filename
     if not args.prepare_only and (args.filename == "first-time-setup.mp4" or output.exists()):
         parser.error(f"Choose a new filename. {output} is reserved or already exists.")
-    for folder in ("setup-footage", "setup-titles", "setup-audio"):
-        subprocess.run([sys.executable, PROJECT / folder / "prepare.py"], cwd=PROJECT, check=True)
-    timeline = json.loads((PROJECT / "src/setup/timeline.json").read_text())
+    for folder in ("footage", "titles", "audio"):
+        subprocess.run([sys.executable, SETUP / "prepare" / folder / "prepare.py"], cwd=PROJECT, check=True)
+    timeline = json.loads((SETUP / "timeline.json").read_text())
     check_recording_lengths(timeline)
     if args.prepare_only:
         return

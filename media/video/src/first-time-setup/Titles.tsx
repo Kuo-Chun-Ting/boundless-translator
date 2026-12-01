@@ -7,10 +7,10 @@ import {
   useCurrentFrame,
   useVideoConfig,
 } from "remotion";
-import { BrandCard } from "../components/Brand";
-import { GlassBackground } from "../components/Glass";
-import { PREVIEW_TOTAL_FRAMES } from "../scenes/Preview";
-import { clamp } from "../theme";
+import { BrandCard } from "../shared/Brand";
+import { GlassBackground } from "../shared/Glass";
+import { PREVIEW_TOTAL_FRAMES } from "../app-store-preview/scenes/Preview";
+import { clamp } from "../shared/theme";
 
 const ChapterCard = ({ id }: { id: string }) => {
   const frame = useCurrentFrame();

@@ -9,7 +9,7 @@
 | 字典介紹圖 | [模板與尺寸](dictionary.md) | 新錄影中的原始字典畫面 |
 | Settings 介紹圖 | [Glass](glass/04-settings.html) | 沿用目前畫面 |
 | 原創菜單素材 | [菜單排版](original-kit/menu.html)、[產圖程式](original-kit/render.cjs) | 依需求調整網頁文案 |
-| 預覽影片 | [影片場景](../video/src/scenes/Preview.tsx)，元件說明見 [影片來源](../video/README.md) | 錄影片段、時間軸、提示文字與位置 |
+| 預覽影片 | [影片場景](../video/src/app-store-preview/scenes/Preview.tsx)，元件說明見 [影片來源](../video/README.md) | 錄影片段、時間軸、提示文字與位置 |
 
 ## 新錄影版
 

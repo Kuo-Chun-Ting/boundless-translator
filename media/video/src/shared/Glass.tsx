@@ -5,7 +5,7 @@ import {
   useCurrentFrame,
   useVideoConfig,
 } from "remotion";
-import { clamp, colors, enter, exit } from "../theme";
+import { clamp, colors, enter, exit } from "./theme";
 
 // Ambient layer shared by every scene: the slanted glass plane and blue beam
 // from the Glass feature images, drifting slowly for the whole video.

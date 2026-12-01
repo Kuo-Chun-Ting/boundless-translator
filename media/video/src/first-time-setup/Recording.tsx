@@ -18,7 +18,7 @@ type Cue = {
   top: number;
 };
 
-// Clip-local frames. Artwork text and keycaps are editable in setup-footage/cues.json.
+// Clip-local frames. Artwork text and keycaps are editable in prepare/footage/cues.json.
 const cues: Record<string, Cue[]> = {
   "03": [
     { art: "select", from: 14, until: 106, left: 444, top: 284 },

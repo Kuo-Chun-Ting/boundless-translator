@@ -7,7 +7,8 @@ from tempfile import TemporaryDirectory
 from typing import Iterator, NamedTuple
 
 
-VIDEO = Path(__file__).resolve().parents[1]
+SETUP = Path(__file__).resolve().parents[2]
+VIDEO = SETUP.parents[1]
 PUBLIC = VIDEO / "public"
 FPS = 30
 
@@ -73,7 +74,7 @@ def render_mix(sounds: list[Sound], duration: float, destination: Path) -> None:
 
 
 def main() -> None:
-    parts = json.loads((VIDEO / "src/setup/timeline.json").read_text())
+    parts = json.loads((SETUP / "timeline.json").read_text())
     cue_sheet = json.loads(Path(__file__).with_name("cues.json").read_text())
     sounds = []
     start = 0

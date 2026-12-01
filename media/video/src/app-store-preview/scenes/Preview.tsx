@@ -1,8 +1,8 @@
 import type React from "react";
 import { AbsoluteFill, Sequence } from "remotion";
-import { GlassBackground } from "../components/Glass";
+import { GlassBackground } from "../../shared/Glass";
 import { Music } from "../components/Music";
-import { BrandCard } from "../components/Brand";
+import { BrandCard } from "../../shared/Brand";
 import { MENU_FRAMES, ScreenshotDemo } from "./ScreenshotDemo";
 import { PREVIEW_FRAMES, SelectedTextDemo } from "./SelectedTextDemo";
 

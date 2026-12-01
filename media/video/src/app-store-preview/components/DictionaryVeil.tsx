@@ -2,7 +2,7 @@ import type React from "react";
 import { useMemo } from "react";
 import { interpolate } from "remotion";
 import type { View } from "../timeline/Stage";
-import { clamp, enter, font } from "../theme";
+import { clamp, enter, font } from "../../shared/theme";
 export const NOTE = ["See definitions in your", "Mac’s built-in dictionary."];
 
 // The Mac dictionary is third-party content, so its definitions are hidden

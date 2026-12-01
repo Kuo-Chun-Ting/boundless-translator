@@ -28,17 +28,18 @@ npm run render -- my-preview.mp4
 
 | 檔案 | 用途 |
 | --- | --- |
-| `src/scenes/Preview.tsx` | 段落順序、片尾標語、配樂 |
-| `src/scenes/SelectedTextDemo.tsx` | 選字翻譯時間軸、鏡頭、提示與字典遮蔽 |
-| `src/scenes/ScreenshotDemo.tsx` | 截圖翻譯時間軸、鏡頭、提示、hover 框、字卡音效與字典遮蔽 |
+| `src/app-store-preview/scenes/Preview.tsx` | 段落順序、片尾標語、配樂 |
+| `src/app-store-preview/scenes/SelectedTextDemo.tsx` | 選字翻譯時間軸、鏡頭、提示與字典遮蔽 |
+| `src/app-store-preview/scenes/ScreenshotDemo.tsx` | 截圖翻譯時間軸、鏡頭、提示、hover 框、字卡音效與字典遮蔽 |
 | `src/Root.tsx` | 註冊正式版本及字卡音效提前格數 |
-| `src/components/` | 對話框、字典遮罩、功能標題、品牌、背景、音樂 |
-| `src/timeline/` | 片段、定格、鏡頭與閱讀時間計算 |
-| `src/theme.ts` | 1920 × 1080、30 fps、色彩與動態曲線 |
+| `src/app-store-preview/components/` | 操作提示、字典遮罩、功能標題與音樂 |
+| `src/shared/Brand.tsx`、`src/shared/Glass.tsx` | 兩支影片共用的品牌片尾與玻璃背景 |
+| `src/app-store-preview/timeline/` | 片段、定格、鏡頭與閱讀時間計算 |
+| `src/shared/theme.ts` | 1920 × 1080、30 fps、色彩與動態曲線 |
 
-改提示文字後，閱讀時間會依字數重算，仍需確認影片不超過 30 秒。更換錄影時，依新代理檔重新量測時間軸、鏡頭、游標與字典遮蔽；若解析度變更，同步調整 `theme.ts` 的 `SOURCE`。格數指 30 fps 代理檔，不是原始 MOV 的影格編號。
+改提示文字後，閱讀時間會依字數重算，仍需確認影片不超過 30 秒。更換錄影時，依新代理檔重新量測時間軸、鏡頭、游標與字典遮蔽；若解析度變更，同步調整 `src/shared/theme.ts` 的 `SOURCE`。格數指 30 fps 代理檔，不是原始 MOV 的影格編號。
 
-目錄或程式整理前後，用相同環境輸出相同格數的 PNG 比對；不要把 PNG 與有損母帶作逐像素比對。檢查聲音起點與動作時間，已有 MP4 用雜湊確認未變。
+一般預覽使用平行渲染與編碼，同一份程式重跑也可能產生不同的 MP4。需要逐格比對時，前後兩版要固定 Chromium 版本與繪圖參數，以 PNG 逐格渲染（`--image-format=png --disallow-parallel-encoding`），並在最後一道 FFmpeg 轉檔使用 `-threads:v 1`。另核對音訊、時間戳與正式成品的雜湊。
 
 [音訊授權](licenses/README.md)
 
@@ -62,14 +63,16 @@ npm run render:setup -- setup-review.mp4
 
 | 想調整的內容 | 修改位置 |
 | --- | --- |
-| 段落順序、長度與章節名稱 | `src/setup/timeline.json`。後續段落、音效起點與 MP4 章節會依格數重算。 |
+| 段落順序、長度與章節名稱 | `src/first-time-setup/timeline.json`。後續段落、音效起點與 MP4 章節會依格數重算。 |
 | 譯文停格時間 | 在時間軸調整 `08` 的 `frames`。超出原始錄影長度的部分就是停格；之後的字典畫面、點擊與片尾會跟著移動。 |
-| 過場標題、出場動畫及品牌片尾 | `src/setup/Titles.tsx`、`setup-titles/prepare.py` |
-| 操作提示的文字和按鍵 | `setup-footage/cues.json` |
-| 操作提示的位置、出現時間及字典遮蔽 | `src/setup/Recording.tsx`。時間以各剪輯片段的第一格為零。 |
-| 原始錄影剪點及個資遮罩 | `setup-footage/prepare.py`、`setup-footage/masks.py`。改剪點時，一併核對該段的格數和提示、音效位置。 |
-| 點擊、快捷鍵、快門、滑鼠停留音效 | `setup-audio/cues.json`。配樂、音量與淡入淡出在 `setup-audio/prepare.py`。 |
+| 過場標題、出場動畫及品牌片尾 | `src/first-time-setup/Titles.tsx`、`src/first-time-setup/prepare/titles/prepare.py` |
+| 操作提示的文字和按鍵 | `src/first-time-setup/prepare/footage/cues.json` |
+| 操作提示的位置、出現時間及字典遮蔽 | `src/first-time-setup/Recording.tsx`。時間以各剪輯片段的第一格為零。 |
+| 原始錄影剪點及個資遮罩 | `src/first-time-setup/prepare/footage/prepare.py`、`src/first-time-setup/prepare/footage/masks.py`。改剪點時，一併核對該段的格數和提示、音效位置。 |
+| 點擊、快捷鍵、快門、滑鼠停留音效 | `src/first-time-setup/prepare/audio/cues.json`。配樂、音量與淡入淡出在 `src/first-time-setup/prepare/audio/prepare.py`。 |
 
 改了錄影、提示圖或混音素材後，重新執行 `--prepare-only` 再預覽。完整輸出會自行準備素材。錄影來自 `../assets/recording/` 的三支設定 MOV，字典遮蔽沿用商店預覽畫面。音軌從原始配樂及音效重混，封裝時直接保留產出的 AAC。
+
+教學片尾的背景沿用商店預覽最後 45 格。`Titles.tsx` 透過 `Preview.tsx` 的 `PREVIEW_TOTAL_FRAMES` 定位；調整商店預覽長度時，也要檢查教學片尾。
 
 若修改章節起點，發布時請同步更新三語支援頁的 `data-start` 和顯示時間。

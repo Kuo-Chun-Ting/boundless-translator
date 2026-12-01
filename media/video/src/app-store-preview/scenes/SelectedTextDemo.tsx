@@ -1,11 +1,11 @@
 import { Audio } from "@remotion/media";
 import type React from "react";
 import { staticFile } from "remotion";
-import { SceneFade } from "../components/Glass";
+import { SceneFade } from "../../shared/Glass";
 import { outFrame, Stage } from "../timeline/Stage";
 import { type CamPos, timeline } from "../timeline/beats";
 import { GoldCard, GoldClick, GoldTarget, KEY_STAGGER } from "../components/Cues";
-import { STAGE } from "../theme";
+import { STAGE } from "../../shared/theme";
 import { NOTE, DictionaryVeil } from "../components/DictionaryVeil";
 import { holdFor, readChars, readTime, FADE } from "../timeline/read";
 import { AfterTitle, FeatureTitle, TITLE_HOLD } from "../components/FeatureTitle";

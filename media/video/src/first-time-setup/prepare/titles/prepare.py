@@ -5,9 +5,11 @@ from pathlib import Path
 import subprocess
 from tempfile import TemporaryDirectory
 
-PROJECT = Path(__file__).resolve().parents[1]
-TIMELINE = PROJECT / "src/setup/timeline.json"
-OUTPUT = PROJECT / "public/media/setup"
+HERE = Path(__file__).resolve().parent
+SETUP = HERE.parent.parent
+VIDEO = SETUP.parents[1]
+TIMELINE = SETUP / "timeline.json"
+OUTPUT = VIDEO / "public/media/setup"
 TITLE = "First-Time Setup"
 
 
@@ -18,7 +20,7 @@ def main():
         renderer = work / "render-title"
         subprocess.run([
             "swiftc", "-module-cache-path", work / "swift-cache",
-            PROJECT / "setup-titles/TitleArtwork.swift", "-o", renderer,
+            HERE / "TitleArtwork.swift", "-o", renderer,
         ], check=True)
         heading = work / "setup-heading.png"
         subprocess.run([renderer, TITLE, heading], check=True)

@@ -1,7 +1,7 @@
 import type React from "react";
 import { AbsoluteFill, Img, interpolate, staticFile, useCurrentFrame } from "remotion";
 import { SceneFade } from "./Glass";
-import { clamp, colors, enter, font } from "../theme";
+import { clamp, colors, enter, font } from "./theme";
 
 const rise = (frame: number, delay: number, distance: number) => ({
   opacity: interpolate(frame, [delay, delay + 12], [0, 1], { ...clamp, easing: enter }),

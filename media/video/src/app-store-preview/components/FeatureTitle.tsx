@@ -1,6 +1,6 @@
 import type React from "react";
 import { AbsoluteFill, Easing, interpolate, useCurrentFrame } from "remotion";
-import { colors, font } from "../theme";
+import { colors, font } from "../../shared/theme";
 
 // A feature chapter opens on the Glass background alone, like the brand end
 // card: the feature name, set as the end card sets "Boundless Translator",

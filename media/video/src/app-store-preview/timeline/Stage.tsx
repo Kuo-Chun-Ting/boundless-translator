@@ -8,7 +8,7 @@ import {
   staticFile,
   useCurrentFrame,
 } from "remotion";
-import { clamp, glide, SOURCE, STAGE, windowShadow } from "../theme";
+import { clamp, glide, SOURCE, STAGE, windowShadow } from "../../shared/theme";
 
 // A piece of the recording placed on the scene timeline. `at` is a source
 // frame (30 fps proxy). A playing segment shows `dur` output frames starting

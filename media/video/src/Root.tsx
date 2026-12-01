@@ -1,7 +1,7 @@
 import { Composition } from "remotion";
-import { FPS, HEIGHT, WIDTH } from "./theme";
-import { PREVIEW_TOTAL_FRAMES, Preview } from "./scenes/Preview";
-import { FirstTimeSetup, SETUP_FRAMES } from "./setup/FirstTimeSetup";
+import { FPS, HEIGHT, WIDTH } from "./shared/theme";
+import { PREVIEW_TOTAL_FRAMES, Preview } from "./app-store-preview/scenes/Preview";
+import { FirstTimeSetup, SETUP_FRAMES } from "./first-time-setup/FirstTimeSetup";
 
 export const RemotionRoot: React.FC = () => (
   <>

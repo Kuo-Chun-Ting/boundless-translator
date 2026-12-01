@@ -10,7 +10,8 @@ sys.dont_write_bytecode = True
 from masks import accessibility_masks, language_masks, screen_recording_masks
 
 HERE = Path(__file__).resolve().parent
-VIDEO = HERE.parent
+SETUP = HERE.parent.parent
+VIDEO = SETUP.parents[1]
 MEDIA = VIDEO.parent
 APP_STORE = MEDIA.parent / "app-store"
 RAW = MEDIA / "assets/recording"

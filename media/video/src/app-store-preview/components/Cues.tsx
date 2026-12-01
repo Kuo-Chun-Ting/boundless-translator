@@ -1,8 +1,8 @@
 import type React from "react";
 import { interpolate, useCurrentFrame } from "remotion";
 import type { View } from "../timeline/Stage";
-import { clamp, enter, exit, font } from "../theme";
-import { gold } from "../theme";
+import { clamp, enter, exit, font } from "../../shared/theme";
+import { gold } from "../../shared/theme";
 
 // White speech bubbles stand out against the cream menu. Their gold rim
 // and glow match the beams and capture frame in the Glass feature images.
