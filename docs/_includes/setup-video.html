@@ -4,4 +4,4 @@
        src="{{ '/assets/first-time-setup.mp4' | relative_url }}"></video>
 <button type="button" hidden aria-label="{{ site.data.home[page.lang].play }} {{ include.title }}"><span aria-hidden="true">▶</span></button>
 </div>
-<script defer src="{{ '/assets/setup-video.js' | relative_url }}"></script>
+<script defer src="{{ '/assets/setup-video.js' | relative_url }}?v={{ site.time | date: '%s' }}"></script>

@@ -13,27 +13,33 @@ permalink: /en/support/
 {% include setup-video.html title="Initial setup" %}
 <div class="setup-steps" markdown="1">
 
-### Choose your languages <button type="button" data-start="0" aria-controls="setup-video">0:00</button>
+<details markdown="1">
+<summary markdown="span">Choose your languages <button type="button" data-start="0" aria-controls="setup-video">0:00</button></summary>
 
 1. Open Boundless Translator. The language settings appear on first launch.
 2. Under Translate From, choose the language of the original text.
 3. Under Translate To, choose the language you want to read.
+</details>
 
-### Allow Accessibility access <button type="button" data-start="12.033333" aria-controls="setup-video">0:12</button>
+<details markdown="1">
+<summary markdown="span">Allow Accessibility access <button type="button" data-start="12.033333" aria-controls="setup-video">0:12</button></summary>
 
 1. Select some text in another app and press `⌘ ⇧ 1`.
 2. In the Allow Accessibility window, click Open System Settings.
 3. If Boundless Translator is missing from the list, click the + below it. Use Touch ID or enter your password if prompted, then add Boundless Translator from Applications.
 4. Make sure the switch next to Boundless Translator is on, then close System Settings.
 5. Return to the original app, select the text again, and press `⌘ ⇧ 1` to see the translation.
+</details>
 
-### Allow Screen Recording <button type="button" data-start="40.466667" aria-controls="setup-video">0:40</button>
+<details markdown="1">
+<summary markdown="span">Allow Screen Recording <button type="button" data-start="40.466667" aria-controls="setup-video">0:40</button></summary>
 
 1. With the content you want to translate on screen, press `⌘ ⇧ 2`. Click Allow in the Boundless Translator window, then click Open System Settings in the macOS prompt.
 2. Turn on the switch next to Boundless Translator. Use Touch ID or enter your password if prompted.
 3. If macOS asks you to restart the app, click Quit & Reopen. Once the app reopens, return to the content you want to translate.
 4. Press `⌘ ⇧ 2` again and drag to capture the area. The first few times you use screenshot translation, your Mac may need time to prepare its text recognition models. When “Preparing recognition models…” disappears, you can select text to translate.
 5. Hover over a word to see its translation, or drag to translate a passage.
+</details>
 
 </div>
 </div>
@@ -86,9 +92,9 @@ Preferences sets the default languages for new windows. Changing languages in a 
 
 Available languages depend on your macOS version. Translate From and Translate To in Preferences list the languages you can use on your Mac.
 
-- **Selected text:** languages macOS can translate. See [Apple’s list](https://www.apple.com/macos/feature-availability/#translate-system-wide-translation). Some languages require Apple Intelligence; see [Apple’s requirements](https://support.apple.com/121115).
-- **Screenshot:** the text in the image must be a language macOS can both recognize and translate.
-- **App interface:** all macOS system languages. It follows macOS by default; change it in Preferences → App Language.
+- **Selected text** Languages macOS can translate. See [Apple’s list](https://www.apple.com/macos/feature-availability/#translate-system-wide-translation). Some languages require Apple Intelligence; see [Apple’s requirements](https://support.apple.com/121115).
+- **Screenshot** The text in the image must be a language macOS can both recognize and translate.
+- **App interface** All macOS system languages. It follows macOS by default; change it in Preferences → App Language.
 </details>
 
 <details markdown="1">
