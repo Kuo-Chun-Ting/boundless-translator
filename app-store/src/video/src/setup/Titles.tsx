@@ -1,0 +1,71 @@
+import {
+  AbsoluteFill,
+  Img,
+  interpolate,
+  Sequence,
+  staticFile,
+  useCurrentFrame,
+  useVideoConfig,
+} from "remotion";
+import { BrandCard } from "../components/Brand";
+import { GlassBackground } from "../components/Glass";
+import { PREVIEW_TOTAL_FRAMES } from "../scenes/Preview";
+import { clamp } from "../theme";
+
+const ChapterCard = ({ id }: { id: string }) => {
+  const frame = useCurrentFrame();
+  const { fps, durationInFrames } = useVideoConfig();
+  const rise = interpolate(frame, [0, 0.4 * fps], [18, 0], clamp);
+  const opacity = interpolate(
+    frame,
+    [0, 0.4 * fps, durationInFrames - 0.3 * fps, durationInFrames],
+    [0, 1, 1, 0],
+    clamp,
+  );
+
+  // The original 4:2:0 overlay aligned each layer's top left to an even pixel.
+  const labelStyle = (centerOffset: number): React.CSSProperties => ({
+    position: "absolute",
+    left: "50%",
+    top: "50%",
+    transform: `translate(round(down, -50%, 2px), round(down, calc(-50% + ${centerOffset + rise}px), 2px))`,
+    opacity,
+  });
+  return (
+    <AbsoluteFill>
+      <Img
+        src={staticFile("setup-titles/background.png")}
+        style={{ width: "100%", height: "100%" }}
+      />
+      <Img
+        src={staticFile("media/setup/setup-heading.png")}
+        style={labelStyle(-42)}
+      />
+      <Img
+        src={staticFile(`media/setup/subtitle-${id}.png`)}
+        style={labelStyle(58)}
+      />
+    </AbsoluteFill>
+  );
+};
+
+export const SetupTitle = ({ id }: { id: string }) => {
+  const { durationInFrames } = useVideoConfig();
+  if (id === "09") {
+    // The setup guide originally used the final 45 frames of the App Store preview.
+    const offset = PREVIEW_TOTAL_FRAMES - durationInFrames;
+    return (
+      <>
+        <Sequence
+          name="Preview background"
+          from={-offset}
+          durationInFrames={PREVIEW_TOTAL_FRAMES}
+        >
+          <GlassBackground />
+        </Sequence>
+        <BrandCard tagline="Translate in any app or website." end />
+      </>
+    );
+  }
+  return <ChapterCard id={id} />;
+};

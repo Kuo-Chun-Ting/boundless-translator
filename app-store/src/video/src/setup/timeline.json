@@ -1,0 +1,12 @@
+[
+  {"id": "00", "frames": 60, "chapter": "Choose Your Languages"},
+  {"id": "01", "frames": 301, "name": "Language preferences"},
+  {"id": "02", "frames": 60, "chapter": "Allow Accessibility Access"},
+  {"id": "03", "frames": 793, "name": "Selected text and dictionary"},
+  {"id": "04", "frames": 60, "chapter": "Allow Screen Recording"},
+  {"id": "05", "frames": 253, "name": "Request recording permission"},
+  {"id": "06", "frames": 375, "name": "Grant permission and reopen"},
+  {"id": "07", "frames": 302, "name": "Capture and prepare recognition"},
+  {"id": "08", "frames": 388, "name": "Hover, select and open dictionary", "hold": {"at": 189, "sourceFrames": 343}},
+  {"id": "09", "frames": 45, "name": "Credits"}
+]

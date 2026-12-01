@@ -1,0 +1,9 @@
+{
+  "select": {"text": "Select text to translate", "keys": ["⌘", "⇧", "1"]},
+  "retry": {"text": "Select the text again", "keys": ["⌘", "⇧", "1"]},
+  "lookup": {"text": "Open dictionary", "keys": []},
+  "capture": {"text": "Capture a region", "keys": ["⌘", "⇧", "2"]},
+  "hint": {"text": "Your Mac may need extra time to prepare text recognition on the first few captures.", "keys": []},
+  "hover": {"text": "Hover to translate", "keys": []},
+  "drag": {"text": "Drag to translate a passage", "keys": []}
+}

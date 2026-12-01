@@ -31,6 +31,7 @@
     "lint": "eslint src && tsc",
     "prepare-media": "./prepare-media.sh",
     "render": "./render-previews.sh",
+    "render:setup": "python3 render-setup.py",
     "prepare-sfx": "./prepare-sfx.sh"
   },
   "allowScripts": {

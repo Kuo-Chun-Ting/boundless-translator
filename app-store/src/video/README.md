@@ -1,6 +1,6 @@
-# 預覽影片製作
+# App Store 預覽與支援頁影片
 
-正式成品是 [preview.mp4](../../video/preview.mp4)，29.9 秒，使用 shoo 字卡音效與底部單行音樂署名。署名含曲名、作者、來源、授權網址與節錄／淡入淡出說明。只註冊 `PreviewShoo`。
+App Store 的成品是 [preview.mp4](../../video/preview.mp4)，29.9 秒，使用 shoo 字卡音效與底部單行音樂署名。署名含曲名、作者、來源、授權網址與節錄／淡入淡出說明。在 Remotion Studio 選 `PreviewShoo` 可預覽商店影片，選 `FirstTimeSetup` 可預覽支援頁教學。
 
 新版先另存；使用者明確要求取代後才更新正式檔。來源維護一份，提交依使用者指示。
 
@@ -41,3 +41,35 @@ npm run render -- my-preview.mp4
 目錄或程式整理前後，用相同環境輸出相同格數的 PNG 比對；不要把 PNG 與有損母帶作逐像素比對。檢查聲音起點與動作時間，已有 MP4 用雜湊確認未變。
 
 [音訊授權](licenses/README.md)
+
+## 首次設定教學
+
+使用 macOS、Swift、Python 3.9 或更新版、Node 與 FFmpeg。在本目錄執行：
+
+```sh
+npm ci
+npm run render:setup -- --prepare-only
+npm run dev
+```
+
+在 Studio 選 `FirstTimeSetup`，可逐格查看提示、遮罩與停格。要輸出完整影片，執行：
+
+```sh
+npm run render:setup -- setup-review.mp4
+```
+
+成品會另存到 `../../assets/recording/setup-review.mp4`。每次請用新檔名。支援頁使用 `docs/assets/first-time-setup.mp4`，發布時再替換。
+
+| 想調整的內容 | 修改位置 |
+| --- | --- |
+| 段落順序、長度與章節名稱 | `src/setup/timeline.json`。後續段落、音效起點與 MP4 章節會依格數重算。 |
+| 譯文停格時間 | 在時間軸調整 `08` 的 `frames`。超出原始錄影長度的部分就是停格；之後的字典畫面、點擊與片尾會跟著移動。 |
+| 過場標題、出場動畫及品牌片尾 | `src/setup/Titles.tsx`、`setup-titles/prepare.py` |
+| 操作提示的文字和按鍵 | `setup-footage/cues.json` |
+| 操作提示的位置、出現時間及字典遮蔽 | `src/setup/Recording.tsx`。時間以各剪輯片段的第一格為零。 |
+| 原始錄影剪點及個資遮罩 | `setup-footage/prepare.py`、`setup-footage/masks.py`。改剪點時，一併核對該段的格數和提示、音效位置。 |
+| 點擊、快捷鍵、快門、滑鼠停留音效 | `setup-audio/cues.json`。配樂、音量與淡入淡出在 `setup-audio/prepare.py`。 |
+
+改了錄影、提示圖或混音素材後，重新執行 `--prepare-only` 再預覽。完整輸出會自行準備素材。錄影來自 `../../assets/recording/` 的三支設定 MOV，字典遮蔽沿用商店預覽畫面。音軌從原始配樂及音效重混，封裝時直接保留產出的 AAC。
+
+若修改章節起點，發布時請同步更新三語支援頁的 `data-start` 和顯示時間。舊剪輯腳本保存在 [setup-archive](setup-archive/README.md)。
