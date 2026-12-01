@@ -11,8 +11,9 @@ from masks import accessibility_masks, language_masks, screen_recording_masks
 
 HERE = Path(__file__).resolve().parent
 VIDEO = HERE.parent
-APP_STORE = VIDEO.parents[1]
-RAW = APP_STORE / "assets/recording"
+MEDIA = VIDEO.parent
+APP_STORE = MEDIA.parent / "app-store"
+RAW = MEDIA / "assets/recording"
 OUTPUT = VIDEO / "public/media/setup"
 SCREEN = "screenshot translation permission setting.mov"
 

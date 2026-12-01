@@ -11,10 +11,10 @@
 
 新版先另存供 review；使用者明確要求取代後，才更新 `image/` 的正式檔案。提交依使用者指示，只有已提交版本能從 Git 找回。
 
-[製作方式](../src/image/README.md)
+[製作方式](../../media/image/README.md)
 
 ## 訂閱審核
 
 [subscription.jpg](subscription.jpg)（1440 × 900）上傳至 App Store Connect 年訂閱的 **Review Information → Screenshot**，不放在公開商品頁，也不加入功能介紹圖編號。
 
-由[原始截圖](../assets/screenshots/subscription.jpg)等比例縮小並左右補白，保留完整視窗。
+由[原始截圖](../../media/assets/screenshots/subscription.jpg)等比例縮小並左右補白，保留完整視窗。

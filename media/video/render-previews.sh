@@ -14,7 +14,7 @@ case "$mode" in
   ''|--encode-only) ;;
   *) echo 'Unknown option.' >&2; exit 1 ;;
 esac
-dest=../../video
+dest=../../app-store/video
 output="$dest/$name"
 if [ -e "$output" ]; then
   echo "Refusing to overwrite: $output" >&2

@@ -8,7 +8,7 @@ import sys
 from tempfile import TemporaryDirectory
 
 PROJECT = Path(__file__).resolve().parent
-DESTINATION = PROJECT.parent.parent / "assets/recording"
+DESTINATION = PROJECT.parent / "assets/recording"
 
 
 def chapter_metadata(parts):
@@ -50,7 +50,7 @@ def main():
         parser.error("Pass an MP4 filename without a directory.")
     output = DESTINATION / args.filename
     if not args.prepare_only and (args.filename == "first-time-setup.mp4" or output.exists()):
-        parser.error(f"Choose a new filename; {output.name} is reserved or already exists.")
+        parser.error(f"Choose a new filename. {output} is reserved or already exists.")
     for folder in ("setup-footage", "setup-titles", "setup-audio"):
         subprocess.run([sys.executable, PROJECT / folder / "prepare.py"], cwd=PROJECT, check=True)
     timeline = json.loads((PROJECT / "src/setup/timeline.json").read_text())

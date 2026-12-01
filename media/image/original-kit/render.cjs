@@ -3,7 +3,7 @@ const path = require('node:path');
 const {pathToFileURL} = require('node:url');
 const {chromium} = require('playwright');
 
-const kit = path.resolve(__dirname, '../../../assets/original-kit');
+const kit = path.resolve(__dirname, '../../assets/original-kit');
 
 /** @param {import('playwright').Page} page @param {string} file */
 async function load(page, file) {

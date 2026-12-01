@@ -1,6 +1,6 @@
 # App Store 預覽與支援頁影片
 
-App Store 的成品是 [preview.mp4](../../video/preview.mp4)，29.9 秒，使用 shoo 字卡音效與底部單行音樂署名。署名含曲名、作者、來源、授權網址與節錄／淡入淡出說明。在 Remotion Studio 選 `PreviewShoo` 可預覽商店影片，選 `FirstTimeSetup` 可預覽支援頁教學。
+App Store 的成品是 [preview.mp4](../../app-store/video/preview.mp4)，29.9 秒，使用 shoo 字卡音效與底部單行音樂署名。署名含曲名、作者、來源、授權網址與節錄／淡入淡出說明。在 Remotion Studio 選 `PreviewShoo` 可預覽商店影片，選 `FirstTimeSetup` 可預覽支援頁教學。
 
 新版先另存；使用者明確要求取代後才更新正式檔。來源維護一份，提交依使用者指示。
 
@@ -16,9 +16,9 @@ npx remotion compositions src/index.ts
 npm run render -- my-preview.mp4
 ```
 
-- `prepare-media.sh` 將 `../../assets/recording/` 轉成 `public/media/` 的 30 fps 代理檔；檔案已更新則跳過。
+- `prepare-media.sh` 將 `../assets/recording/` 轉成 `public/media/` 的 30 fps 代理檔；檔案已更新則跳過。
 - `npm run render -- my-preview.mp4 --encode-only` 只重新編碼同名母帶，限母帶存在且輸出 MP4 尚不存在時使用。
-- 成品寫到 `../../video/`，檔案已存在即拒絕覆蓋。母帶放 `out/<成品名稱>-master.mov`，屬於可重製暫存，不納入 Git；清除後須先完整渲染。
+- 成品寫到 `../../app-store/video/`，檔案已存在即拒絕覆蓋。母帶放 `out/<成品名稱>-master.mov`，屬於可重製暫存，不納入 Git；清除後須先完整渲染。
 - `prepare-sfx.sh`、`prepare-card-sfx.sh` 從 `sfx-source/` 重製音效。操作音效在 `public/sfx/ui/`，字卡音效在 `public/sfx/kenney/`，配樂在 `public/audio/`。
 - 單格檢查：`npx remotion still PreviewShoo /tmp/preview.png --frame=140`。
 
@@ -58,7 +58,7 @@ npm run dev
 npm run render:setup -- setup-review.mp4
 ```
 
-成品會另存到 `../../assets/recording/setup-review.mp4`。每次請用新檔名。支援頁使用 `docs/assets/first-time-setup.mp4`，發布時再替換。
+成品會另存到 `../assets/recording/setup-review.mp4`。每次請用新檔名。支援頁使用 [first-time-setup.mp4](../../docs/assets/first-time-setup.mp4)，發布時再替換。
 
 | 想調整的內容 | 修改位置 |
 | --- | --- |
@@ -70,6 +70,6 @@ npm run render:setup -- setup-review.mp4
 | 原始錄影剪點及個資遮罩 | `setup-footage/prepare.py`、`setup-footage/masks.py`。改剪點時，一併核對該段的格數和提示、音效位置。 |
 | 點擊、快捷鍵、快門、滑鼠停留音效 | `setup-audio/cues.json`。配樂、音量與淡入淡出在 `setup-audio/prepare.py`。 |
 
-改了錄影、提示圖或混音素材後，重新執行 `--prepare-only` 再預覽。完整輸出會自行準備素材。錄影來自 `../../assets/recording/` 的三支設定 MOV，字典遮蔽沿用商店預覽畫面。音軌從原始配樂及音效重混，封裝時直接保留產出的 AAC。
+改了錄影、提示圖或混音素材後，重新執行 `--prepare-only` 再預覽。完整輸出會自行準備素材。錄影來自 `../assets/recording/` 的三支設定 MOV，字典遮蔽沿用商店預覽畫面。音軌從原始配樂及音效重混，封裝時直接保留產出的 AAC。
 
-若修改章節起點，發布時請同步更新三語支援頁的 `data-start` 和顯示時間。舊剪輯腳本保存在 [setup-archive](setup-archive/README.md)。
+若修改章節起點，發布時請同步更新三語支援頁的 `data-start` 和顯示時間。

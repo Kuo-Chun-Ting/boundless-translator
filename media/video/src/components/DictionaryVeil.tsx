@@ -7,7 +7,7 @@ export const NOTE = ["See definitions in your", "Mac’s built-in dictionary."];
 
 // The Mac dictionary is third-party content, so its definitions are hidden
 // under the same gold dust as the Glass dictionary image
-// (app-store/src/image/glass/dictionary-blur-options.html, #option-2-dust): a blur, a
+// (media/image/glass/dictionary-blur-options.html, #option-2-dust): a blur, a
 // light mist, seeded motes in the wizard's beam colours, and a note in the
 // page ink.
 // Same text colour and weight as the action cues.

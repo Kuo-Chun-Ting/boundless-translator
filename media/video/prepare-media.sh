@@ -19,6 +19,6 @@ proxy() {
   echo "wrote $out"
 }
 
-recording=../../assets/recording
+recording=../assets/recording
 proxy "$recording/selected-text-translation.mov" preview-selected
 proxy "$recording/screenshot-translation.mov" menu-screenshot

@@ -13,7 +13,7 @@
 
 ## 新錄影版
 
-[Glass 排版](glass/recording.html)使用新錄影擷取的畫面，產出[四張正式圖](../../image/index.html)，Settings 沿用。
+[Glass 排版](glass/recording.html)使用新錄影擷取的畫面，產出[四張正式圖](../../app-store/image/index.html)，Settings 沿用。
 
 ### Glass 設計原則
 
@@ -25,16 +25,16 @@
 
 字典頁沿用左右兩個情境，原生介面使用相同縮放比例、主視窗頂端對齊；保留真實卡片位置與外框，釋義沿用目前模板遮蔽。完成後逐張核對文字、邊緣與效果，避免框線或光束遮住結果。
 
-執行 `node app-store/src/image/render.cjs` 可逐像素比對現有成圖。另存新版的指令見下方。來源時間點見[擷取紀錄](../../assets/screenshots/README.md)。
+執行 `node media/image/render.cjs` 可逐像素比對現有成圖。另存新版的指令見下方。來源時間點見[擷取紀錄](../assets/screenshots/README.md)。
 
 ## 目前採用版本
 
-正式採用選字、截圖、字典與設定四張 [Glass 圖片](../../image/index.html)。
+正式採用選字、截圖、字典與設定四張 [Glass 圖片](../../app-store/image/index.html)。
 
 字典採用 Claude 的金色光塵（dust）樣式，提示為「See definitions in your Mac’s built-in dictionary.」。來源是 `glass/dictionary-blur-options.html` 的 `#option-2-dust`，成圖為 `03-dictionary.png`。原始截圖保留，模板只留下 dust 版面。
 
 ```sh
-node app-store/src/image/render.cjs --write --out image/next
+node media/image/render.cjs --write --out image/next
 ```
 
 只重製字典時，加上 `--dictionary-dust`。
@@ -47,4 +47,4 @@ node app-store/src/image/render.cjs --write --out image/next
 
 在本目錄執行 `npm ci`，首次使用執行 `npx playwright install chromium`。`npm run check` 只比對正式 Glass 四張，不覆寫成品。
 
-另存成品必須同時提供 `--write --out <新目錄>`。相對路徑以 `app-store/` 為基準，也可指定絕對路徑。目錄已存在即拒絕寫入；不提供 `--out` 也不會覆蓋舊圖。直接輸出四張 Glass PNG。原 `--recording` 仍可使用，效果與預設相同。若渲染失敗留下不完整目錄，檢查後清理或另選新目錄重跑。原創菜單用 `node original-kit/render.cjs` 重製，會更新 `../../assets/original-kit/` 的菜單圖片與預覽。
+另存成品必須同時提供 `--write --out <新目錄>`。相對路徑以 `app-store/` 為基準，也可指定絕對路徑。目錄已存在即拒絕寫入；不提供 `--out` 也不會覆蓋舊圖。直接輸出四張 Glass PNG。原 `--recording` 仍可使用，效果與預設相同。若渲染失敗留下不完整目錄，檢查後清理或另選新目錄重跑。原創菜單用 `node original-kit/render.cjs` 重製，會更新 `../assets/original-kit/` 的菜單圖片與預覽。

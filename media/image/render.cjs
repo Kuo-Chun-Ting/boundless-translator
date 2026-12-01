@@ -4,7 +4,7 @@ const {pathToFileURL} = require('node:url');
 const {chromium} = require('playwright');
 const {PNG} = require('pngjs');
 
-const root = path.resolve(__dirname, '../..');
+const appStore = path.resolve(__dirname, '../../app-store');
 const write = process.argv.includes('--write');
 const dictionaryDust = process.argv.includes('--dictionary-dust');
 
@@ -20,7 +20,7 @@ function createOutputDirectory() {
   if (!write && index !== -1) throw Error('--out requires --write.');
   if (!write) return undefined;
   if (!value || value.startsWith('--')) throw Error('--write requires --out <new-directory>.');
-  const directory = path.resolve(root, value);
+  const directory = path.resolve(appStore, value);
   if (fs.existsSync(directory)) throw Error(`Refusing to overwrite existing directory: ${directory}`);
   fs.mkdirSync(path.dirname(directory), {recursive: true});
   fs.mkdirSync(directory);
@@ -29,30 +29,30 @@ function createOutputDirectory() {
 
 /** @param {string} output @param {string | undefined} directory @returns {string} */
 function outputPath(output, directory) {
-  if (!directory) return path.join(root, output);
+  if (!directory) return path.join(appStore, output);
   return path.join(directory, path.basename(output));
 }
 
 /** @returns {Array<{source: string, output: string, kind?: string}>} */
 function listPages() {
   if (dictionaryDust) return [{
-    source: 'src/image/glass/dictionary-blur-options.html', selector: '#option-2-dust',
+    source: 'glass/dictionary-blur-options.html', selector: '#option-2-dust',
     output: 'image/03-dictionary.png',
   }];
   return [
     ...[['selection', '01-selection'], ['screenshot', '02-screenshot']].map(([selector, name]) => ({
-      source: 'src/image/glass/recording.html', selector: `#${selector}`,
+      source: 'glass/recording.html', selector: `#${selector}`,
       output: `image/${name}.png`,
       kind: selector === 'screenshot' ? 'recording-menu' : undefined,
     })),
-    {source: 'src/image/glass/dictionary-blur-options.html', selector: '#option-2-dust', output: 'image/03-dictionary.png'},
-    {source: 'src/image/glass/04-settings.html', output: 'image/04-settings.png'},
+    {source: 'glass/dictionary-blur-options.html', selector: '#option-2-dust', output: 'image/03-dictionary.png'},
+    {source: 'glass/04-settings.html', output: 'image/04-settings.png'},
   ];
 }
 
 /** @param {import('playwright').Page} page @param {string} source @returns {Promise<Buffer>} */
 async function renderLayout(page, source, selector = '.slide', selectedScreenshot) {
-  await page.goto(pathToFileURL(path.join(root, source)).href);
+  await page.goto(pathToFileURL(path.join(__dirname, source)).href);
   if (selector === '#option-2-dust') {
     // Keep the approved image's document Y origin at 1.6x rasterization.
     // Moving it from 1032 to 0 changes subpixel rounding, even after scrolling.
@@ -148,7 +148,7 @@ async function main() {
       if (write) {
         fs.mkdirSync(path.dirname(destination), {recursive: true});
         fs.writeFileSync(destination, output, {flag: 'wx'});
-        console.log(`Wrote ${path.relative(root, destination)}`);
+        console.log(`Wrote ${path.relative(appStore, destination)}`);
       } else {
         const different = countDifferentPixels(output, fs.readFileSync(destination));
         if (different) failures++;

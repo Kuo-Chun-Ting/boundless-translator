@@ -11,10 +11,10 @@
       "file": "screenshot-menu.html",
       "type": "original webpage with raster menu",
       "image": "menu.png",
-      "source": "../../src/image/original-kit/menu.html",
+      "source": "../../image/original-kit/menu.html",
       "preview": "screenshot-menu-preview.png",
       "title": "あかり食堂",
-      "illustration": "Original SVG illustration in src/image/original-kit/menu.html, authored by Claude",
+      "illustration": "Original SVG illustration in media/image/original-kit/menu.html, authored by Claude",
       "phrase": "焼き野菜カレー",
       "dictionaryWord": "カレー",
       "captionPlacement": "Action cues appear in the video; the menu webpage remains unchanged."

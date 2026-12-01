@@ -1,6 +1,6 @@
 import { Easing } from "remotion";
 
-// Glass palette from app-store/src/image/glass/*.html.
+// Glass palette from media/image/glass/*.html.
 export const colors = {
   page: "#f3f8ff",
   ink: "#10295d",
@@ -45,7 +45,7 @@ export const FPS = 30;
 export const STAGE = { x: 80, y: 44, w: 1760, h: 992 };
 
 // Warm gold used for every action cue, as in the Glass feature images
-// (app-store/src/image/components/beams.js, selected-text-arrow.js, the capture frame).
+// (media/image/components/beams.js, selected-text-arrow.js, the capture frame).
 export const gold = {
   light: "#ffeac0",
   mid: "#f4ce85",
