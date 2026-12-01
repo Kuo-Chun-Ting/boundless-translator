@@ -7,14 +7,14 @@ lang: en
 permalink: /en/support/
 ---
 
-## First-time setup
+## First-Time Setup
 
 <div class="setup-guide" markdown="0">
-{% include setup-video.html title="First-time setup" %}
+{% include setup-video.html title="First-Time Setup" %}
 <div class="setup-steps" markdown="1">
 
 <details markdown="1">
-<summary markdown="span">Choose your languages <button type="button" data-start="0" aria-controls="setup-video">0:00</button></summary>
+<summary markdown="span">Choose Your Languages <button type="button" data-start="0" aria-controls="setup-video">0:00</button></summary>
 
 1. Open Boundless Translator. The language settings appear on first launch.
 2. Under Translate From, choose the language of the original text.
@@ -22,7 +22,7 @@ permalink: /en/support/
 </details>
 
 <details markdown="1">
-<summary markdown="span">Allow Accessibility access <button type="button" data-start="12.033333" aria-controls="setup-video">0:12</button></summary>
+<summary markdown="span">Allow Accessibility Access <button type="button" data-start="12.033333" aria-controls="setup-video">0:12</button></summary>
 
 1. Select some text in another app and press `⌘ ⇧ 1`.
 2. In the Allow Accessibility window, click Open System Settings.
@@ -53,7 +53,7 @@ permalink: /en/support/
 - **Custom shortcuts** Go to Preferences. Click “?” there for instructions.
 {: .labels}
 
-## Common questions
+## Common Questions
 
 <details markdown="1">
 <summary markdown="span">macOS asks me to download a language</summary>
