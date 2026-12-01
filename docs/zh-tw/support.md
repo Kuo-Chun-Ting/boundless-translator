@@ -95,6 +95,7 @@ macOS 需要先在這台 Mac 上準備辨識模型。辨識會用到數個模型
 - **選字翻譯**macOS 能翻譯的語言，見 [Apple 翻譯語言清單](https://www.apple.com/macos/feature-availability/#translate-system-wide-translation)。部分語言需要啟用 Apple Intelligence，見 [Apple 說明](https://support.apple.com/zh-tw/121115)。
 - **截圖翻譯**原文必須是 macOS 能辨識、也能翻譯的語言。
 - **App 介面**支援所有 macOS 系統語言，預設跟隨 macOS，可在「偏好設定」→「介面語言」切換。
+{: .labels}
 </details>
 
 <details markdown="1">

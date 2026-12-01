@@ -95,6 +95,7 @@ Available languages depend on your macOS version. Translate From and Translate T
 - **Selected text** Languages macOS can translate. See [Apple’s list](https://www.apple.com/macos/feature-availability/#translate-system-wide-translation). Some languages require Apple Intelligence; see [Apple’s requirements](https://support.apple.com/121115).
 - **Screenshot** The text in the image must be a language macOS can both recognize and translate.
 - **App interface** All macOS system languages. It follows macOS by default; change it in Preferences → App Language.
+{: .labels}
 </details>
 
 <details markdown="1">

@@ -107,14 +107,18 @@ h1, h2, h3 { color: var(--ink); font-weight: 700; letter-spacing: var(--tracking
 .setup-steps li:not(:last-child)::after { content: ""; position: absolute; left: 12.5px; top: calc(.15em + 30px); bottom: calc(4px - .15em); width: 1px; background: color-mix(in srgb, var(--link) 30%, var(--line)); }
 .setup-steps li:last-child { padding-bottom: 4px; }
 
-/* Open cards: divider under the title. FAQ answers are quieter than questions. */
+/* Open cards: divider under the title. FAQ answers are quieter than questions.
+   .labels: a list of bold labels with descriptions, in two columns. */
 .prose details[open] > summary { border-bottom: 1px solid var(--line); margin-bottom: 16px; }
 .prose > details > :not(summary) { color: var(--muted); font-size: .95rem; }
-.prose > details ul { list-style: none; padding: 0; }
-.prose > details li { position: relative; margin: 0 !important; padding: 10px 0 10px 7.5em; border-top: 1px solid var(--line); }
-.prose > details li strong { position: absolute; left: 0; color: var(--ink); }
+.labels { list-style: none; padding: 0 !important; }
+.labels li { position: relative; margin: 0 !important; padding: 10px 0 10px 7.5em; border-top: 1px solid var(--line); }
+.labels li strong { position: absolute; left: 0; color: var(--ink); }
+.labels li:last-child { border-bottom: 1px solid var(--line); }
+details .labels li:last-child { border-bottom: 0; }
+:root:lang(en) .labels li { padding-left: 9.5em; }
 .prose a[href^="http"]::after { content: "↗"; margin-left: 1px; font-size: .8em; }
 @media (max-width: 600px) {
-  .prose > details li { padding-left: 0; }
-  .prose > details li strong { position: static; display: block; }
+  .labels li { padding-left: 0 !important; }
+  .labels li strong { position: static; display: block; }
 }

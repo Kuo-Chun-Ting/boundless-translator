@@ -19,9 +19,10 @@ Boundless Translator does not require an account, and the developer operates no 
 
 ## Handling translation content
 
-- **Selected text:** read through macOS Accessibility. If needed, the app simulates Command-C and reads the clipboard. It saves the existing clipboard contents in memory before copying and restores them right after reading the text, provided no later clipboard update has been observed. Other copy operations at the same time or later can still affect restoration.
-- **Screenshots:** captured with the macOS region-capture tool and recognized on device with Apple Vision. The temporary file is deleted after capture. No screenshot or translation history is kept or sent to the developer.
-- **Translation, speech, and Lookup:** provided by Apple system features and services, which Apple handles under the [Apple Privacy Policy](https://www.apple.com/legal/privacy/).
+- **Selected text** Read through macOS Accessibility. If needed, the app simulates Command-C to get the text from the clipboard. Your existing clipboard contents are held only in memory and restored right after the text is read. Other copy operations at the same time or later can affect restoration.
+- **Screenshots** Captured with the macOS region-capture tool and recognized on device with Apple Vision. The temporary file is deleted after capture. No screenshot or translation history is kept or sent to the developer.
+- **System services** Translation, speech, and Lookup are provided by Apple system features and services, which Apple handles under the [Apple Privacy Policy](https://www.apple.com/legal/privacy/).
+{: .labels}
 
 ## Local data
 
@@ -35,8 +36,9 @@ The Mac App Store edition uses Apple StoreKit for purchases, renewals, restorati
 
 ## Permissions
 
-- **Accessibility:** reads selected text and simulates Command-C when needed.
-- **Screen Recording:** captures a screen region for screenshot translation.
+- **Accessibility** Reads selected text and simulates Command-C when needed.
+- **Screen Recording** Captures a screen region for screenshot translation.
+{: .labels}
 
 Change these in System Settings → Privacy & Security. Turning a permission off stops the related feature from working.
 
