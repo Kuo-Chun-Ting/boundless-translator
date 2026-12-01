@@ -2,7 +2,7 @@
 layout: page
 kind: support
 title: Support
-lead: Requires Apple silicon (M1 or later) and macOS 15 or later. Translation in the Mac App Store edition requires an annual subscription.
+lead: Requires a Mac with Apple silicon and macOS 15 or later. Translation in the Mac App Store edition requires an annual subscription.
 lang: en
 permalink: /en/support/
 ---
@@ -42,12 +42,7 @@ Preferences sets the default languages for new windows. Changing languages in a 
 <details markdown="1">
 <summary markdown="span">Which languages are supported?</summary>
 
-Available languages depend on your macOS version. Translate From and Translate To in Preferences list the languages you can use on your Mac.
-
-- **Selected text** Languages macOS can translate. See [Apple’s list](https://www.apple.com/macos/feature-availability/#translate-system-wide-translation). Some languages require Apple Intelligence; see [Apple’s requirements](https://support.apple.com/121115).
-- **Screenshot** The text in the image must be a language macOS can both recognize and translate.
-- **App interface** All macOS system languages. It follows macOS by default; change it in Preferences → App Language.
-{: .labels}
+Available languages depend on your macOS version. See [System Requirements]({{ '/en/requirements/' | relative_url }}) for the languages each feature supports: selected text, screenshot, dictionary and app interface.
 </details>
 
 <details markdown="1">

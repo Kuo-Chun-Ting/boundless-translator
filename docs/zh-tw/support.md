@@ -2,7 +2,7 @@
 layout: page
 kind: support
 title: 支援
-lead: 需要 Apple 晶片（M1 或更新）與 macOS 15 或更新版本。Mac App Store 版的翻譯功能需要年訂閱。
+lead: 需要配備 Apple 晶片的 Mac，並使用 macOS 15 或更新版本。Mac App Store 版的翻譯功能需要年訂閱。
 lang: zh-TW
 permalink: /zh-tw/support/
 ---
@@ -42,12 +42,7 @@ macOS 需要先在這台 Mac 上準備辨識模型。辨識會用到數個模型
 <details markdown="1">
 <summary markdown="span">支援哪些語言</summary>
 
-可用語言依 macOS 版本而定。「偏好設定」的「翻譯來源」與「翻譯目標」會列出這台 Mac 目前能用的語言。
-
-- **選字翻譯**macOS 能翻譯的語言，見 [Apple 翻譯語言清單](https://www.apple.com/macos/feature-availability/#translate-system-wide-translation)。部分語言需要啟用 Apple Intelligence，見 [Apple 說明](https://support.apple.com/zh-tw/121115)。
-- **截圖翻譯**原文必須是 macOS 能辨識、也能翻譯的語言。
-- **App 介面**支援所有 macOS 系統語言，預設跟隨 macOS，可在「偏好設定」→「介面語言」切換。
-{: .labels}
+可用語言依 macOS 版本而定，選字翻譯、截圖翻譯、查字典和 App 介面各自支援的語言，見[系統需求]({{ '/zh-tw/requirements/' | relative_url }})。
 </details>
 
 <details markdown="1">

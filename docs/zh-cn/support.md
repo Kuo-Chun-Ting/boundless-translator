@@ -2,7 +2,7 @@
 layout: page
 kind: support
 title: 支持
-lead: 需要 Apple 芯片（M1 或更新）与 macOS 15 或更高版本。Mac App Store 版本的翻译功能需要年订阅。
+lead: 需要配备 Apple 芯片的 Mac，并使用 macOS 15 或更高版本。Mac App Store 版本的翻译功能需要年订阅。
 lang: zh-CN
 permalink: /zh-cn/support/
 ---
@@ -42,12 +42,7 @@ macOS 需要先在这台 Mac 上准备识别模型。识别会用到数个模型
 <details markdown="1">
 <summary markdown="span">支持哪些语言</summary>
 
-可用语言取决于 macOS 版本。“设置”中的“翻译来源”与“翻译目标”会列出这台 Mac 当前能用的语言。
-
-- **选词翻译**macOS 能翻译的语言，见 [Apple 翻译语言列表](https://www.apple.com/macos/feature-availability/#translate-system-wide-translation)。部分语言需要启用 Apple 智能，见 [Apple 说明](https://support.apple.com/zh-cn/121115)。
-- **截图翻译**原文必须是 macOS 能识别、也能翻译的语言。
-- **App 界面**支持所有 macOS 系统语言，默认跟随 macOS，可在“设置”→“界面语言”切换。
-{: .labels}
+可用语言取决于 macOS 版本，选词翻译、截图翻译、查词典和 App 界面各自支持的语言，见[系统要求]({{ '/zh-cn/requirements/' | relative_url }})。
 </details>
 
 <details markdown="1">

@@ -12,7 +12,7 @@ Boundless Translator translates selected text and screenshots without copying te
 
 ## Prerequisites
 
-- An Apple silicon Mac (M1 or later) with macOS 15 or later; Intel Macs are not supported
+- A Mac with Apple silicon and macOS 15 or later; Intel Macs are not supported
 - Accessibility permission for selected text in other apps
 - Screen Recording permission for screenshots
 - Translation resources provided by macOS; follow Apple’s setup prompts when needed

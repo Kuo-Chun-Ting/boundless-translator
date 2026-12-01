@@ -108,13 +108,20 @@ h1, h2, h3 { color: var(--ink); font-weight: 700; letter-spacing: var(--tracking
 .prose details[open] > summary { border-bottom: 1px solid var(--line); margin-bottom: 16px; }
 .prose > details > :not(summary) { color: var(--muted); font-size: .95rem; }
 .labels { list-style: none; padding: 0 !important; }
-.labels li { position: relative; margin: 0 !important; padding: 10px 0 10px 7.5em; border-top: 1px solid var(--line); }
-.labels li strong { position: absolute; left: 0; color: var(--ink); }
-.labels li:last-child { border-bottom: 1px solid var(--line); }
-details .labels li:last-child { border-bottom: 0; }
-:root:lang(en) .labels li { padding-left: 9.5em; }
+.labels > li { position: relative; margin: 0 !important; padding: 10px 0 10px 7.5em; border-top: 1px solid var(--line); }
+.labels > li > strong, .labels > li > p > strong { position: absolute; left: 0; color: var(--ink); }
+.labels > li > p { margin: 0; }
+.labels > li:last-child { border-bottom: 1px solid var(--line); }
+.language-grid { list-style: none; padding: 0 !important; display: grid; grid-template-columns: repeat(4, minmax(0, 1fr)); gap: 4px 16px; margin: 10px 0 0; color: var(--muted); font-size: .9rem; }
+@media (max-width: 600px) { .language-grid { grid-template-columns: repeat(3, minmax(0, 1fr)); } }
+/* English names run longer. */
+:lang(en) .language-grid { grid-template-columns: repeat(3, minmax(0, 1fr)); }
+@media (max-width: 600px) { :lang(en) .language-grid { grid-template-columns: repeat(2, minmax(0, 1fr)); } }
+.prose .language-grid li { margin: 0; }
+details .labels > li:last-child { border-bottom: 0; }
+:root:lang(en) .labels > li { padding-left: 9.5em; }
 .prose a[href^="http"]::after { content: "↗"; margin-left: 1px; font-size: .8em; }
 @media (max-width: 600px) {
-  .labels li { padding-left: 0 !important; }
-  .labels li strong { position: static; display: block; }
+  .labels > li { padding-left: 0 !important; }
+  .labels > li > strong, .labels > li > p > strong { position: static; display: block; }
 }
