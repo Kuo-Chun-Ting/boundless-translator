@@ -7,10 +7,10 @@ lang: en
 permalink: /en/support/
 ---
 
-## Initial setup
+## First-time setup
 
 <div class="setup-guide" markdown="0">
-{% include setup-video.html title="Initial setup" %}
+{% include setup-video.html title="First-time setup" %}
 <div class="setup-steps" markdown="1">
 
 <details markdown="1">
