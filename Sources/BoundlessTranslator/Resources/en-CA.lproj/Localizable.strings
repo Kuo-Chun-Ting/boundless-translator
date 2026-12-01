@@ -2,6 +2,7 @@
 "interfaceLanguage.label" = "App Language";
 "menu.preferences" = "Preferences…";
 "menu.quitApplication" = "Quit %@";
+"menu.support" = "Support";
 "preferences.windowTitle" = "Boundless Translator Settings";
 "preferences.quit" = "Quit";
 "preferences.translateFrom" = "Translate From";
@@ -15,6 +16,9 @@
 "shortcut.screenshotTranslation" = "Screenshot Translation";
 "usage.label" = "How to Use";
 "usage.show" = "Show Usage";
+"usage.featureDemos" = "See Feature Demos";
+"usage.setupGuide" = "First-Time Setup Guide";
+"usage.onlineGuides.title" = "Online Guides";
 "usage.languageSupport.title" = "Language Support";
 "usage.languageSupport.description" = "Interface language support matches macOS. macOS determines which languages can be translated between.";
 "usage.translateText.description" = "For selectable text, select it in another app and press %@ to translate.";

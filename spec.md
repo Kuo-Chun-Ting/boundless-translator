@@ -123,9 +123,11 @@ Read selected text through Accessibility in the background and run splitting out
 - Preserve saved shortcuts when defaults change; use the defaults only when a saved shortcut is missing or invalid.
 - Cancel unfinished shortcut recording when Preferences closes or loses focus, restoring the saved shortcut.
 - Open the compact Usage popover from a standard macOS Help button at the bottom right.
-- Show selectable app version and build numbers from the app bundle in a trailing-aligned, secondary-text footer in the Usage popover, for example `Version 1.0 (40)`.
+- End the Usage popover's feature list with an “Online Guides” row laid out like the feature rows (icon, bold title), whose description is two website links: “See Feature Demos” (the home page's feature switcher, `#features`) and “First-Time Setup Guide” (Get Started), on one line separated by a dot or stacked when a translation is too long. Below it, show the selectable app version and build numbers from the app bundle in a trailing-aligned, secondary-text line, for example `Version 1.0 (40)`.
+- Open website pages through `WebsiteLink`: one site root shared by every edition, independent of subscription configuration. Traditional Chinese interface languages (`zh-Hant`, `zh-Hant-HK`) open `/zh-tw/`, Simplified Chinese opens `/zh-cn/`, and every other language opens English; the English home page is the site root and its other pages live under `/en/`.
 - Place a concise Quit action at the leading edge below the settings, with Subscription… and Help together at the trailing edge on the same row. Mirror this layout for right-to-left languages.
 - Subscription-required builds expose Subscription from Preferences and the menu bar, including when feature access has expired. Free-testing builds do not show purchase controls.
+- Every build's menu bar menu has Support, after Preferences and Subscription and before Quit, which opens the website's Support page.
 
 ## Architecture
 

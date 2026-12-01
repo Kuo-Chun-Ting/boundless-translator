@@ -2,6 +2,7 @@
 "interfaceLanguage.label" = "Bahasa Aplikasi";
 "menu.preferences" = "Pengaturan…";
 "menu.quitApplication" = "Tutup %@";
+"menu.support" = "Dukungan";
 "preferences.windowTitle" = "Pengaturan Boundless Translator";
 "preferences.quit" = "Keluar";
 "preferences.translateFrom" = "Terjemahkan dari";
@@ -15,6 +16,9 @@
 "shortcut.screenshotTranslation" = "Terjemahan Tangkapan Layar";
 "usage.label" = "Penggunaan";
 "usage.show" = "Tampilkan Penggunaan";
+"usage.featureDemos" = "Lihat demo fitur";
+"usage.setupGuide" = "Panduan pengaturan awal";
+"usage.onlineGuides.title" = "Panduan online";
 "usage.languageSupport.title" = "Dukungan Bahasa";
 "usage.languageSupport.description" = "Dukungan bahasa antarmuka sama dengan macOS. macOS menentukan bahasa mana yang dapat diterjemahkan satu sama lain.";
 "usage.translateText.description" = "Jika teks bisa dipilih, pilih teks di app lain dan tekan %@ untuk menerjemahkan.";
@@ -96,11 +100,11 @@
 
 "permission.accessibilityTitle" = "Aksesibilitas";
 "permission.screenRecordingTitle" = "Perekaman Layar";
-"permission.accessibilityGuide" = "Read selected text in other apps.";
-"permission.accessibilityInstruction" = "In System Settings, click +, choose Boundless Translator, then turn it on.";
-"permission.openSystemSettings" = "Open System Settings";
-"permission.screenRecordingGuide" = "Capture the screen region you select.";
-"permission.allowScreenRecording" = "Allow";
+"permission.accessibilityGuide" = "Membaca teks yang dipilih di app lain.";
+"permission.accessibilityInstruction" = "Di Pengaturan Sistem, klik +, pilih Boundless Translator, lalu nyalakan.";
+"permission.openSystemSettings" = "Buka Pengaturan Sistem";
+"permission.screenRecordingGuide" = "Merekam area layar yang Anda pilih.";
+"permission.allowScreenRecording" = "Izinkan";
 
 "usage.guidance" = "Klik ? untuk melihat cara menerjemahkan teks yang dipilih dan tangkapan layar.";
 

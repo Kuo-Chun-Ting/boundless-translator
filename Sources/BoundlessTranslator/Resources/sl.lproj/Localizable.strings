@@ -2,6 +2,7 @@
 "interfaceLanguage.label" = "Jezik aplikacije";
 "menu.preferences" = "Nastavitve…";
 "menu.quitApplication" = "Končaj %@";
+"menu.support" = "Podpora";
 "preferences.windowTitle" = "Nastavitve za Boundless Translator";
 "preferences.quit" = "Končaj";
 "preferences.translateFrom" = "Prevedi iz";
@@ -15,6 +16,9 @@
 "shortcut.screenshotTranslation" = "Prevod posnetka zaslona";
 "usage.label" = "Uporaba";
 "usage.show" = "Pokaži uporabo";
+"usage.featureDemos" = "Oglejte si predstavitve funkcij";
+"usage.setupGuide" = "Vodnik za prvo nastavitev";
+"usage.onlineGuides.title" = "Spletni vodniki";
 "usage.languageSupport.title" = "Jezikovna podpora";
 "usage.languageSupport.description" = "Podpora jezikov vmesnika je enaka kot v sistemu macOS. macOS določa, med katerimi jeziki je mogoče prevajati.";
 "usage.translateText.description" = "Če je besedilo mogoče izbrati, ga izberite v drugi aplikaciji in pritisnite %@ za prevod.";
@@ -96,11 +100,11 @@
 
 "permission.accessibilityTitle" = "Dostopnost";
 "permission.screenRecordingTitle" = "Snemanje zaslona";
-"permission.accessibilityGuide" = "Read selected text in other apps.";
-"permission.accessibilityInstruction" = "In System Settings, click +, choose Boundless Translator, then turn it on.";
-"permission.openSystemSettings" = "Open System Settings";
-"permission.screenRecordingGuide" = "Capture the screen region you select.";
-"permission.allowScreenRecording" = "Allow";
+"permission.accessibilityGuide" = "Prebere izbrano besedilo v drugih aplikacijah.";
+"permission.accessibilityInstruction" = "V Sistemskih nastavitvah kliknite +, izberite Boundless Translator in ga vklopite.";
+"permission.openSystemSettings" = "Odpri Sistemske nastavitve";
+"permission.screenRecordingGuide" = "Zajame izbrano območje zaslona.";
+"permission.allowScreenRecording" = "Dovoli";
 
 "usage.guidance" = "Kliknite ?, da si ogledate, kako prevesti izbrano besedilo in posnetke zaslona.";
 

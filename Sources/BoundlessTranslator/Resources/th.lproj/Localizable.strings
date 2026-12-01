@@ -2,6 +2,7 @@
 "interfaceLanguage.label" = "ภาษาของแอป";
 "menu.preferences" = "การตั้งค่า…";
 "menu.quitApplication" = "ออกจาก %@";
+"menu.support" = "บริการช่วยเหลือ";
 "preferences.windowTitle" = "การตั้งค่า Boundless Translator";
 "preferences.quit" = "ออก";
 "preferences.translateFrom" = "แปลจาก";
@@ -15,6 +16,9 @@
 "shortcut.screenshotTranslation" = "การแปลภาพหน้าจอ";
 "usage.label" = "วิธีใช้";
 "usage.show" = "แสดงวิธีใช้";
+"usage.featureDemos" = "ดูการสาธิตคุณสมบัติ";
+"usage.setupGuide" = "คู่มือการตั้งค่าครั้งแรก";
+"usage.onlineGuides.title" = "คู่มือออนไลน์";
 "usage.languageSupport.title" = "การรองรับภาษา";
 "usage.languageSupport.description" = "การรองรับภาษาของอินเทอร์เฟซตรงกับ macOS โดย macOS จะเป็นผู้กำหนดว่าสามารถแปลระหว่างภาษาใดได้บ้าง";
 "usage.translateText.description" = "หากเลือกข้อความได้ ให้เลือกข้อความในแอปอื่น แล้วกด %@ เพื่อแปล";
@@ -96,11 +100,11 @@
 
 "permission.accessibilityTitle" = "การช่วยการเข้าถึง";
 "permission.screenRecordingTitle" = "การบันทึกหน้าจอ";
-"permission.accessibilityGuide" = "Read selected text in other apps.";
-"permission.accessibilityInstruction" = "In System Settings, click +, choose Boundless Translator, then turn it on.";
-"permission.openSystemSettings" = "Open System Settings";
-"permission.screenRecordingGuide" = "Capture the screen region you select.";
-"permission.allowScreenRecording" = "Allow";
+"permission.accessibilityGuide" = "อ่านข้อความที่เลือกในแอปอื่น";
+"permission.accessibilityInstruction" = "ในการตั้งค่าระบบ ให้คลิก + เลือก Boundless Translator แล้วเปิดใช้งาน";
+"permission.openSystemSettings" = "เปิดการตั้งค่าระบบ";
+"permission.screenRecordingGuide" = "จับภาพบริเวณหน้าจอที่คุณเลือก";
+"permission.allowScreenRecording" = "อนุญาต";
 
 "usage.guidance" = "คลิก ? เพื่อดูวิธีแปลข้อความที่เลือกและภาพหน้าจอ";
 

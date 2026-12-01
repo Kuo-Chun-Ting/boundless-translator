@@ -2,6 +2,7 @@
 "interfaceLanguage.label" = "Limba aplicației";
 "menu.preferences" = "Configurări…";
 "menu.quitApplication" = "Închide %@";
+"menu.support" = "Asistență";
 "preferences.windowTitle" = "Configurări Boundless Translator";
 "preferences.quit" = "Închide";
 "preferences.translateFrom" = "Traduce din";
@@ -15,6 +16,9 @@
 "shortcut.screenshotTranslation" = "Traducerea capturii de ecran";
 "usage.label" = "Utilizare";
 "usage.show" = "Arată modul de utilizare";
+"usage.featureDemos" = "Vezi demonstrațiile funcțiilor";
+"usage.setupGuide" = "Ghid pentru prima configurare";
+"usage.onlineGuides.title" = "Ghiduri online";
 "usage.languageSupport.title" = "Compatibilitate lingvistică";
 "usage.languageSupport.description" = "Compatibilitatea cu limbile interfeței corespunde sistemului macOS. macOS stabilește între ce limbi se poate traduce.";
 "usage.translateText.description" = "Dacă textul poate fi selectat, selectează-l în altă aplicație și apasă %@ pentru traducere.";
@@ -96,11 +100,11 @@
 
 "permission.accessibilityTitle" = "Accesibilitate";
 "permission.screenRecordingTitle" = "Înregistrarea ecranului";
-"permission.accessibilityGuide" = "Read selected text in other apps.";
-"permission.accessibilityInstruction" = "In System Settings, click +, choose Boundless Translator, then turn it on.";
-"permission.openSystemSettings" = "Open System Settings";
-"permission.screenRecordingGuide" = "Capture the screen region you select.";
-"permission.allowScreenRecording" = "Allow";
+"permission.accessibilityGuide" = "Citește textul selectat în alte aplicații.";
+"permission.accessibilityInstruction" = "În Configurări sistem, fă clic pe +, alege Boundless Translator, apoi activează-l.";
+"permission.openSystemSettings" = "Deschide Configurări sistem";
+"permission.screenRecordingGuide" = "Capturează zona de ecran pe care o selectezi.";
+"permission.allowScreenRecording" = "Permite";
 
 "usage.guidance" = "Apasă pe ? pentru a vedea cum traduci textul selectat și capturile de ecran.";
 

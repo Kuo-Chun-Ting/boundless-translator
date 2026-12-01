@@ -2,6 +2,7 @@
 "interfaceLanguage.label" = "ऐप की भाषा";
 "menu.preferences" = "सेटिंग्ज़…";
 "menu.quitApplication" = "%@ से बाहर निकलें";
+"menu.support" = "सहायता";
 "preferences.windowTitle" = "Boundless Translator सेटिंग्ज़";
 "preferences.quit" = "बाहर निकलें";
 "preferences.translateFrom" = "इससे अनुवाद करें";
@@ -15,6 +16,9 @@
 "shortcut.screenshotTranslation" = "स्क्रीनशॉट का अनुवाद";
 "usage.label" = "उपयोग";
 "usage.show" = "उपयोग दिखाएँ";
+"usage.featureDemos" = "सुविधाओं के डेमो देखें";
+"usage.setupGuide" = "पहली बार सेटअप गाइड";
+"usage.onlineGuides.title" = "ऑनलाइन गाइड";
 "usage.languageSupport.title" = "भाषा समर्थन";
 "usage.languageSupport.description" = "इंटरफ़ेस भाषा समर्थन macOS के समान है। macOS तय करता है कि किन भाषाओं के बीच अनुवाद किया जा सकता है।";
 "usage.translateText.description" = "अगर टेक्स्ट चुना जा सकता है, तो दूसरे ऐप में टेक्स्ट चुनें और अनुवाद के लिए %@ दबाएँ।";
@@ -96,11 +100,11 @@
 
 "permission.accessibilityTitle" = "ऐक्सेसिबिलिटी";
 "permission.screenRecordingTitle" = "स्क्रीन रिकॉर्डिंग";
-"permission.accessibilityGuide" = "Read selected text in other apps.";
-"permission.accessibilityInstruction" = "In System Settings, click +, choose Boundless Translator, then turn it on.";
-"permission.openSystemSettings" = "Open System Settings";
-"permission.screenRecordingGuide" = "Capture the screen region you select.";
-"permission.allowScreenRecording" = "Allow";
+"permission.accessibilityGuide" = "दूसरी ऐप्स में चुना गया टेक्स्ट पढ़ता है।";
+"permission.accessibilityInstruction" = "सिस्टम सेटिंग्स में + पर क्लिक करें, Boundless Translator चुनें, फिर उसे चालू करें।";
+"permission.openSystemSettings" = "सिस्टम सेटिंग्स खोलें";
+"permission.screenRecordingGuide" = "आपके चुने गए स्क्रीन क्षेत्र को कैप्चर करता है।";
+"permission.allowScreenRecording" = "अनुमति दें";
 
 "usage.guidance" = "चुने हुए टेक्स्ट और स्क्रीनशॉट का अनुवाद करने का तरीका देखने के लिए ? पर क्लिक करें।";
 

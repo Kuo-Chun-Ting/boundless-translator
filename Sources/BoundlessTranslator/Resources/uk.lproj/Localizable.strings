@@ -2,6 +2,7 @@
 "interfaceLanguage.label" = "Мова програми";
 "menu.preferences" = "Параметри…";
 "menu.quitApplication" = "Завершити %@";
+"menu.support" = "Підтримка";
 "preferences.windowTitle" = "Параметри Boundless Translator";
 "preferences.quit" = "Завершити";
 "preferences.translateFrom" = "Перекласти з";
@@ -15,6 +16,9 @@
 "shortcut.screenshotTranslation" = "Переклад знімка екрана";
 "usage.label" = "Використання";
 "usage.show" = "Показати інструкції";
+"usage.featureDemos" = "Переглянути демонстрації функцій";
+"usage.setupGuide" = "Посібник із першого налаштування";
+"usage.onlineGuides.title" = "Онлайн-посібники";
 "usage.languageSupport.title" = "Підтримка мов";
 "usage.languageSupport.description" = "Підтримка мов інтерфейсу відповідає macOS. macOS визначає, між якими мовами можна перекладати.";
 "usage.translateText.description" = "Якщо текст можна виділити, виділіть його в іншій програмі та натисніть %@ для перекладу.";
@@ -96,11 +100,11 @@
 
 "permission.accessibilityTitle" = "Доступність";
 "permission.screenRecordingTitle" = "Запис екрана";
-"permission.accessibilityGuide" = "Read selected text in other apps.";
-"permission.accessibilityInstruction" = "In System Settings, click +, choose Boundless Translator, then turn it on.";
-"permission.openSystemSettings" = "Open System Settings";
-"permission.screenRecordingGuide" = "Capture the screen region you select.";
-"permission.allowScreenRecording" = "Allow";
+"permission.accessibilityGuide" = "Зчитує виділений текст в інших програмах.";
+"permission.accessibilityInstruction" = "У Системних параметрах натисніть «+», виберіть Boundless Translator і ввімкніть його.";
+"permission.openSystemSettings" = "Відкрити Системні параметри";
+"permission.screenRecordingGuide" = "Знімає вибрану область екрана.";
+"permission.allowScreenRecording" = "Дозволити";
 
 "usage.guidance" = "Натисніть ?, щоб дізнатися, як перекладати виділений текст і знімки екрана.";
 

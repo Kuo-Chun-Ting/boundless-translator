@@ -2,6 +2,7 @@
 "interfaceLanguage.label" = "Langue de l’app";
 "menu.preferences" = "Réglages…";
 "menu.quitApplication" = "Quitter %@";
+"menu.support" = "Assistance";
 "preferences.windowTitle" = "Réglages de Boundless Translator";
 "preferences.quit" = "Quitter";
 "preferences.translateFrom" = "Traduire depuis";
@@ -15,6 +16,9 @@
 "shortcut.screenshotTranslation" = "Traduction de capture d’écran";
 "usage.label" = "Utilisation";
 "usage.show" = "Afficher l’utilisation";
+"usage.featureDemos" = "Voir les démonstrations";
+"usage.setupGuide" = "Guide de configuration initiale";
+"usage.onlineGuides.title" = "Guides en ligne";
 "usage.languageSupport.title" = "Prise en charge des langues";
 "usage.languageSupport.description" = "La prise en charge des langues de l’interface correspond à celle de macOS. macOS détermine les langues entre lesquelles la traduction est possible.";
 "usage.translateText.description" = "Si le texte est sélectionnable, sélectionnez-le dans une autre app et appuyez sur %@ pour le traduire.";
@@ -96,11 +100,11 @@
 
 "permission.accessibilityTitle" = "Accessibilité";
 "permission.screenRecordingTitle" = "Enregistrement de l’écran";
-"permission.accessibilityGuide" = "Read selected text in other apps.";
-"permission.accessibilityInstruction" = "In System Settings, click +, choose Boundless Translator, then turn it on.";
-"permission.openSystemSettings" = "Open System Settings";
-"permission.screenRecordingGuide" = "Capture the screen region you select.";
-"permission.allowScreenRecording" = "Allow";
+"permission.accessibilityGuide" = "Lit le texte sélectionné dans d’autres apps.";
+"permission.accessibilityInstruction" = "Dans Réglages Système, cliquez sur +, choisissez Boundless Translator, puis activez-le.";
+"permission.openSystemSettings" = "Ouvrir Réglages Système";
+"permission.screenRecordingGuide" = "Capture la zone de l’écran que vous sélectionnez.";
+"permission.allowScreenRecording" = "Autoriser";
 
 "usage.guidance" = "Cliquez sur ? pour voir comment traduire du texte sélectionné et des captures d’écran.";
 

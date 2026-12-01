@@ -2,6 +2,7 @@
 "interfaceLanguage.label" = "Alkalmazás nyelve";
 "menu.preferences" = "Beállítások…";
 "menu.quitApplication" = "Kilépés a(z) %@ alkalmazásból";
+"menu.support" = "Támogatás";
 "preferences.windowTitle" = "A Boundless Translator beállításai";
 "preferences.quit" = "Kilépés";
 "preferences.translateFrom" = "Fordítás erről";
@@ -15,6 +16,9 @@
 "shortcut.screenshotTranslation" = "Képernyőkép fordítása";
 "usage.label" = "Használat";
 "usage.show" = "Használat megjelenítése";
+"usage.featureDemos" = "Funkcióbemutatók megtekintése";
+"usage.setupGuide" = "Első beállítás útmutatója";
+"usage.onlineGuides.title" = "Online útmutatók";
 "usage.languageSupport.title" = "Nyelvi támogatás";
 "usage.languageSupport.description" = "A kezelőfelület nyelvi támogatása megegyezik a macOS-éval. A macOS határozza meg, mely nyelvek között lehet fordítani.";
 "usage.translateText.description" = "Ha a szöveg kijelölhető, jelöld ki egy másik appban, majd nyomd meg a %@ billentyűkombinációt a fordításhoz.";
@@ -96,11 +100,11 @@
 
 "permission.accessibilityTitle" = "Kisegítő lehetőségek";
 "permission.screenRecordingTitle" = "Képernyőfelvétel";
-"permission.accessibilityGuide" = "Read selected text in other apps.";
-"permission.accessibilityInstruction" = "In System Settings, click +, choose Boundless Translator, then turn it on.";
-"permission.openSystemSettings" = "Open System Settings";
-"permission.screenRecordingGuide" = "Capture the screen region you select.";
-"permission.allowScreenRecording" = "Allow";
+"permission.accessibilityGuide" = "Beolvassa a más appokban kijelölt szöveget.";
+"permission.accessibilityInstruction" = "A Rendszerbeállításokban kattintson a + gombra, válassza a Boundless Translatort, majd kapcsolja be.";
+"permission.openSystemSettings" = "Rendszerbeállítások megnyitása";
+"permission.screenRecordingGuide" = "Rögzíti a kijelölt képernyőterületet.";
+"permission.allowScreenRecording" = "Engedélyezés";
 
 "usage.guidance" = "Kattints a ? gombra a kijelölt szöveg és a képernyőképek fordításának megismeréséhez.";
 

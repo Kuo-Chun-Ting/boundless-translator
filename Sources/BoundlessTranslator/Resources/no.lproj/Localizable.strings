@@ -2,6 +2,7 @@
 "interfaceLanguage.label" = "Appspråk";
 "menu.preferences" = "Innstillinger…";
 "menu.quitApplication" = "Avslutt %@";
+"menu.support" = "Kundestøtte";
 "preferences.windowTitle" = "Innstillinger for Boundless Translator";
 "preferences.quit" = "Avslutt";
 "preferences.translateFrom" = "Oversett fra";
@@ -15,6 +16,9 @@
 "shortcut.screenshotTranslation" = "Oversettelse av skjermbilde";
 "usage.label" = "Bruk";
 "usage.show" = "Vis bruk";
+"usage.featureDemos" = "Se funksjonsdemoer";
+"usage.setupGuide" = "Veiledning for første oppsett";
+"usage.onlineGuides.title" = "Veiledninger på nett";
 "usage.languageSupport.title" = "Språkstøtte";
 "usage.languageSupport.description" = "Støtten for grensesnittspråk samsvarer med macOS. macOS bestemmer hvilke språk det kan oversettes mellom.";
 "usage.translateText.description" = "Hvis teksten kan markeres, markerer du den i en annen app og trykker på %@ for å oversette.";
@@ -96,11 +100,11 @@
 
 "permission.accessibilityTitle" = "Tilgjengelighet";
 "permission.screenRecordingTitle" = "Skjermopptak";
-"permission.accessibilityGuide" = "Read selected text in other apps.";
-"permission.accessibilityInstruction" = "In System Settings, click +, choose Boundless Translator, then turn it on.";
-"permission.openSystemSettings" = "Open System Settings";
-"permission.screenRecordingGuide" = "Capture the screen region you select.";
-"permission.allowScreenRecording" = "Allow";
+"permission.accessibilityGuide" = "Leser markert tekst i andre apper.";
+"permission.accessibilityInstruction" = "Klikk på + i Systeminnstillinger, velg Boundless Translator og slå det på.";
+"permission.openSystemSettings" = "Åpne Systeminnstillinger";
+"permission.screenRecordingGuide" = "Tar opp området av skjermen du velger.";
+"permission.allowScreenRecording" = "Tillat";
 
 "usage.guidance" = "Klikk på ? for å se hvordan du oversetter markert tekst og skjermbilder.";
 

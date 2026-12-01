@@ -2,6 +2,7 @@
 "interfaceLanguage.label" = "Idioma de l’app";
 "menu.preferences" = "Configuració…";
 "menu.quitApplication" = "Surt de %@";
+"menu.support" = "Assistència";
 "preferences.windowTitle" = "Configuració del Boundless Translator";
 "preferences.quit" = "Surt";
 "preferences.translateFrom" = "Tradueix de";
@@ -15,6 +16,9 @@
 "shortcut.screenshotTranslation" = "Traducció de captures de pantalla";
 "usage.label" = "Ús";
 "usage.show" = "Mostra l’ús";
+"usage.featureDemos" = "Veure demostracions";
+"usage.setupGuide" = "Guia de configuració inicial";
+"usage.onlineGuides.title" = "Guies en línia";
 "usage.languageSupport.title" = "Compatibilitat d’idiomes";
 "usage.languageSupport.description" = "La compatibilitat amb els idiomes de la interfície coincideix amb la de macOS. macOS determina entre quins idiomes es pot traduir.";
 "usage.translateText.description" = "Si el text es pot seleccionar, selecciona’l en una altra app i prem %@ per traduir-lo.";
@@ -96,11 +100,11 @@
 
 "permission.accessibilityTitle" = "Accessibilitat";
 "permission.screenRecordingTitle" = "Gravació de pantalla";
-"permission.accessibilityGuide" = "Read selected text in other apps.";
-"permission.accessibilityInstruction" = "In System Settings, click +, choose Boundless Translator, then turn it on.";
-"permission.openSystemSettings" = "Open System Settings";
-"permission.screenRecordingGuide" = "Capture the screen region you select.";
-"permission.allowScreenRecording" = "Allow";
+"permission.accessibilityGuide" = "Llegeix el text seleccionat en altres apps.";
+"permission.accessibilityInstruction" = "A Configuració del Sistema, fes clic a +, tria Boundless Translator i activa-ho.";
+"permission.openSystemSettings" = "Obre la configuració del sistema";
+"permission.screenRecordingGuide" = "Captura la regió de la pantalla que seleccionis.";
+"permission.allowScreenRecording" = "Permet";
 
 "usage.guidance" = "Fes clic a ? per veure com traduir text seleccionat i captures de pantalla.";
 

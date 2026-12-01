@@ -2,6 +2,7 @@
 "interfaceLanguage.label" = "Ngôn ngữ ứng dụng";
 "menu.preferences" = "Cài đặt…";
 "menu.quitApplication" = "Thoát %@";
+"menu.support" = "Hỗ trợ";
 "preferences.windowTitle" = "Cài đặt Boundless Translator";
 "preferences.quit" = "Thoát";
 "preferences.translateFrom" = "Dịch từ";
@@ -15,6 +16,9 @@
 "shortcut.screenshotTranslation" = "Dịch ảnh chụp màn hình";
 "usage.label" = "Cách sử dụng";
 "usage.show" = "Hiển thị cách sử dụng";
+"usage.featureDemos" = "Xem bản trình diễn tính năng";
+"usage.setupGuide" = "Hướng dẫn thiết lập lần đầu";
+"usage.onlineGuides.title" = "Hướng dẫn trực tuyến";
 "usage.languageSupport.title" = "Hỗ trợ ngôn ngữ";
 "usage.languageSupport.description" = "Khả năng hỗ trợ ngôn ngữ giao diện tương ứng với macOS. macOS quyết định những ngôn ngữ nào có thể dịch qua lại.";
 "usage.translateText.description" = "Nếu có thể chọn văn bản, hãy chọn văn bản trong ứng dụng khác rồi nhấn %@ để dịch.";
@@ -96,11 +100,11 @@
 
 "permission.accessibilityTitle" = "Trợ năng";
 "permission.screenRecordingTitle" = "Ghi màn hình";
-"permission.accessibilityGuide" = "Read selected text in other apps.";
-"permission.accessibilityInstruction" = "In System Settings, click +, choose Boundless Translator, then turn it on.";
-"permission.openSystemSettings" = "Open System Settings";
-"permission.screenRecordingGuide" = "Capture the screen region you select.";
-"permission.allowScreenRecording" = "Allow";
+"permission.accessibilityGuide" = "Đọc văn bản được chọn trong các ứng dụng khác.";
+"permission.accessibilityInstruction" = "Trong Cài đặt hệ thống, bấm vào +, chọn Boundless Translator rồi bật lên.";
+"permission.openSystemSettings" = "Mở Cài đặt hệ thống";
+"permission.screenRecordingGuide" = "Chụp vùng màn hình bạn chọn.";
+"permission.allowScreenRecording" = "Cho phép";
 
 "usage.guidance" = "Bấm ? để xem cách dịch văn bản đã chọn và ảnh chụp màn hình.";
 

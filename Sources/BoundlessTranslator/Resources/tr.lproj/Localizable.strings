@@ -2,6 +2,7 @@
 "interfaceLanguage.label" = "Uygulama Dili";
 "menu.preferences" = "Ayarlar…";
 "menu.quitApplication" = "%@ Uygulamasından Çık";
+"menu.support" = "Destek";
 "preferences.windowTitle" = "Boundless Translator Ayarları";
 "preferences.quit" = "Çık";
 "preferences.translateFrom" = "Şu dilden çevir";
@@ -15,6 +16,9 @@
 "shortcut.screenshotTranslation" = "Ekran Görüntüsü Çevirisi";
 "usage.label" = "Kullanım";
 "usage.show" = "Kullanımı Göster";
+"usage.featureDemos" = "Özellik tanıtımlarını gör";
+"usage.setupGuide" = "İlk kurulum kılavuzu";
+"usage.onlineGuides.title" = "Çevrimiçi kılavuzlar";
 "usage.languageSupport.title" = "Dil Desteği";
 "usage.languageSupport.description" = "Arayüz dili desteği macOS ile aynıdır. Hangi diller arasında çeviri yapılabileceğini macOS belirler.";
 "usage.translateText.description" = "Metin seçilebiliyorsa başka bir uygulamada seçin ve çevirmek için %@ tuşlarına basın.";
@@ -96,11 +100,11 @@
 
 "permission.accessibilityTitle" = "Erişilebilirlik";
 "permission.screenRecordingTitle" = "Ekran Kaydı";
-"permission.accessibilityGuide" = "Read selected text in other apps.";
-"permission.accessibilityInstruction" = "In System Settings, click +, choose Boundless Translator, then turn it on.";
-"permission.openSystemSettings" = "Open System Settings";
-"permission.screenRecordingGuide" = "Capture the screen region you select.";
-"permission.allowScreenRecording" = "Allow";
+"permission.accessibilityGuide" = "Diğer uygulamalarda seçilen metni okur.";
+"permission.accessibilityInstruction" = "Sistem Ayarları’nda + simgesini tıklayın, Boundless Translator’ı seçin ve açın.";
+"permission.openSystemSettings" = "Sistem Ayarları’nı Aç";
+"permission.screenRecordingGuide" = "Seçtiğiniz ekran bölgesini yakalar.";
+"permission.allowScreenRecording" = "İzin Ver";
 
 "usage.guidance" = "Seçili metni ve ekran görüntülerini nasıl çevireceğinizi görmek için ? simgesine tıklayın.";
 

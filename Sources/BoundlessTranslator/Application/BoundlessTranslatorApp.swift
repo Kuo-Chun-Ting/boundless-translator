@@ -43,6 +43,10 @@ private struct MenuBarView: View {
                 }
             }
 
+            Button(action: openSupport) {
+                Text(verbatim: localization.string("menu.support"))
+            }
+
             Divider()
 
             Button(action: { NSApplication.shared.terminate(nil) }) {
@@ -61,6 +65,14 @@ private struct MenuBarView: View {
     private var localization: AppLocalization {
         AppLocalization(
             languageIdentifier: interfaceLanguageSettings.resolvedLanguageIdentifier
+        )
+    }
+
+    private func openSupport() {
+        NSWorkspace.shared.open(
+            WebsiteLink.support.url(
+                languageIdentifier: interfaceLanguageSettings.resolvedLanguageIdentifier
+            )
         )
     }
 }

@@ -2,6 +2,7 @@
 "interfaceLanguage.label" = "Język aplikacji";
 "menu.preferences" = "Ustawienia…";
 "menu.quitApplication" = "Zakończ %@";
+"menu.support" = "Wsparcie";
 "preferences.windowTitle" = "Ustawienia Boundless Translator";
 "preferences.quit" = "Zakończ";
 "preferences.translateFrom" = "Tłumacz z";
@@ -15,6 +16,9 @@
 "shortcut.screenshotTranslation" = "Tłumaczenie zrzutu ekranu";
 "usage.label" = "Sposób użycia";
 "usage.show" = "Pokaż sposób użycia";
+"usage.featureDemos" = "Zobacz prezentacje funkcji";
+"usage.setupGuide" = "Przewodnik po pierwszej konfiguracji";
+"usage.onlineGuides.title" = "Przewodniki online";
 "usage.languageSupport.title" = "Obsługa języków";
 "usage.languageSupport.description" = "Obsługa języków interfejsu odpowiada systemowi macOS. macOS określa, między którymi językami można tłumaczyć.";
 "usage.translateText.description" = "Jeśli tekst można zaznaczyć, zaznacz go w innej aplikacji i naciśnij %@, aby przetłumaczyć.";
@@ -96,11 +100,11 @@
 
 "permission.accessibilityTitle" = "Dostępność";
 "permission.screenRecordingTitle" = "Nagrywanie ekranu";
-"permission.accessibilityGuide" = "Read selected text in other apps.";
-"permission.accessibilityInstruction" = "In System Settings, click +, choose Boundless Translator, then turn it on.";
-"permission.openSystemSettings" = "Open System Settings";
-"permission.screenRecordingGuide" = "Capture the screen region you select.";
-"permission.allowScreenRecording" = "Allow";
+"permission.accessibilityGuide" = "Odczytuje zaznaczony tekst w innych aplikacjach.";
+"permission.accessibilityInstruction" = "W Ustawieniach systemowych kliknij +, wybierz Boundless Translator, a następnie włącz go.";
+"permission.openSystemSettings" = "Otwórz Ustawienia systemowe";
+"permission.screenRecordingGuide" = "Przechwytuje wybrany obszar ekranu.";
+"permission.allowScreenRecording" = "Zezwól";
 
 "usage.guidance" = "Kliknij ?, aby zobaczyć, jak tłumaczyć zaznaczony tekst i zrzuty ekranu.";
 

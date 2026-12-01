@@ -2,6 +2,7 @@
 "interfaceLanguage.label" = "Apin kieli";
 "menu.preferences" = "Asetukset…";
 "menu.quitApplication" = "Lopeta %@";
+"menu.support" = "Tuki";
 "preferences.windowTitle" = "Boundless Translatorin asetukset";
 "preferences.quit" = "Lopeta";
 "preferences.translateFrom" = "Käännä kielestä";
@@ -15,6 +16,9 @@
 "shortcut.screenshotTranslation" = "Kuvakaappauksen käännös";
 "usage.label" = "Käyttö";
 "usage.show" = "Näytä käyttöohje";
+"usage.featureDemos" = "Katso toimintojen esittelyt";
+"usage.setupGuide" = "Ensimmäisen käyttöönoton opas";
+"usage.onlineGuides.title" = "Verkko-oppaat";
 "usage.languageSupport.title" = "Kielituki";
 "usage.languageSupport.description" = "Käyttöliittymäkielten tuki vastaa macOS:n tukea. macOS määrittää, minkä kielten välillä voidaan kääntää.";
 "usage.translateText.description" = "Jos tekstin voi valita, valitse se toisessa apissa ja käännä painamalla %@.";
@@ -96,11 +100,11 @@
 
 "permission.accessibilityTitle" = "Käyttöapu";
 "permission.screenRecordingTitle" = "Näytön tallennus";
-"permission.accessibilityGuide" = "Read selected text in other apps.";
-"permission.accessibilityInstruction" = "In System Settings, click +, choose Boundless Translator, then turn it on.";
-"permission.openSystemSettings" = "Open System Settings";
-"permission.screenRecordingGuide" = "Capture the screen region you select.";
-"permission.allowScreenRecording" = "Allow";
+"permission.accessibilityGuide" = "Lukee valitun tekstin muissa apeissa.";
+"permission.accessibilityInstruction" = "Klikkaa Järjestelmäasetuksissa +, valitse Boundless Translator ja laita se päälle.";
+"permission.openSystemSettings" = "Avaa Järjestelmäasetukset";
+"permission.screenRecordingGuide" = "Kaappaa valitsemasi näytön alueen.";
+"permission.allowScreenRecording" = "Salli";
 
 "usage.guidance" = "Näet valitun tekstin ja näyttökuvien kääntämisohjeet klikkaamalla ?-painiketta.";
 

@@ -2,6 +2,7 @@
 "interfaceLanguage.label" = "アプリの言語";
 "menu.preferences" = "設定…";
 "menu.quitApplication" = "%@を終了";
+"menu.support" = "サポート";
 "preferences.windowTitle" = "Boundless Translator設定";
 "preferences.quit" = "終了";
 "preferences.translateFrom" = "翻訳元";
@@ -15,6 +16,9 @@
 "shortcut.screenshotTranslation" = "スクリーンショット翻訳";
 "usage.label" = "使い方";
 "usage.show" = "使い方を表示";
+"usage.featureDemos" = "機能のデモを見る";
+"usage.setupGuide" = "初期設定ガイド";
+"usage.onlineGuides.title" = "オンラインガイド";
 "usage.languageSupport.title" = "言語サポート";
 "usage.languageSupport.description" = "インターフェイス言語の対応範囲はmacOSと同じです。どの言語間で翻訳できるかはmacOSによって決まります。";
 "usage.translateText.description" = "文字を選択できる場合は、ほかのアプリで文字を選択し、%@ を押して翻訳します。";
@@ -96,11 +100,11 @@
 
 "permission.accessibilityTitle" = "アクセシビリティ";
 "permission.screenRecordingTitle" = "画面収録";
-"permission.accessibilityGuide" = "Read selected text in other apps.";
-"permission.accessibilityInstruction" = "In System Settings, click +, choose Boundless Translator, then turn it on.";
-"permission.openSystemSettings" = "Open System Settings";
-"permission.screenRecordingGuide" = "Capture the screen region you select.";
-"permission.allowScreenRecording" = "Allow";
+"permission.accessibilityGuide" = "ほかのアプリで選択したテキストを読み取ります。";
+"permission.accessibilityInstruction" = "システム設定で「+」をクリックし、Boundless Translator を選んでオンにしてください。";
+"permission.openSystemSettings" = "システム設定を開く";
+"permission.screenRecordingGuide" = "選択した画面の範囲を取り込みます。";
+"permission.allowScreenRecording" = "許可";
 
 "usage.guidance" = "「？」をクリックして、選択したテキストやスクリーンショットの翻訳方法を確認できます。";
 

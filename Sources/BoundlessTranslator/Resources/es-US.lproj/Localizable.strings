@@ -2,6 +2,7 @@
 "interfaceLanguage.label" = "Idioma de la app";
 "menu.preferences" = "Configuración…";
 "menu.quitApplication" = "Salir de %@";
+"menu.support" = "Soporte";
 "preferences.windowTitle" = "Configuración de Boundless Translator";
 "preferences.quit" = "Salir";
 "preferences.translateFrom" = "Traducir de";
@@ -15,6 +16,9 @@
 "shortcut.screenshotTranslation" = "Traducción de capturas de pantalla";
 "usage.label" = "Uso";
 "usage.show" = "Mostrar uso";
+"usage.featureDemos" = "Ver demostraciones";
+"usage.setupGuide" = "Guía de configuración inicial";
+"usage.onlineGuides.title" = "Guías en línea";
 "usage.languageSupport.title" = "Compatibilidad de idiomas";
 "usage.languageSupport.description" = "La compatibilidad con idiomas de la interfaz coincide con macOS. macOS determina entre qué idiomas se puede traducir.";
 "usage.translateText.description" = "Si el texto se puede seleccionar, selecciónalo en otra app y pulsa %@ para traducirlo.";
@@ -96,11 +100,11 @@
 
 "permission.accessibilityTitle" = "Accesibilidad";
 "permission.screenRecordingTitle" = "Grabación de pantalla";
-"permission.accessibilityGuide" = "Read selected text in other apps.";
-"permission.accessibilityInstruction" = "In System Settings, click +, choose Boundless Translator, then turn it on.";
-"permission.openSystemSettings" = "Open System Settings";
-"permission.screenRecordingGuide" = "Capture the screen region you select.";
-"permission.allowScreenRecording" = "Allow";
+"permission.accessibilityGuide" = "Lee el texto seleccionado en otras apps.";
+"permission.accessibilityInstruction" = "En Configuración del Sistema, haz clic en +, elige Boundless Translator y actívalo.";
+"permission.openSystemSettings" = "Abrir Configuración del Sistema";
+"permission.screenRecordingGuide" = "Captura el área de la pantalla que selecciones.";
+"permission.allowScreenRecording" = "Permitir";
 
 "usage.guidance" = "Haz clic en ? para ver cómo traducir texto seleccionado y capturas de pantalla.";
 

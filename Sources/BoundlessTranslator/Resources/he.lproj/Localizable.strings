@@ -2,6 +2,7 @@
 "interfaceLanguage.label" = "שפת היישום";
 "menu.preferences" = "הגדרות…";
 "menu.quitApplication" = "יציאה מ-%@";
+"menu.support" = "תמיכה";
 "preferences.windowTitle" = "הגדרות Boundless Translator";
 "preferences.quit" = "יציאה";
 "preferences.translateFrom" = "תרגום מ־";
@@ -15,6 +16,9 @@
 "shortcut.screenshotTranslation" = "תרגום צילום מסך";
 "usage.label" = "שימוש";
 "usage.show" = "הצגת אופן השימוש";
+"usage.featureDemos" = "הדגמות של התכונות";
+"usage.setupGuide" = "מדריך להגדרה ראשונית";
+"usage.onlineGuides.title" = "מדריכים מקוונים";
 "usage.languageSupport.title" = "תמיכה בשפות";
 "usage.languageSupport.description" = "התמיכה בשפות הממשק תואמת ל־macOS. macOS קובע בין אילו שפות ניתן לתרגם.";
 "usage.translateText.description" = "אם ניתן לסמן את הטקסט, סמן אותו ביישום אחר ולחץ על %@ כדי לתרגם.";
@@ -96,11 +100,11 @@
 
 "permission.accessibilityTitle" = "נגישות";
 "permission.screenRecordingTitle" = "הקלטת מסך";
-"permission.accessibilityGuide" = "Read selected text in other apps.";
-"permission.accessibilityInstruction" = "In System Settings, click +, choose Boundless Translator, then turn it on.";
-"permission.openSystemSettings" = "Open System Settings";
-"permission.screenRecordingGuide" = "Capture the screen region you select.";
-"permission.allowScreenRecording" = "Allow";
+"permission.accessibilityGuide" = "קריאת טקסט שנבחר ביישומים אחרים.";
+"permission.accessibilityInstruction" = "ב״הגדרות המערכת״, לוחצים על +, בוחרים ב‑Boundless Translator ומפעילים אותו.";
+"permission.openSystemSettings" = "פתיחת הגדרות המערכת";
+"permission.screenRecordingGuide" = "צילום אזור המסך שבחרת.";
+"permission.allowScreenRecording" = "לאפשר";
 
 "usage.guidance" = "לחץ על ? כדי לראות איך לתרגם טקסט מסומן וצילומי מסך.";
 

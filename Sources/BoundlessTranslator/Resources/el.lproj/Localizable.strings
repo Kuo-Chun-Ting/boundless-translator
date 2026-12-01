@@ -2,6 +2,7 @@
 "interfaceLanguage.label" = "Γλώσσα εφαρμογής";
 "menu.preferences" = "Ρυθμίσεις…";
 "menu.quitApplication" = "Τερματισμός %@";
+"menu.support" = "Υποστήριξη";
 "preferences.windowTitle" = "Ρυθμίσεις Boundless Translator";
 "preferences.quit" = "Τερματισμός";
 "preferences.translateFrom" = "Μετάφραση από";
@@ -15,6 +16,9 @@
 "shortcut.screenshotTranslation" = "Μετάφραση στιγμιότυπου οθόνης";
 "usage.label" = "Χρήση";
 "usage.show" = "Εμφάνιση χρήσης";
+"usage.featureDemos" = "Προβολή επιδείξεων λειτουργιών";
+"usage.setupGuide" = "Οδηγός αρχικής ρύθμισης";
+"usage.onlineGuides.title" = "Διαδικτυακοί οδηγοί";
 "usage.languageSupport.title" = "Υποστήριξη γλωσσών";
 "usage.languageSupport.description" = "Η υποστήριξη γλωσσών διεπαφής αντιστοιχεί στο macOS. Το macOS καθορίζει μεταξύ ποιων γλωσσών είναι δυνατή η μετάφραση.";
 "usage.translateText.description" = "Αν το κείμενο μπορεί να επιλεγεί, επιλέξτε το σε άλλη εφαρμογή και πατήστε %@ για μετάφραση.";
@@ -96,11 +100,11 @@
 
 "permission.accessibilityTitle" = "Προσβασιμότητα";
 "permission.screenRecordingTitle" = "Εγγραφή οθόνης";
-"permission.accessibilityGuide" = "Read selected text in other apps.";
-"permission.accessibilityInstruction" = "In System Settings, click +, choose Boundless Translator, then turn it on.";
-"permission.openSystemSettings" = "Open System Settings";
-"permission.screenRecordingGuide" = "Capture the screen region you select.";
-"permission.allowScreenRecording" = "Allow";
+"permission.accessibilityGuide" = "Ανάγνωση επιλεγμένου κειμένου σε άλλες εφαρμογές.";
+"permission.accessibilityInstruction" = "Στις Ρυθμίσεις συστήματος, κάντε κλικ στο +, επιλέξτε Boundless Translator και ενεργοποιήστε το.";
+"permission.openSystemSettings" = "Άνοιγμα Ρυθμίσεων συστήματος";
+"permission.screenRecordingGuide" = "Λήψη της περιοχής οθόνης που επιλέγετε.";
+"permission.allowScreenRecording" = "Αποδοχή";
 
 "usage.guidance" = "Κάντε κλικ στο ? για να δείτε πώς μεταφράζετε επιλεγμένο κείμενο και στιγμιότυπα οθόνης.";
 

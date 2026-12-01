@@ -77,6 +77,8 @@ struct UsageGuideView: View {
                 .accessibilityIdentifier("usageItem.\(item.id)")
             }
 
+            onlineGuides
+
             if let versionText {
                 Text(verbatim: versionText)
                     .font(.caption)
@@ -90,6 +92,54 @@ struct UsageGuideView: View {
         .frame(width: 520)
         .accessibilityElement(children: .contain)
         .accessibilityIdentifier("usageGuide")
+    }
+
+    // The website's demos and setup video, laid out like the feature rows
+    // above, with the two links in place of a description.
+    private var onlineGuides: some View {
+        HStack(alignment: .top, spacing: 12) {
+            Image(systemName: "play.rectangle")
+                .foregroundStyle(.secondary)
+                .frame(width: 18)
+                .accessibilityHidden(true)
+
+            VStack(alignment: .leading, spacing: 3) {
+                Text(verbatim: localization.string("usage.onlineGuides.title"))
+                    .font(.headline)
+                ViewThatFits(in: .horizontal) {
+                    HStack(spacing: 6) {
+                        featureDemosLink
+                        Text(verbatim: "·").foregroundStyle(.secondary).accessibilityHidden(true)
+                        setupGuideLink
+                    }
+                    VStack(alignment: .leading, spacing: 3) {
+                        featureDemosLink
+                        setupGuideLink
+                    }
+                }
+                .font(.subheadline)
+            }
+        }
+        .accessibilityElement(children: .contain)
+        .accessibilityIdentifier("usageItem.onlineGuides")
+    }
+
+    private var featureDemosLink: some View {
+        Link(
+            localization.string("usage.featureDemos"),
+            destination: WebsiteLink.featureDemos.url(languageIdentifier: localization.languageIdentifier)
+        )
+        .fixedSize()
+        .accessibilityIdentifier("usageLink.featureDemos")
+    }
+
+    private var setupGuideLink: some View {
+        Link(
+            localization.string("usage.setupGuide"),
+            destination: WebsiteLink.setupGuide.url(languageIdentifier: localization.languageIdentifier)
+        )
+        .fixedSize()
+        .accessibilityIdentifier("usageLink.setupGuide")
     }
 
     private var items: [UsageGuideItem] {
