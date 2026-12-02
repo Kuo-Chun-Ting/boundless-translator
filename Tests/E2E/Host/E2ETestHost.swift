@@ -14,17 +14,17 @@ private final class E2ETestHostDelegate: NSObject, NSApplicationDelegate {
         configureMainMenu()
         configureTestEditor()
         window.title = "Boundless Translator E2E Fixture"
-        if ProcessInfo.processInfo.environment["IMAGE_TEXT_FOCUS_TEST"] == "1" {
+        let narrowFixture = ProcessInfo.processInfo.environment["IMAGE_TEXT_FOCUS_TEST"] == "1"
+        if narrowFixture {
             window.contentView = NSView()
             window.setContentSize(NSSize(width: 120, height: 560))
-            let screen = NSScreen.screens[0].visibleFrame
-            window.setFrameOrigin(NSPoint(
-                x: screen.minX,
-                y: screen.midY - window.frame.height / 2))
         } else {
             window.contentView = makeContentView()
-            window.center()
         }
+        let primary = NSScreen.screens[0].visibleFrame
+        window.setFrameOrigin(NSPoint(
+            x: narrowFixture ? primary.minX : primary.midX - window.frame.width / 2,
+            y: primary.midY - window.frame.height / 2))
         window.makeKeyAndOrderFront(nil)
         NSApplication.shared.activate(ignoringOtherApps: true)
     }

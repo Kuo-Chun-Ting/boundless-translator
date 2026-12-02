@@ -64,6 +64,8 @@ final class ScreenshotE2ETests: BoundlessTranslatorE2ETestCase {
         captureFixtureScreenshot()
         let workspace = appElement("imageWorkspace.text")
         XCTAssertTrue(workspace.waitForExistence(timeout: 10))
+        XCTAssertTrue(CGDisplayBounds(CGMainDisplayID()).contains(workspace.frame),
+                      "The captured workspace must be on the primary display. Workspace: \(workspace.frame)")
         return workspace
     }
 
@@ -235,7 +237,11 @@ final class ScreenshotE2ETests: BoundlessTranslatorE2ETestCase {
     private func captureFixtureScreenshot() {
         let sample = fixtureElement("fixture.screenshotSample")
         XCTAssertTrue(sample.waitForExistence(timeout: 5))
-        let start = sample.coordinate(withNormalizedOffset: CGVector(dx: 0, dy: 0)).screenPoint
+        XCTAssertTrue(CGDisplayBounds(CGMainDisplayID()).contains(sample.frame),
+                      "The screenshot sample must be on the primary display. Sample: \(sample.frame)")
+        let topLeft = sample.coordinate(withNormalizedOffset: .zero)
+        topLeft.hover()
+        let start = topLeft.screenPoint
         let end = sample.coordinate(withNormalizedOffset: CGVector(dx: 1, dy: 1)).screenPoint
         triggerScreenshotAction()
         RunLoop.current.run(until: Date().addingTimeInterval(1))
