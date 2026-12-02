@@ -7,8 +7,11 @@
 	objects = {
 
 /* Begin PBXBuildFile section */
+		0A8C05DE93DB4C0C94AAB201 /* Sources/BoundlessTranslator/ImageViewer/ImageRecognitionProgressView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 0A8C05DE93DB4C0C94AAB202 /* Sources/BoundlessTranslator/ImageViewer/ImageRecognitionProgressView.swift */; };
 		0B59274A5CCCB64A36257CD0 /* Sources/BoundlessTranslator/Selection/SelectedTextResolver.swift in Sources */ = {isa = PBXBuildFile; fileRef = 35614770AD7F080FEFF4EEFB /* Sources/BoundlessTranslator/Selection/SelectedTextResolver.swift */; };
+		0BDEA8BD4D6E93C9CDAE5F11 /* Sources/BoundlessTranslator/Application/HintSurface.swift in Sources */ = {isa = PBXBuildFile; fileRef = 988C839710CC62FD7916C58C /* Sources/BoundlessTranslator/Application/HintSurface.swift */; };
 		0C9148EAE27251E01F6E8505 /* Sources/BoundlessTranslator/Application/PermissionGuideConfiguration.swift in Sources */ = {isa = PBXBuildFile; fileRef = 91E80385C16222EA2848BDB4 /* Sources/BoundlessTranslator/Application/PermissionGuideConfiguration.swift */; };
+		12489BC041204119E649BD00 /* Sources/BoundlessTranslator/ImageViewer/ImageTextLayout.swift in Sources */ = {isa = PBXBuildFile; fileRef = 3C19556856123C8BF5801AC8 /* Sources/BoundlessTranslator/ImageViewer/ImageTextLayout.swift */; };
 		13264E860F29D989780EE760 /* Sources/BoundlessTranslator/Selection/AccessibilityPermission.swift in Sources */ = {isa = PBXBuildFile; fileRef = E48DDDF21E8505745004EC83 /* Sources/BoundlessTranslator/Selection/AccessibilityPermission.swift */; };
 		14CE452D129C6811BE322314 /* Sources/BoundlessTranslator/Localization/InterfaceLanguageCatalog.swift in Sources */ = {isa = PBXBuildFile; fileRef = CCAF251FE9E0F10F79C76064 /* Sources/BoundlessTranslator/Localization/InterfaceLanguageCatalog.swift */; };
 		185C6B12C3E27AA8887A64BC /* Sources/BoundlessTranslator/Translation/UI/TranslationSpeechButton.swift in Sources */ = {isa = PBXBuildFile; fileRef = B9C5D2DDA106755AB2BD8189 /* Sources/BoundlessTranslator/Translation/UI/TranslationSpeechButton.swift */; };
@@ -26,34 +29,37 @@
 		36AA11F7AA124EBDD1DBD405 /* Sources/BoundlessTranslator/Subscription/SubscriptionWindowController.swift in Sources */ = {isa = PBXBuildFile; fileRef = 0AC1256B6C83575D76DF2FE5 /* Sources/BoundlessTranslator/Subscription/SubscriptionWindowController.swift */; };
 		36D8BC4A6A56CB83C00A7051 /* Sources/BoundlessTranslator/Translation/UI/SelectionErrorView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 6AEC5300CAD6BA3C4048D17E /* Sources/BoundlessTranslator/Translation/UI/SelectionErrorView.swift */; };
 		39F1634948E57EE01299B410 /* Sources/BoundlessTranslator/Selection/ClipboardSelectedTextReader.swift in Sources */ = {isa = PBXBuildFile; fileRef = B3D3C7CEEB6C72D8692C6B62 /* Sources/BoundlessTranslator/Selection/ClipboardSelectedTextReader.swift */; };
-		F0E38BE1F9224D95834512A2 /* Sources/BoundlessTranslator/Selection/SelectedTextCopying.swift in Sources */ = {isa = PBXBuildFile; fileRef = F0E38BE1F9224D95834512A1 /* Sources/BoundlessTranslator/Selection/SelectedTextCopying.swift */; };
+		3D687220586BA650701AEAC5 /* Sources/BoundlessTranslator/Translation/UI/TranslationFailureView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 8F5670E2324E4027D5FF67CB /* Sources/BoundlessTranslator/Translation/UI/TranslationFailureView.swift */; };
 		417611ED93CE8906E6E742BB /* Sources/BoundlessTranslator/Settings/PreferencesWindowController.swift in Sources */ = {isa = PBXBuildFile; fileRef = 946C898BB905F07B77AC7CE4 /* Sources/BoundlessTranslator/Settings/PreferencesWindowController.swift */; };
 		46A53DA469E1EB61759EADC1 /* Sources/BoundlessTranslator/Translation/UI/TranslationPanelToolbar.swift in Sources */ = {isa = PBXBuildFile; fileRef = E17353EDD401D4E87F9C6064 /* Sources/BoundlessTranslator/Translation/UI/TranslationPanelToolbar.swift */; };
 		49E2D99B6E22D313DD5496BD /* Sources/BoundlessTranslator/Translation/Engines/Apple/AppleTranslationConfigurationFactory.swift in Sources */ = {isa = PBXBuildFile; fileRef = 5A5572E8342E49B1561273E7 /* Sources/BoundlessTranslator/Translation/Engines/Apple/AppleTranslationConfigurationFactory.swift */; };
 		4DB7B454EC637994812C2586 /* Sources/BoundlessTranslator/Translation/UI/TranslationPanel.swift in Sources */ = {isa = PBXBuildFile; fileRef = 8D91B66359CFDBB0AE4939A5 /* Sources/BoundlessTranslator/Translation/UI/TranslationPanel.swift */; };
 		4F7B268D8BCB025A4874625B /* Sources/BoundlessTranslator/Application/ForegroundWindowPresenter.swift in Sources */ = {isa = PBXBuildFile; fileRef = C86F736AD7DA46F0E8B3F1D5 /* Sources/BoundlessTranslator/Application/ForegroundWindowPresenter.swift */; };
-		7D782CDA090810AA628B21DC /* Sources/BoundlessTranslator/Application/WindowPresentationState.swift in Sources */ = {isa = PBXBuildFile; fileRef = 0996D1F93BB2385DCD4CC7E5 /* Sources/BoundlessTranslator/Application/WindowPresentationState.swift */; };
 		50DFE9CE26EA57D9BDF503E1 /* Sources/BoundlessTranslator/Translation/Speech/SpeechPlayer.swift in Sources */ = {isa = PBXBuildFile; fileRef = F24A44CEC4AE106C26142076 /* Sources/BoundlessTranslator/Translation/Speech/SpeechPlayer.swift */; };
 		53AFF3CDE38DD3E9B9C4917E /* Sources/BoundlessTranslator/Translation/SupportedLanguageCatalog.swift in Sources */ = {isa = PBXBuildFile; fileRef = 4094056A25EE459A40ED73D4 /* Sources/BoundlessTranslator/Translation/SupportedLanguageCatalog.swift */; };
 		53DB0D4BE652ED8FCC165C4A /* Sources/BoundlessTranslator/Translation/UI/TranslationPanelView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 56FA658A1D3D983D2BCAA9FD /* Sources/BoundlessTranslator/Translation/UI/TranslationPanelView.swift */; };
-		3D687220586BA650701AEAC5 /* Sources/BoundlessTranslator/Translation/UI/TranslationFailureView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 8F5670E2324E4027D5FF67CB /* Sources/BoundlessTranslator/Translation/UI/TranslationFailureView.swift */; };
 		5581D4D08E86D801B0BA8C3C /* Sources/BoundlessTranslator/Subscription/SubscriptionConfiguration.swift in Sources */ = {isa = PBXBuildFile; fileRef = 26CDB3A34D034166763CD064 /* Sources/BoundlessTranslator/Subscription/SubscriptionConfiguration.swift */; };
+		572BE9718A68F3D8B693F491 /* Sources/BoundlessTranslator/ImageViewer/ImageTextPreviewTarget.swift in Sources */ = {isa = PBXBuildFile; fileRef = 5296DB8803B95C1779036160 /* Sources/BoundlessTranslator/ImageViewer/ImageTextPreviewTarget.swift */; };
 		5C166611CF4AD538FC899F07 /* Sources/BoundlessTranslator/Translation/UI/TranslationLanguagePairFormatter.swift in Sources */ = {isa = PBXBuildFile; fileRef = 4A22FEB9C31A46F1A2A19BB1 /* Sources/BoundlessTranslator/Translation/UI/TranslationLanguagePairFormatter.swift */; };
-		8E2391FA4A214ED98C7C483E /* Sources/BoundlessTranslator/Resources/BrandSprite.png in Resources */ = {isa = PBXBuildFile; fileRef = 3ED27857071545A88CB46404 /* Sources/BoundlessTranslator/Resources/BrandSprite.png */; };
 		5D393A4EEAFAAE7A7027F57C /* Resources/AppIcon.icns in Resources */ = {isa = PBXBuildFile; fileRef = DA295617FE3351C81CD46A1E /* Resources/AppIcon.icns */; };
 		5FAC04E7FC3E2D0BFBA31F93 /* Sources/BoundlessTranslator/Settings/PreferencesActionButton.swift in Sources */ = {isa = PBXBuildFile; fileRef = 2074F701CB31EBF5A5AF38E0 /* Sources/BoundlessTranslator/Settings/PreferencesActionButton.swift */; };
 		60135284D7C1C594FFBBEA4D /* Sources/BoundlessTranslator/Translation/Lookup/LookupActionOverlay.swift in Sources */ = {isa = PBXBuildFile; fileRef = 48E90EA135ED02B5DD00C45F /* Sources/BoundlessTranslator/Translation/Lookup/LookupActionOverlay.swift */; };
+		636092C146070C1950A6DA61 /* Sources/BoundlessTranslator/ImageViewer/ImageTextDocument.swift in Sources */ = {isa = PBXBuildFile; fileRef = 4D2E61952C500CD3627188CB /* Sources/BoundlessTranslator/ImageViewer/ImageTextDocument.swift */; };
 		644CC188732409E4EF52169D /* Sources/BoundlessTranslator/Selection/AccessibilitySelectedTextReader.swift in Sources */ = {isa = PBXBuildFile; fileRef = 66D8439DD50FAC57A7C51D25 /* Sources/BoundlessTranslator/Selection/AccessibilitySelectedTextReader.swift */; };
 		681A29728AD3FB0B861482C0 /* Sources/BoundlessTranslator/Translation/UI/TranslationPanelToolbarController.swift in Sources */ = {isa = PBXBuildFile; fileRef = 66B753D49194C25A66458E0F /* Sources/BoundlessTranslator/Translation/UI/TranslationPanelToolbarController.swift */; };
 		6869F167F4E533621481113F /* Sources/BoundlessTranslator/Application/PermissionGuideWindowController.swift in Sources */ = {isa = PBXBuildFile; fileRef = 2D38E15663BC574AA09D8529 /* Sources/BoundlessTranslator/Application/PermissionGuideWindowController.swift */; };
-		B1742565FF16AEEA595B7D20 /* Sources/BoundlessTranslator/Application/WebsiteLink.swift in Sources */ = {isa = PBXBuildFile; fileRef = 08752B650B76134234350BD7 /* Sources/BoundlessTranslator/Application/WebsiteLink.swift */; };
 		698767E30E24F8B5241F3643 /* Sources/BoundlessTranslator/Translation/UI/TranslationPanelState.swift in Sources */ = {isa = PBXBuildFile; fileRef = 2C5346B92D683AD6AE68BE26 /* Sources/BoundlessTranslator/Translation/UI/TranslationPanelState.swift */; };
+		77748859BF854E96A550C2BA /* Sources/BoundlessTranslator/Settings/LanguageSetupHintController.swift in Sources */ = {isa = PBXBuildFile; fileRef = 4CF1A05BDDB1404FA41C8C5F /* Sources/BoundlessTranslator/Settings/LanguageSetupHintController.swift */; };
 		799D4C537E1435B6EF4751D6 /* Sources/BoundlessTranslator/Application/ApplicationOpenCoordinator.swift in Sources */ = {isa = PBXBuildFile; fileRef = 4E56FFCD7180A850FA2EF63E /* Sources/BoundlessTranslator/Application/ApplicationOpenCoordinator.swift */; };
+		7AE38F7CA2E8E1AA5DEADAAF /* Sources/BoundlessTranslator/Translation/UI/LookupTip.swift in Sources */ = {isa = PBXBuildFile; fileRef = 1C97E30A15C0FD91F01B9420 /* Sources/BoundlessTranslator/Translation/UI/LookupTip.swift */; };
+		7D782CDA090810AA628B21DC /* Sources/BoundlessTranslator/Application/WindowPresentationState.swift in Sources */ = {isa = PBXBuildFile; fileRef = 0996D1F93BB2385DCD4CC7E5 /* Sources/BoundlessTranslator/Application/WindowPresentationState.swift */; };
 		7E307BD6D8EB4DF01935954A /* Localizable.strings in Resources */ = {isa = PBXBuildFile; fileRef = 7685E5B98D77688C6C67A8F1 /* Localizable.strings */; };
 		7E347262578EB6C79CA50195 /* Sources/BoundlessTranslator/Translation/UI/OverflowAwareScrollView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 17609B673069CAD1C1D5DBAB /* Sources/BoundlessTranslator/Translation/UI/OverflowAwareScrollView.swift */; };
+		7EE7C01A478A4C75AD590FA1 /* Sources/BoundlessTranslator/ImageViewer/ScreenshotTip.swift in Sources */ = {isa = PBXBuildFile; fileRef = BC32C7465AF94956AE05D53F /* Sources/BoundlessTranslator/ImageViewer/ScreenshotTip.swift */; };
 		82BDCAFFFD14544A1BF327F1 /* Sources/BoundlessTranslator/Translation/Lookup/SourceTextLookupView.swift in Sources */ = {isa = PBXBuildFile; fileRef = DA2FFBE8761399174776C046 /* Sources/BoundlessTranslator/Translation/Lookup/SourceTextLookupView.swift */; };
 		860968636EF91016971535D1 /* Sources/BoundlessTranslator/Settings/TranslationSettings.swift in Sources */ = {isa = PBXBuildFile; fileRef = 0BEC922F1D3D3B41D61F92FC /* Sources/BoundlessTranslator/Settings/TranslationSettings.swift */; };
 		8C98E53418739EA5584D7FDB /* Sources/BoundlessTranslator/Translation/Speech/TranslationSpeechController.swift in Sources */ = {isa = PBXBuildFile; fileRef = FD3DFD9CA7AC9C641249D11D /* Sources/BoundlessTranslator/Translation/Speech/TranslationSpeechController.swift */; };
+		8E2391FA4A214ED98C7C483E /* Sources/BoundlessTranslator/Resources/BrandSprite.png in Resources */ = {isa = PBXBuildFile; fileRef = 3ED27857071545A88CB46404 /* Sources/BoundlessTranslator/Resources/BrandSprite.png */; };
 		8EF55C0BA79764C0F24A22C0 /* Sources/BoundlessTranslator/Application/Shortcut/GlobalShortcutMonitor.swift in Sources */ = {isa = PBXBuildFile; fileRef = A2003026E7B681FD4080C4EF /* Sources/BoundlessTranslator/Application/Shortcut/GlobalShortcutMonitor.swift */; };
 		9301E7E8A8B8BF3FF29444AD /* Sources/BoundlessTranslator/Translation/Speech/AppleSpeechPlayer.swift in Sources */ = {isa = PBXBuildFile; fileRef = 823FE26E4CD154B718370CDE /* Sources/BoundlessTranslator/Translation/Speech/AppleSpeechPlayer.swift */; };
 		95D157BA1159182B5710A98E /* Sources/BoundlessTranslator/Settings/UsagePreferencesView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 5E6507BD69FF7C1555B93B6C /* Sources/BoundlessTranslator/Settings/UsagePreferencesView.swift */; };
@@ -67,22 +73,29 @@
 		A4DE34F0ACF6C69E51A6AD93 /* Sources/BoundlessTranslator/Translation/Engines/Apple/AppleTranslationErrorMapper.swift in Sources */ = {isa = PBXBuildFile; fileRef = 1DBC8E03180062A3716F7EB9 /* Sources/BoundlessTranslator/Translation/Engines/Apple/AppleTranslationErrorMapper.swift */; };
 		A56536A13DD49D95CC55D2BF /* Sources/BoundlessTranslator/Translation/Engines/TranslationEngine.swift in Sources */ = {isa = PBXBuildFile; fileRef = DD7E0F1A9E5C2FF1ED2B98E4 /* Sources/BoundlessTranslator/Translation/Engines/TranslationEngine.swift */; };
 		A9F798CB3A907BB32B1193E6 /* Sources/BoundlessTranslator/ImageViewer/ScreenshotCapture.swift in Sources */ = {isa = PBXBuildFile; fileRef = 1764B1FD90D833416991A554 /* Sources/BoundlessTranslator/ImageViewer/ScreenshotCapture.swift */; };
+		ADB8B32B2BDE15723140120D /* Sources/BoundlessTranslator/ImageViewer/ScreenshotTranslationCard.swift in Sources */ = {isa = PBXBuildFile; fileRef = 1E288DEFBB826E79252158A8 /* Sources/BoundlessTranslator/ImageViewer/ScreenshotTranslationCard.swift */; };
+		AE841E46E963871AC11745FE /* Sources/BoundlessTranslator/Settings/SettingsTipController.swift in Sources */ = {isa = PBXBuildFile; fileRef = 037EBBE72BAA4EF9FCC0AC98 /* Sources/BoundlessTranslator/Settings/SettingsTipController.swift */; };
+		B1742565FF16AEEA595B7D20 /* Sources/BoundlessTranslator/Application/WebsiteLink.swift in Sources */ = {isa = PBXBuildFile; fileRef = 08752B650B76134234350BD7 /* Sources/BoundlessTranslator/Application/WebsiteLink.swift */; };
 		B2828B1E23F5E49B5CEEBB66 /* Sources/BoundlessTranslator/Settings/PreferencesView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 52366016D09319850304E801 /* Sources/BoundlessTranslator/Settings/PreferencesView.swift */; };
 		B440003CD083A570194A317C /* Sources/BoundlessTranslator/Localization/InterfaceLanguageDisplayNameFormatter.swift in Sources */ = {isa = PBXBuildFile; fileRef = 648D2C336E9730FF48FF8A11 /* Sources/BoundlessTranslator/Localization/InterfaceLanguageDisplayNameFormatter.swift */; };
 		B4537E0CF439A74C2EB8FBE3 /* Sources/BoundlessTranslator/Translation/UI/PanelPositioner.swift in Sources */ = {isa = PBXBuildFile; fileRef = AA755D2F91BC20CA918E6E6D /* Sources/BoundlessTranslator/Translation/UI/PanelPositioner.swift */; };
 		B7BE3F31A2638C73878ACD22 /* Sources/BoundlessTranslator/Translation/UI/SelectableTranslationTextView.swift in Sources */ = {isa = PBXBuildFile; fileRef = EE78E45383F73EC1D9DA24C7 /* Sources/BoundlessTranslator/Translation/UI/SelectableTranslationTextView.swift */; };
+		BA1D00000000000000000001 /* Sources/BoundlessTranslator/Application/WindowBranding.swift in Sources */ = {isa = PBXBuildFile; fileRef = BA1D00000000000000000002 /* Sources/BoundlessTranslator/Application/WindowBranding.swift */; };
+		BB0F48F5D1954E8B931652B1 /* Sources/BoundlessTranslator/Application/AppBrand.swift in Sources */ = {isa = PBXBuildFile; fileRef = BB0F48F5D1954E8B931652B2 /* Sources/BoundlessTranslator/Application/AppBrand.swift */; };
 		BB85F03EF4E9E0B61FE52DC2 /* Sources/BoundlessTranslator/Settings/InterfaceLanguagePreferencesView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 8EC9A60F5799E293AF048C1F /* Sources/BoundlessTranslator/Settings/InterfaceLanguagePreferencesView.swift */; };
+		BC1500000000000000000001 /* Sources/BoundlessTranslator/Translation/UI/TranslationLanguageTip.swift in Sources */ = {isa = PBXBuildFile; fileRef = BC1500000000000000000002 /* Sources/BoundlessTranslator/Translation/UI/TranslationLanguageTip.swift */; };
 		BC30F583515D9D847C0F2EF6 /* Sources/BoundlessTranslator/LanguageDisplayNameFormatter.swift in Sources */ = {isa = PBXBuildFile; fileRef = 184D07152AFFD34BF919BFD9 /* Sources/BoundlessTranslator/LanguageDisplayNameFormatter.swift */; };
 		BCBFCE2AE34C947CD3BDB1C2 /* Sources/BoundlessTranslator/Translation/Engines/Apple/AppleTranslationEngine.swift in Sources */ = {isa = PBXBuildFile; fileRef = 4E98C3EC4266A05B65E43322 /* Sources/BoundlessTranslator/Translation/Engines/Apple/AppleTranslationEngine.swift */; };
 		BD732D1C8E2C08E472C31837 /* Sources/BoundlessTranslator/Translation/UI/PanelInteractionPolicy.swift in Sources */ = {isa = PBXBuildFile; fileRef = 620FF59B49ADC267FEEA412E /* Sources/BoundlessTranslator/Translation/UI/PanelInteractionPolicy.swift */; };
 		C33B73A6C5899465C368721C /* Sources/BoundlessTranslator/Settings/ShortcutRecorderControl.swift in Sources */ = {isa = PBXBuildFile; fileRef = 8F201BDC7D5DF4342087F28A /* Sources/BoundlessTranslator/Settings/ShortcutRecorderControl.swift */; };
 		C46278F44E3889162DC92DB2 /* Sources/BoundlessTranslator/Translation/TranslationRequest.swift in Sources */ = {isa = PBXBuildFile; fileRef = 1D97BD48C6E9946F0EC1489D /* Sources/BoundlessTranslator/Translation/TranslationRequest.swift */; };
+		CB712F468DDD48C1B578D883 /* Sources/BoundlessTranslator/Application/HintView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 5C206A0EE7214E279BEA9D70 /* Sources/BoundlessTranslator/Application/HintView.swift */; };
 		CC27A4F484D07ABC01D83766 /* Sources/BoundlessTranslator/Subscription/StoreKitSubscriptionProvider.swift in Sources */ = {isa = PBXBuildFile; fileRef = 859D9A3ACF8B748FF166FFB6 /* Sources/BoundlessTranslator/Subscription/StoreKitSubscriptionProvider.swift */; };
+		D09E630A22D6B6FAAE0C1850 /* Sources/BoundlessTranslator/ImageViewer/ImageTextRecognizer.swift in Sources */ = {isa = PBXBuildFile; fileRef = 3809DE42D1BF5068D977036D /* Sources/BoundlessTranslator/ImageViewer/ImageTextRecognizer.swift */; };
+		D28BABCC7CCA81316979D22F /* Sources/BoundlessTranslator/Translation/TranslationTextSplitter.swift in Sources */ = {isa = PBXBuildFile; fileRef = B4BE5B5E69F82F4FC3BD9C8C /* Sources/BoundlessTranslator/Translation/TranslationTextSplitter.swift */; };
 		D3B1206E6C696D7A404ABFA6 /* Sources/BoundlessTranslator/Application/PermissionExplanation.swift in Sources */ = {isa = PBXBuildFile; fileRef = 826C848514DBE8BC31B03298 /* Sources/BoundlessTranslator/Application/PermissionExplanation.swift */; };
 		D6C49795ADF590DAE192A356 /* Sources/BoundlessTranslator/Translation/Lookup/DictionaryLookupSelection.swift in Sources */ = {isa = PBXBuildFile; fileRef = 1E594DBEA73807ED5C38A7C0 /* Sources/BoundlessTranslator/Translation/Lookup/DictionaryLookupSelection.swift */; };
 		D8ECBB747AB5C6668CB61D29 /* Sources/BoundlessTranslator/ImageViewer/ImageViewerWindowController.swift in Sources */ = {isa = PBXBuildFile; fileRef = F879B09DCCD8DDE936ECA508 /* Sources/BoundlessTranslator/ImageViewer/ImageViewerWindowController.swift */; };
-		7EE7C01A478A4C75AD590FA1 /* Sources/BoundlessTranslator/ImageViewer/ScreenshotTip.swift in Sources */ = {isa = PBXBuildFile; fileRef = BC32C7465AF94956AE05D53F /* Sources/BoundlessTranslator/ImageViewer/ScreenshotTip.swift */; };
-		FD147C18A659470980382360 /* Sources/BoundlessTranslator/ImageViewer/ScreenshotTipController.swift in Sources */ = {isa = PBXBuildFile; fileRef = 9083AB9A7B5345D581157FB5 /* Sources/BoundlessTranslator/ImageViewer/ScreenshotTipController.swift */; };
 		D90A9D2F58F3D7FFB744D432 /* Sources/BoundlessTranslator/Selection/SelectedText.swift in Sources */ = {isa = PBXBuildFile; fileRef = 17819FC007737D956C8AE0A9 /* Sources/BoundlessTranslator/Selection/SelectedText.swift */; };
 		D992569C607F702B26EC028F /* Sources/BoundlessTranslator/Settings/TranslationPreferencesView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 81FFB47EE3D162AE51725B10 /* Sources/BoundlessTranslator/Settings/TranslationPreferencesView.swift */; };
 		DA8F7AF14002B67E27ACA64F /* Sources/BoundlessTranslator/Translation/TranslationCoordinator.swift in Sources */ = {isa = PBXBuildFile; fileRef = E54AA557131C2A6DBA679B8A /* Sources/BoundlessTranslator/Translation/TranslationCoordinator.swift */; };
@@ -90,39 +103,29 @@
 		DDF35E74381BA039C3A6ABC6 /* Sources/BoundlessTranslator/Translation/UI/TranslationPanelStyle.swift in Sources */ = {isa = PBXBuildFile; fileRef = 1F9061A5CB5ACD94481C6418 /* Sources/BoundlessTranslator/Translation/UI/TranslationPanelStyle.swift */; };
 		E02A10F40359FAC98596F09C /* Sources/BoundlessTranslator/Application/AppDelegate.swift in Sources */ = {isa = PBXBuildFile; fileRef = 043A5FB33203FD8EC61FEF2F /* Sources/BoundlessTranslator/Application/AppDelegate.swift */; };
 		E403BB42D4798A45115C1642 /* Sources/BoundlessTranslator/Localization/AppLocalization.swift in Sources */ = {isa = PBXBuildFile; fileRef = 8B0D674DB53A72655785BA0E /* Sources/BoundlessTranslator/Localization/AppLocalization.swift */; };
+		E64036AFB7FFEEF07E4DCE7C /* Sources/BoundlessTranslator/Application/AppControlStyle.swift in Sources */ = {isa = PBXBuildFile; fileRef = 40CC03C9BCB48488089A9EE9 /* Sources/BoundlessTranslator/Application/AppControlStyle.swift */; };
 		EA645516ABF148E5AC18A34E /* Sources/BoundlessTranslator/Subscription/SubscriptionView.swift in Sources */ = {isa = PBXBuildFile; fileRef = AC758DA797017934D7519072 /* Sources/BoundlessTranslator/Subscription/SubscriptionView.swift */; };
 		EC1E53D064BC6BA8F7BA23DA /* Sources/BoundlessTranslator/ImageViewer/ImageTextView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 02409D0738175CC51E07AF81 /* Sources/BoundlessTranslator/ImageViewer/ImageTextView.swift */; };
-		0A8C05DE93DB4C0C94AAB201 /* Sources/BoundlessTranslator/ImageViewer/ImageRecognitionProgressView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 0A8C05DE93DB4C0C94AAB202 /* Sources/BoundlessTranslator/ImageViewer/ImageRecognitionProgressView.swift */; };
 		ECFCCB465096B3D62AC592DA /* Sources/BoundlessTranslator/Settings/ShortcutPreferencesView.swift in Sources */ = {isa = PBXBuildFile; fileRef = A9DB6CAFD2DDC029559C29F0 /* Sources/BoundlessTranslator/Settings/ShortcutPreferencesView.swift */; };
 		EDAF241EF1E72130DE83DBFD /* Sources/BoundlessTranslator/Translation/UI/TranslationPanelController.swift in Sources */ = {isa = PBXBuildFile; fileRef = 2775E3EAD5AD1B89A8FDE1AA /* Sources/BoundlessTranslator/Translation/UI/TranslationPanelController.swift */; };
+		F0E38BE1F9224D95834512A2 /* Sources/BoundlessTranslator/Selection/SelectedTextCopying.swift in Sources */ = {isa = PBXBuildFile; fileRef = F0E38BE1F9224D95834512A1 /* Sources/BoundlessTranslator/Selection/SelectedTextCopying.swift */; };
 		F4E2AF64C11C50FDB3482D6F /* Sources/BoundlessTranslator/Settings/LanguageOption.swift in Sources */ = {isa = PBXBuildFile; fileRef = 50E7CE35EB19348D50FD79A2 /* Sources/BoundlessTranslator/Settings/LanguageOption.swift */; };
+		F5B956D3A19923C3FDD30750 /* Sources/BoundlessTranslator/Settings/SettingsTip.swift in Sources */ = {isa = PBXBuildFile; fileRef = B30B70C9ED71D40074C2EE12 /* Sources/BoundlessTranslator/Settings/SettingsTip.swift */; };
 		F6C807E035DF3284A5EBFDEF /* Sources/BoundlessTranslator/ImageViewer/ScreenRecordingPermission.swift in Sources */ = {isa = PBXBuildFile; fileRef = 47141CA41D31B1166BD0BEB7 /* Sources/BoundlessTranslator/ImageViewer/ScreenRecordingPermission.swift */; };
+		F8DD5994994A4F8F847F5A38 /* Sources/BoundlessTranslator/ImageViewer/ScreenshotTranslationController.swift in Sources */ = {isa = PBXBuildFile; fileRef = 1FC8BEE88306B60F60D7F364 /* Sources/BoundlessTranslator/ImageViewer/ScreenshotTranslationController.swift */; };
 		FCB11566AEB3F50AEC0D0193 /* Sources/BoundlessTranslator/Application/Shortcut/GlobalShortcutDefinition.swift in Sources */ = {isa = PBXBuildFile; fileRef = A8BB108ACB53B771D2492F46 /* Sources/BoundlessTranslator/Application/Shortcut/GlobalShortcutDefinition.swift */; };
-		E64036AFB7FFEEF07E4DCE7C /* AppControlStyle.swift in Sources */ = {isa = PBXBuildFile; fileRef = 40CC03C9BCB48488089A9EE9; };
-		D28BABCC7CCA81316979D22F = {isa = PBXBuildFile; fileRef = B4BE5B5E69F82F4FC3BD9C8C; };
-		7AE38F7CA2E8E1AA5DEADAAF /* Sources/BoundlessTranslator/Translation/UI/LookupTip.swift in Sources */ = {isa = PBXBuildFile; fileRef = 1C97E30A15C0FD91F01B9420 /* Sources/BoundlessTranslator/Translation/UI/LookupTip.swift */; };
-		BC1500000000000000000001 /* Sources/BoundlessTranslator/Translation/UI/TranslationLanguageTip.swift in Sources */ = {isa = PBXBuildFile; fileRef = BC1500000000000000000002 /* Sources/BoundlessTranslator/Translation/UI/TranslationLanguageTip.swift */; };
-		CB712F468DDD48C1B578D883 /* HintView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 5C206A0EE7214E279BEA9D70; };
-		BB0F48F5D1954E8B931652B1 /* AppBrand.swift in Sources */ = {isa = PBXBuildFile; fileRef = BB0F48F5D1954E8B931652B2; };
-		0BDEA8BD4D6E93C9CDAE5F11 = {isa = PBXBuildFile; fileRef = 988C839710CC62FD7916C58C; };
-		F5B956D3A19923C3FDD30750 = {isa = PBXBuildFile; fileRef = B30B70C9ED71D40074C2EE12; };
-		AE841E46E963871AC11745FE = {isa = PBXBuildFile; fileRef = 037EBBE72BAA4EF9FCC0AC98; };
-		77748859BF854E96A550C2BA = {isa = PBXBuildFile; fileRef = 4CF1A05BDDB1404FA41C8C5F; };
-		636092C146070C1950A6DA61 = {isa = PBXBuildFile; fileRef = 4D2E61952C500CD3627188CB; };
-		12489BC041204119E649BD00 = {isa = PBXBuildFile; fileRef = 3C19556856123C8BF5801AC8; };
-		D09E630A22D6B6FAAE0C1850 = {isa = PBXBuildFile; fileRef = 3809DE42D1BF5068D977036D; };
-		572BE9718A68F3D8B693F491 /* Sources/BoundlessTranslator/ImageViewer/ImageTextPreviewTarget.swift in Sources */ = {isa = PBXBuildFile; fileRef = 5296DB8803B95C1779036160; };
-		ADB8B32B2BDE15723140120D /* Sources/BoundlessTranslator/ImageViewer/ScreenshotTranslationCard.swift in Sources */ = {isa = PBXBuildFile; fileRef = 1E288DEFBB826E79252158A8; };
-		F8DD5994994A4F8F847F5A38 /* Sources/BoundlessTranslator/ImageViewer/ScreenshotTranslationController.swift in Sources */ = {isa = PBXBuildFile; fileRef = 1FC8BEE88306B60F60D7F364; };
-		BA1D00000000000000000001 /* WindowBranding.swift in Sources */ = {isa = PBXBuildFile; fileRef = BA1D00000000000000000002; };
+		FD147C18A659470980382360 /* Sources/BoundlessTranslator/ImageViewer/ScreenshotTipController.swift in Sources */ = {isa = PBXBuildFile; fileRef = 9083AB9A7B5345D581157FB5 /* Sources/BoundlessTranslator/ImageViewer/ScreenshotTipController.swift */; };
 /* End PBXBuildFile section */
 
 /* Begin PBXFileReference section */
 		02409D0738175CC51E07AF81 /* Sources/BoundlessTranslator/ImageViewer/ImageTextView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = Sources/BoundlessTranslator/ImageViewer/ImageTextView.swift; sourceTree = SOURCE_ROOT; };
-		0A8C05DE93DB4C0C94AAB202 /* Sources/BoundlessTranslator/ImageViewer/ImageRecognitionProgressView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = Sources/BoundlessTranslator/ImageViewer/ImageRecognitionProgressView.swift; sourceTree = SOURCE_ROOT; };
+		037EBBE72BAA4EF9FCC0AC98 /* Sources/BoundlessTranslator/Settings/SettingsTipController.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = Sources/BoundlessTranslator/Settings/SettingsTipController.swift; sourceTree = SOURCE_ROOT; };
 		043A5FB33203FD8EC61FEF2F /* Sources/BoundlessTranslator/Application/AppDelegate.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = Sources/BoundlessTranslator/Application/AppDelegate.swift; sourceTree = SOURCE_ROOT; };
 		05EACEAF603663289362CD8E /* Sources/BoundlessTranslator/Translation/UI/TranslationPanelContentView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = Sources/BoundlessTranslator/Translation/UI/TranslationPanelContentView.swift; sourceTree = SOURCE_ROOT; };
+		08752B650B76134234350BD7 /* Sources/BoundlessTranslator/Application/WebsiteLink.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = Sources/BoundlessTranslator/Application/WebsiteLink.swift; sourceTree = SOURCE_ROOT; };
 		08FE90567E46AFDBE5BF4D3B /* Sources/BoundlessTranslator/Application/BoundlessTranslatorApp.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = Sources/BoundlessTranslator/Application/BoundlessTranslatorApp.swift; sourceTree = SOURCE_ROOT; };
+		0996D1F93BB2385DCD4CC7E5 /* Sources/BoundlessTranslator/Application/WindowPresentationState.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = Sources/BoundlessTranslator/Application/WindowPresentationState.swift; sourceTree = SOURCE_ROOT; };
+		0A8C05DE93DB4C0C94AAB202 /* Sources/BoundlessTranslator/ImageViewer/ImageRecognitionProgressView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = Sources/BoundlessTranslator/ImageViewer/ImageRecognitionProgressView.swift; sourceTree = SOURCE_ROOT; };
 		0AC1256B6C83575D76DF2FE5 /* Sources/BoundlessTranslator/Subscription/SubscriptionWindowController.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = Sources/BoundlessTranslator/Subscription/SubscriptionWindowController.swift; sourceTree = SOURCE_ROOT; };
 		0BEC922F1D3D3B41D61F92FC /* Sources/BoundlessTranslator/Settings/TranslationSettings.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = Sources/BoundlessTranslator/Settings/TranslationSettings.swift; sourceTree = SOURCE_ROOT; };
 		103D24EB57DEFC55EDF8F157 /* it */ = {isa = PBXFileReference; lastKnownFileType = text.plist.strings; name = it; path = Sources/BoundlessTranslator/Resources/it.lproj/Localizable.strings; sourceTree = SOURCE_ROOT; };
@@ -132,10 +135,13 @@
 		1764B1FD90D833416991A554 /* Sources/BoundlessTranslator/ImageViewer/ScreenshotCapture.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = Sources/BoundlessTranslator/ImageViewer/ScreenshotCapture.swift; sourceTree = SOURCE_ROOT; };
 		17819FC007737D956C8AE0A9 /* Sources/BoundlessTranslator/Selection/SelectedText.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = Sources/BoundlessTranslator/Selection/SelectedText.swift; sourceTree = SOURCE_ROOT; };
 		184D07152AFFD34BF919BFD9 /* Sources/BoundlessTranslator/LanguageDisplayNameFormatter.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = Sources/BoundlessTranslator/LanguageDisplayNameFormatter.swift; sourceTree = SOURCE_ROOT; };
+		1C97E30A15C0FD91F01B9420 /* Sources/BoundlessTranslator/Translation/UI/LookupTip.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = Sources/BoundlessTranslator/Translation/UI/LookupTip.swift; sourceTree = SOURCE_ROOT; };
 		1D97BD48C6E9946F0EC1489D /* Sources/BoundlessTranslator/Translation/TranslationRequest.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = Sources/BoundlessTranslator/Translation/TranslationRequest.swift; sourceTree = SOURCE_ROOT; };
 		1DBC8E03180062A3716F7EB9 /* Sources/BoundlessTranslator/Translation/Engines/Apple/AppleTranslationErrorMapper.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = Sources/BoundlessTranslator/Translation/Engines/Apple/AppleTranslationErrorMapper.swift; sourceTree = SOURCE_ROOT; };
+		1E288DEFBB826E79252158A8 /* Sources/BoundlessTranslator/ImageViewer/ScreenshotTranslationCard.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = Sources/BoundlessTranslator/ImageViewer/ScreenshotTranslationCard.swift; sourceTree = SOURCE_ROOT; };
 		1E594DBEA73807ED5C38A7C0 /* Sources/BoundlessTranslator/Translation/Lookup/DictionaryLookupSelection.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = Sources/BoundlessTranslator/Translation/Lookup/DictionaryLookupSelection.swift; sourceTree = SOURCE_ROOT; };
 		1F9061A5CB5ACD94481C6418 /* Sources/BoundlessTranslator/Translation/UI/TranslationPanelStyle.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = Sources/BoundlessTranslator/Translation/UI/TranslationPanelStyle.swift; sourceTree = SOURCE_ROOT; };
+		1FC8BEE88306B60F60D7F364 /* Sources/BoundlessTranslator/ImageViewer/ScreenshotTranslationController.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = Sources/BoundlessTranslator/ImageViewer/ScreenshotTranslationController.swift; sourceTree = SOURCE_ROOT; };
 		2074F701CB31EBF5A5AF38E0 /* Sources/BoundlessTranslator/Settings/PreferencesActionButton.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = Sources/BoundlessTranslator/Settings/PreferencesActionButton.swift; sourceTree = SOURCE_ROOT; };
 		24FBA1A6AA4DE29F0C904036 /* en-SG */ = {isa = PBXFileReference; lastKnownFileType = text.plist.strings; name = "en-SG"; path = "Sources/BoundlessTranslator/Resources/en-SG.lproj/Localizable.strings"; sourceTree = SOURCE_ROOT; };
 		2585DC7251AD994089ACCD73 /* Sources/BoundlessTranslator/Translation/Engines/Apple/AppleTranslationRunner.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = Sources/BoundlessTranslator/Translation/Engines/Apple/AppleTranslationRunner.swift; sourceTree = SOURCE_ROOT; };
@@ -144,30 +150,36 @@
 		2C5346B92D683AD6AE68BE26 /* Sources/BoundlessTranslator/Translation/UI/TranslationPanelState.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = Sources/BoundlessTranslator/Translation/UI/TranslationPanelState.swift; sourceTree = SOURCE_ROOT; };
 		2CE04804F8004F19CA506F09 /* Sources/BoundlessTranslator/Subscription/SubscriptionAccessController.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = Sources/BoundlessTranslator/Subscription/SubscriptionAccessController.swift; sourceTree = SOURCE_ROOT; };
 		2D38E15663BC574AA09D8529 /* Sources/BoundlessTranslator/Application/PermissionGuideWindowController.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = Sources/BoundlessTranslator/Application/PermissionGuideWindowController.swift; sourceTree = SOURCE_ROOT; };
-		08752B650B76134234350BD7 /* Sources/BoundlessTranslator/Application/WebsiteLink.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = Sources/BoundlessTranslator/Application/WebsiteLink.swift; sourceTree = SOURCE_ROOT; };
 		2F3E814C7B95DD4C526B45B9 /* Sources/BoundlessTranslator/Settings/InterfaceLanguageSettings.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = Sources/BoundlessTranslator/Settings/InterfaceLanguageSettings.swift; sourceTree = SOURCE_ROOT; };
 		329181532A0CD34AAA1BF4D4 /* id */ = {isa = PBXFileReference; lastKnownFileType = text.plist.strings; name = id; path = Sources/BoundlessTranslator/Resources/id.lproj/Localizable.strings; sourceTree = SOURCE_ROOT; };
 		35614770AD7F080FEFF4EEFB /* Sources/BoundlessTranslator/Selection/SelectedTextResolver.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = Sources/BoundlessTranslator/Selection/SelectedTextResolver.swift; sourceTree = SOURCE_ROOT; };
 		370C76BC7190FF2A320B849F /* sv */ = {isa = PBXFileReference; lastKnownFileType = text.plist.strings; name = sv; path = Sources/BoundlessTranslator/Resources/sv.lproj/Localizable.strings; sourceTree = SOURCE_ROOT; };
+		3809DE42D1BF5068D977036D /* Sources/BoundlessTranslator/ImageViewer/ImageTextRecognizer.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = Sources/BoundlessTranslator/ImageViewer/ImageTextRecognizer.swift; sourceTree = SOURCE_ROOT; };
 		3A2D79C8044537B5911D8344 /* en-ZA */ = {isa = PBXFileReference; lastKnownFileType = text.plist.strings; name = "en-ZA"; path = "Sources/BoundlessTranslator/Resources/en-ZA.lproj/Localizable.strings"; sourceTree = SOURCE_ROOT; };
+		3C19556856123C8BF5801AC8 /* Sources/BoundlessTranslator/ImageViewer/ImageTextLayout.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = Sources/BoundlessTranslator/ImageViewer/ImageTextLayout.swift; sourceTree = SOURCE_ROOT; };
+		3ED27857071545A88CB46404 /* Sources/BoundlessTranslator/Resources/BrandSprite.png */ = {isa = PBXFileReference; lastKnownFileType = image.png; path = Sources/BoundlessTranslator/Resources/BrandSprite.png; sourceTree = SOURCE_ROOT; };
 		4094056A25EE459A40ED73D4 /* Sources/BoundlessTranslator/Translation/SupportedLanguageCatalog.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = Sources/BoundlessTranslator/Translation/SupportedLanguageCatalog.swift; sourceTree = SOURCE_ROOT; };
+		40CC03C9BCB48488089A9EE9 /* Sources/BoundlessTranslator/Application/AppControlStyle.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = Sources/BoundlessTranslator/Application/AppControlStyle.swift; sourceTree = SOURCE_ROOT; };
 		46D247C3A86262F16124CD87 /* pt-PT */ = {isa = PBXFileReference; lastKnownFileType = text.plist.strings; name = "pt-PT"; path = "Sources/BoundlessTranslator/Resources/pt-PT.lproj/Localizable.strings"; sourceTree = SOURCE_ROOT; };
 		47141CA41D31B1166BD0BEB7 /* Sources/BoundlessTranslator/ImageViewer/ScreenRecordingPermission.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = Sources/BoundlessTranslator/ImageViewer/ScreenRecordingPermission.swift; sourceTree = SOURCE_ROOT; };
 		4828A4F353656A29507B5C7A /* Sources/BoundlessTranslator/ImageViewer/ImageViewerSelectionReader.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = Sources/BoundlessTranslator/ImageViewer/ImageViewerSelectionReader.swift; sourceTree = SOURCE_ROOT; };
 		48E90EA135ED02B5DD00C45F /* Sources/BoundlessTranslator/Translation/Lookup/LookupActionOverlay.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = Sources/BoundlessTranslator/Translation/Lookup/LookupActionOverlay.swift; sourceTree = SOURCE_ROOT; };
 		4A22FEB9C31A46F1A2A19BB1 /* Sources/BoundlessTranslator/Translation/UI/TranslationLanguagePairFormatter.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = Sources/BoundlessTranslator/Translation/UI/TranslationLanguagePairFormatter.swift; sourceTree = SOURCE_ROOT; };
 		4A31BDA23B10A59DAF4EC005 /* en-IN */ = {isa = PBXFileReference; lastKnownFileType = text.plist.strings; name = "en-IN"; path = "Sources/BoundlessTranslator/Resources/en-IN.lproj/Localizable.strings"; sourceTree = SOURCE_ROOT; };
+		4CF1A05BDDB1404FA41C8C5F /* Sources/BoundlessTranslator/Settings/LanguageSetupHintController.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = Sources/BoundlessTranslator/Settings/LanguageSetupHintController.swift; sourceTree = SOURCE_ROOT; };
+		4D2E61952C500CD3627188CB /* Sources/BoundlessTranslator/ImageViewer/ImageTextDocument.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = Sources/BoundlessTranslator/ImageViewer/ImageTextDocument.swift; sourceTree = SOURCE_ROOT; };
 		4E56FFCD7180A850FA2EF63E /* Sources/BoundlessTranslator/Application/ApplicationOpenCoordinator.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = Sources/BoundlessTranslator/Application/ApplicationOpenCoordinator.swift; sourceTree = SOURCE_ROOT; };
 		4E98C3EC4266A05B65E43322 /* Sources/BoundlessTranslator/Translation/Engines/Apple/AppleTranslationEngine.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = Sources/BoundlessTranslator/Translation/Engines/Apple/AppleTranslationEngine.swift; sourceTree = SOURCE_ROOT; };
 		50E7CE35EB19348D50FD79A2 /* Sources/BoundlessTranslator/Settings/LanguageOption.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = Sources/BoundlessTranslator/Settings/LanguageOption.swift; sourceTree = SOURCE_ROOT; };
 		52366016D09319850304E801 /* Sources/BoundlessTranslator/Settings/PreferencesView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = Sources/BoundlessTranslator/Settings/PreferencesView.swift; sourceTree = SOURCE_ROOT; };
+		5296DB8803B95C1779036160 /* Sources/BoundlessTranslator/ImageViewer/ImageTextPreviewTarget.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = Sources/BoundlessTranslator/ImageViewer/ImageTextPreviewTarget.swift; sourceTree = SOURCE_ROOT; };
 		53280B39452A0A4505A6F425 /* ro */ = {isa = PBXFileReference; lastKnownFileType = text.plist.strings; name = ro; path = Sources/BoundlessTranslator/Resources/ro.lproj/Localizable.strings; sourceTree = SOURCE_ROOT; };
 		53B24F6EB9F643B3E11B2484 /* Sources/BoundlessTranslator/Localization/InterfaceLanguageEnvironment.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = Sources/BoundlessTranslator/Localization/InterfaceLanguageEnvironment.swift; sourceTree = SOURCE_ROOT; };
 		53BAF9BD17F84FC2C79B3155 /* ru */ = {isa = PBXFileReference; lastKnownFileType = text.plist.strings; name = ru; path = Sources/BoundlessTranslator/Resources/ru.lproj/Localizable.strings; sourceTree = SOURCE_ROOT; };
 		56FA658A1D3D983D2BCAA9FD /* Sources/BoundlessTranslator/Translation/UI/TranslationPanelView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = Sources/BoundlessTranslator/Translation/UI/TranslationPanelView.swift; sourceTree = SOURCE_ROOT; };
-		8F5670E2324E4027D5FF67CB /* Sources/BoundlessTranslator/Translation/UI/TranslationFailureView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = Sources/BoundlessTranslator/Translation/UI/TranslationFailureView.swift; sourceTree = SOURCE_ROOT; };
 		5847792FC0A5A50B0D495DCB /* he */ = {isa = PBXFileReference; lastKnownFileType = text.plist.strings; name = he; path = Sources/BoundlessTranslator/Resources/he.lproj/Localizable.strings; sourceTree = SOURCE_ROOT; };
 		5A5572E8342E49B1561273E7 /* Sources/BoundlessTranslator/Translation/Engines/Apple/AppleTranslationConfigurationFactory.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = Sources/BoundlessTranslator/Translation/Engines/Apple/AppleTranslationConfigurationFactory.swift; sourceTree = SOURCE_ROOT; };
+		5C206A0EE7214E279BEA9D70 /* Sources/BoundlessTranslator/Application/HintView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = Sources/BoundlessTranslator/Application/HintView.swift; sourceTree = SOURCE_ROOT; };
 		5D22EFB694B63AF0CBB3B387 /* es */ = {isa = PBXFileReference; lastKnownFileType = text.plist.strings; name = es; path = Sources/BoundlessTranslator/Resources/es.lproj/Localizable.strings; sourceTree = SOURCE_ROOT; };
 		5E6507BD69FF7C1555B93B6C /* Sources/BoundlessTranslator/Settings/UsagePreferencesView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = Sources/BoundlessTranslator/Settings/UsagePreferencesView.swift; sourceTree = SOURCE_ROOT; };
 		61BE6CA86DEA7D5972E7C835 /* de */ = {isa = PBXFileReference; lastKnownFileType = text.plist.strings; name = de; path = Sources/BoundlessTranslator/Resources/de.lproj/Localizable.strings; sourceTree = SOURCE_ROOT; };
@@ -193,11 +205,14 @@
 		8EC4F9C239D773DB26570739 /* zh-Hans */ = {isa = PBXFileReference; lastKnownFileType = text.plist.strings; name = "zh-Hans"; path = "Sources/BoundlessTranslator/Resources/zh-Hans.lproj/Localizable.strings"; sourceTree = SOURCE_ROOT; };
 		8EC9A60F5799E293AF048C1F /* Sources/BoundlessTranslator/Settings/InterfaceLanguagePreferencesView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = Sources/BoundlessTranslator/Settings/InterfaceLanguagePreferencesView.swift; sourceTree = SOURCE_ROOT; };
 		8F201BDC7D5DF4342087F28A /* Sources/BoundlessTranslator/Settings/ShortcutRecorderControl.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = Sources/BoundlessTranslator/Settings/ShortcutRecorderControl.swift; sourceTree = SOURCE_ROOT; };
+		8F5670E2324E4027D5FF67CB /* Sources/BoundlessTranslator/Translation/UI/TranslationFailureView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = Sources/BoundlessTranslator/Translation/UI/TranslationFailureView.swift; sourceTree = SOURCE_ROOT; };
+		9083AB9A7B5345D581157FB5 /* Sources/BoundlessTranslator/ImageViewer/ScreenshotTipController.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = Sources/BoundlessTranslator/ImageViewer/ScreenshotTipController.swift; sourceTree = SOURCE_ROOT; };
 		91E80385C16222EA2848BDB4 /* Sources/BoundlessTranslator/Application/PermissionGuideConfiguration.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = Sources/BoundlessTranslator/Application/PermissionGuideConfiguration.swift; sourceTree = SOURCE_ROOT; };
 		926AB8123E8467FE5ED71225 /* en-AU */ = {isa = PBXFileReference; lastKnownFileType = text.plist.strings; name = "en-AU"; path = "Sources/BoundlessTranslator/Resources/en-AU.lproj/Localizable.strings"; sourceTree = SOURCE_ROOT; };
 		92FFCBCA28BC5B19DA85089B /* en */ = {isa = PBXFileReference; lastKnownFileType = text.plist.strings; name = en; path = Sources/BoundlessTranslator/Resources/en.lproj/Localizable.strings; sourceTree = SOURCE_ROOT; };
 		946C898BB905F07B77AC7CE4 /* Sources/BoundlessTranslator/Settings/PreferencesWindowController.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = Sources/BoundlessTranslator/Settings/PreferencesWindowController.swift; sourceTree = SOURCE_ROOT; };
 		9771C2C2A2FC5FDAB8F7721F /* zh-Hant */ = {isa = PBXFileReference; lastKnownFileType = text.plist.strings; name = "zh-Hant"; path = "Sources/BoundlessTranslator/Resources/zh-Hant.lproj/Localizable.strings"; sourceTree = SOURCE_ROOT; };
+		988C839710CC62FD7916C58C /* Sources/BoundlessTranslator/Application/HintSurface.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = Sources/BoundlessTranslator/Application/HintSurface.swift; sourceTree = SOURCE_ROOT; };
 		989C488C0F6355CD6936772D /* Sources/BoundlessTranslator/Translation/UI/TranslationPanelLayout.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = Sources/BoundlessTranslator/Translation/UI/TranslationPanelLayout.swift; sourceTree = SOURCE_ROOT; };
 		A2003026E7B681FD4080C4EF /* Sources/BoundlessTranslator/Application/Shortcut/GlobalShortcutMonitor.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = Sources/BoundlessTranslator/Application/Shortcut/GlobalShortcutMonitor.swift; sourceTree = SOURCE_ROOT; };
 		A31E9646B55F4E7B982D1082 /* Sources/BoundlessTranslator/Subscription/SubscriptionStoreController.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = Sources/BoundlessTranslator/Subscription/SubscriptionStoreController.swift; sourceTree = SOURCE_ROOT; };
@@ -211,15 +226,19 @@
 		AC758DA797017934D7519072 /* Sources/BoundlessTranslator/Subscription/SubscriptionView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = Sources/BoundlessTranslator/Subscription/SubscriptionView.swift; sourceTree = SOURCE_ROOT; };
 		AE82DC91BB25A875F241DC02 /* pt-BR */ = {isa = PBXFileReference; lastKnownFileType = text.plist.strings; name = "pt-BR"; path = "Sources/BoundlessTranslator/Resources/pt-BR.lproj/Localizable.strings"; sourceTree = SOURCE_ROOT; };
 		AE9956D17D86815BB7C30066 /* Sources/BoundlessTranslator/Application/AppController.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = Sources/BoundlessTranslator/Application/AppController.swift; sourceTree = SOURCE_ROOT; };
+		B30B70C9ED71D40074C2EE12 /* Sources/BoundlessTranslator/Settings/SettingsTip.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = Sources/BoundlessTranslator/Settings/SettingsTip.swift; sourceTree = SOURCE_ROOT; };
 		B3D3C7CEEB6C72D8692C6B62 /* Sources/BoundlessTranslator/Selection/ClipboardSelectedTextReader.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = Sources/BoundlessTranslator/Selection/ClipboardSelectedTextReader.swift; sourceTree = SOURCE_ROOT; };
-		F0E38BE1F9224D95834512A1 /* Sources/BoundlessTranslator/Selection/SelectedTextCopying.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = Sources/BoundlessTranslator/Selection/SelectedTextCopying.swift; sourceTree = SOURCE_ROOT; };
+		B4BE5B5E69F82F4FC3BD9C8C /* Sources/BoundlessTranslator/Translation/TranslationTextSplitter.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = Sources/BoundlessTranslator/Translation/TranslationTextSplitter.swift; sourceTree = "<group>"; };
 		B9C5D2DDA106755AB2BD8189 /* Sources/BoundlessTranslator/Translation/UI/TranslationSpeechButton.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = Sources/BoundlessTranslator/Translation/UI/TranslationSpeechButton.swift; sourceTree = SOURCE_ROOT; };
+		BA1D00000000000000000002 /* Sources/BoundlessTranslator/Application/WindowBranding.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = Sources/BoundlessTranslator/Application/WindowBranding.swift; sourceTree = SOURCE_ROOT; };
+		BB0F48F5D1954E8B931652B2 /* Sources/BoundlessTranslator/Application/AppBrand.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = Sources/BoundlessTranslator/Application/AppBrand.swift; sourceTree = "<group>"; };
 		BB9633477B5E4299B6EC5BAD /* hr */ = {isa = PBXFileReference; lastKnownFileType = text.plist.strings; name = hr; path = Sources/BoundlessTranslator/Resources/hr.lproj/Localizable.strings; sourceTree = SOURCE_ROOT; };
 		BBC27919E6C22CBF945C6E1B /* ca */ = {isa = PBXFileReference; lastKnownFileType = text.plist.strings; name = ca; path = Sources/BoundlessTranslator/Resources/ca.lproj/Localizable.strings; sourceTree = SOURCE_ROOT; };
+		BC1500000000000000000002 /* Sources/BoundlessTranslator/Translation/UI/TranslationLanguageTip.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = Sources/BoundlessTranslator/Translation/UI/TranslationLanguageTip.swift; sourceTree = SOURCE_ROOT; };
+		BC32C7465AF94956AE05D53F /* Sources/BoundlessTranslator/ImageViewer/ScreenshotTip.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = Sources/BoundlessTranslator/ImageViewer/ScreenshotTip.swift; sourceTree = SOURCE_ROOT; };
 		BF2BEAC32D3062826B30B27B /* es-MX */ = {isa = PBXFileReference; lastKnownFileType = text.plist.strings; name = "es-MX"; path = "Sources/BoundlessTranslator/Resources/es-MX.lproj/Localizable.strings"; sourceTree = SOURCE_ROOT; };
 		C23D0D33B6028EDB61E279C2 /* ms */ = {isa = PBXFileReference; lastKnownFileType = text.plist.strings; name = ms; path = Sources/BoundlessTranslator/Resources/ms.lproj/Localizable.strings; sourceTree = SOURCE_ROOT; };
 		C86F736AD7DA46F0E8B3F1D5 /* Sources/BoundlessTranslator/Application/ForegroundWindowPresenter.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = Sources/BoundlessTranslator/Application/ForegroundWindowPresenter.swift; sourceTree = SOURCE_ROOT; };
-		0996D1F93BB2385DCD4CC7E5 /* Sources/BoundlessTranslator/Application/WindowPresentationState.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = Sources/BoundlessTranslator/Application/WindowPresentationState.swift; sourceTree = SOURCE_ROOT; };
 		CA5B86F3334FE093B2AA7F78 /* es-419 */ = {isa = PBXFileReference; lastKnownFileType = text.plist.strings; name = "es-419"; path = "Sources/BoundlessTranslator/Resources/es-419.lproj/Localizable.strings"; sourceTree = SOURCE_ROOT; };
 		CAE0042B266A14F8005D41F4 /* el */ = {isa = PBXFileReference; lastKnownFileType = text.plist.strings; name = el; path = Sources/BoundlessTranslator/Resources/el.lproj/Localizable.strings; sourceTree = SOURCE_ROOT; };
 		CCAF251FE9E0F10F79C76064 /* Sources/BoundlessTranslator/Localization/InterfaceLanguageCatalog.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = Sources/BoundlessTranslator/Localization/InterfaceLanguageCatalog.swift; sourceTree = SOURCE_ROOT; };
@@ -230,7 +249,6 @@
 		D51353EFF20986B7D403CB3A /* es-US */ = {isa = PBXFileReference; lastKnownFileType = text.plist.strings; name = "es-US"; path = "Sources/BoundlessTranslator/Resources/es-US.lproj/Localizable.strings"; sourceTree = SOURCE_ROOT; };
 		D74CE9A8C990FB49F4168FD5 /* cs */ = {isa = PBXFileReference; lastKnownFileType = text.plist.strings; name = cs; path = Sources/BoundlessTranslator/Resources/cs.lproj/Localizable.strings; sourceTree = SOURCE_ROOT; };
 		D957E19B16B69713B7749A90 /* Boundless Translator.app */ = {isa = PBXFileReference; explicitFileType = wrapper.application; includeInIndex = 0; path = "Boundless Translator.app"; sourceTree = BUILT_PRODUCTS_DIR; };
-		3ED27857071545A88CB46404 /* Sources/BoundlessTranslator/Resources/BrandSprite.png */ = {isa = PBXFileReference; lastKnownFileType = image.png; path = Sources/BoundlessTranslator/Resources/BrandSprite.png; sourceTree = SOURCE_ROOT; };
 		DA295617FE3351C81CD46A1E /* Resources/AppIcon.icns */ = {isa = PBXFileReference; lastKnownFileType = image.icns; path = Resources/AppIcon.icns; sourceTree = SOURCE_ROOT; };
 		DA2FFBE8761399174776C046 /* Sources/BoundlessTranslator/Translation/Lookup/SourceTextLookupView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = Sources/BoundlessTranslator/Translation/Lookup/SourceTextLookupView.swift; sourceTree = SOURCE_ROOT; };
 		DAB25E750F92739FF71FE54E /* fr-CA */ = {isa = PBXFileReference; lastKnownFileType = text.plist.strings; name = "fr-CA"; path = "Sources/BoundlessTranslator/Resources/fr-CA.lproj/Localizable.strings"; sourceTree = SOURCE_ROOT; };
@@ -246,34 +264,16 @@
 		EC890C73196A932CBC02286B /* ja */ = {isa = PBXFileReference; lastKnownFileType = text.plist.strings; name = ja; path = Sources/BoundlessTranslator/Resources/ja.lproj/Localizable.strings; sourceTree = SOURCE_ROOT; };
 		EE78E45383F73EC1D9DA24C7 /* Sources/BoundlessTranslator/Translation/UI/SelectableTranslationTextView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = Sources/BoundlessTranslator/Translation/UI/SelectableTranslationTextView.swift; sourceTree = SOURCE_ROOT; };
 		EF7B7FF449F86E7E9EB554D5 /* Sources/BoundlessTranslator/Application/PermissionGuideView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = Sources/BoundlessTranslator/Application/PermissionGuideView.swift; sourceTree = SOURCE_ROOT; };
+		F0E38BE1F9224D95834512A1 /* Sources/BoundlessTranslator/Selection/SelectedTextCopying.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = Sources/BoundlessTranslator/Selection/SelectedTextCopying.swift; sourceTree = SOURCE_ROOT; };
 		F0F26059C5EF524707ED486E /* zh-Hant-HK */ = {isa = PBXFileReference; lastKnownFileType = text.plist.strings; name = "zh-Hant-HK"; path = "Sources/BoundlessTranslator/Resources/zh-Hant-HK.lproj/Localizable.strings"; sourceTree = SOURCE_ROOT; };
 		F1C0A7B21D394F7685E2A001 /* BoundlessTranslator.xcconfig */ = {isa = PBXFileReference; lastKnownFileType = text.xcconfig; path = BoundlessTranslator.xcconfig; sourceTree = "<group>"; };
 		F24A44CEC4AE106C26142076 /* Sources/BoundlessTranslator/Translation/Speech/SpeechPlayer.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = Sources/BoundlessTranslator/Translation/Speech/SpeechPlayer.swift; sourceTree = SOURCE_ROOT; };
 		F4857E35EEEC8925297C39D6 /* en-NZ */ = {isa = PBXFileReference; lastKnownFileType = text.plist.strings; name = "en-NZ"; path = "Sources/BoundlessTranslator/Resources/en-NZ.lproj/Localizable.strings"; sourceTree = SOURCE_ROOT; };
 		F634116DB5B330D99F35CF21 /* en-CA */ = {isa = PBXFileReference; lastKnownFileType = text.plist.strings; name = "en-CA"; path = "Sources/BoundlessTranslator/Resources/en-CA.lproj/Localizable.strings"; sourceTree = SOURCE_ROOT; };
 		F879B09DCCD8DDE936ECA508 /* Sources/BoundlessTranslator/ImageViewer/ImageViewerWindowController.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = Sources/BoundlessTranslator/ImageViewer/ImageViewerWindowController.swift; sourceTree = SOURCE_ROOT; };
-		BC32C7465AF94956AE05D53F /* Sources/BoundlessTranslator/ImageViewer/ScreenshotTip.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = Sources/BoundlessTranslator/ImageViewer/ScreenshotTip.swift; sourceTree = SOURCE_ROOT; };
-		9083AB9A7B5345D581157FB5 /* Sources/BoundlessTranslator/ImageViewer/ScreenshotTipController.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = Sources/BoundlessTranslator/ImageViewer/ScreenshotTipController.swift; sourceTree = SOURCE_ROOT; };
 		FB7A8AB92556C4B24EA9E775 /* en-GB */ = {isa = PBXFileReference; lastKnownFileType = text.plist.strings; name = "en-GB"; path = "Sources/BoundlessTranslator/Resources/en-GB.lproj/Localizable.strings"; sourceTree = SOURCE_ROOT; };
 		FD3666BE2E9285FFE4F85BF5 /* vi */ = {isa = PBXFileReference; lastKnownFileType = text.plist.strings; name = vi; path = Sources/BoundlessTranslator/Resources/vi.lproj/Localizable.strings; sourceTree = SOURCE_ROOT; };
 		FD3DFD9CA7AC9C641249D11D /* Sources/BoundlessTranslator/Translation/Speech/TranslationSpeechController.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = Sources/BoundlessTranslator/Translation/Speech/TranslationSpeechController.swift; sourceTree = SOURCE_ROOT; };
-		40CC03C9BCB48488089A9EE9 /* AppControlStyle.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = Sources/BoundlessTranslator/Application/AppControlStyle.swift; sourceTree = SOURCE_ROOT; };
-		B4BE5B5E69F82F4FC3BD9C8C = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = "Sources/BoundlessTranslator/Translation/TranslationTextSplitter.swift"; sourceTree = "<group>"; };
-		1C97E30A15C0FD91F01B9420 /* Sources/BoundlessTranslator/Translation/UI/LookupTip.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = Sources/BoundlessTranslator/Translation/UI/LookupTip.swift; sourceTree = SOURCE_ROOT; };
-		BC1500000000000000000002 /* Sources/BoundlessTranslator/Translation/UI/TranslationLanguageTip.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = Sources/BoundlessTranslator/Translation/UI/TranslationLanguageTip.swift; sourceTree = SOURCE_ROOT; };
-		5C206A0EE7214E279BEA9D70 /* HintView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = Sources/BoundlessTranslator/Application/HintView.swift; sourceTree = SOURCE_ROOT; };
-		BB0F48F5D1954E8B931652B2 /* AppBrand.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = Sources/BoundlessTranslator/Application/AppBrand.swift; sourceTree = "<group>"; };
-		988C839710CC62FD7916C58C = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = Sources/BoundlessTranslator/Application/HintSurface.swift; sourceTree = SOURCE_ROOT; };
-		B30B70C9ED71D40074C2EE12 = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = Sources/BoundlessTranslator/Settings/SettingsTip.swift; sourceTree = SOURCE_ROOT; };
-		037EBBE72BAA4EF9FCC0AC98 = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = Sources/BoundlessTranslator/Settings/SettingsTipController.swift; sourceTree = SOURCE_ROOT; };
-		4CF1A05BDDB1404FA41C8C5F = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = Sources/BoundlessTranslator/Settings/LanguageSetupHintController.swift; sourceTree = SOURCE_ROOT; };
-		4D2E61952C500CD3627188CB = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = "Sources/BoundlessTranslator/ImageViewer/ImageTextDocument.swift"; sourceTree = SOURCE_ROOT; };
-		3C19556856123C8BF5801AC8 = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = "Sources/BoundlessTranslator/ImageViewer/ImageTextLayout.swift"; sourceTree = SOURCE_ROOT; };
-		3809DE42D1BF5068D977036D = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = "Sources/BoundlessTranslator/ImageViewer/ImageTextRecognizer.swift"; sourceTree = SOURCE_ROOT; };
-		5296DB8803B95C1779036160 /* Sources/BoundlessTranslator/ImageViewer/ImageTextPreviewTarget.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = Sources/BoundlessTranslator/ImageViewer/ImageTextPreviewTarget.swift; sourceTree = SOURCE_ROOT; };
-		1E288DEFBB826E79252158A8 /* Sources/BoundlessTranslator/ImageViewer/ScreenshotTranslationCard.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = Sources/BoundlessTranslator/ImageViewer/ScreenshotTranslationCard.swift; sourceTree = SOURCE_ROOT; };
-		1FC8BEE88306B60F60D7F364 /* Sources/BoundlessTranslator/ImageViewer/ScreenshotTranslationController.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = Sources/BoundlessTranslator/ImageViewer/ScreenshotTranslationController.swift; sourceTree = SOURCE_ROOT; };
-		BA1D00000000000000000002 /* WindowBranding.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = Sources/BoundlessTranslator/Application/WindowBranding.swift; sourceTree = SOURCE_ROOT; };
 /* End PBXFileReference section */
 
 /* Begin PBXFrameworksBuildPhase section */
@@ -310,9 +310,14 @@
 		8309DD304D804F9D7F6302F5 /* Sources */ = {
 			isa = PBXGroup;
 			children = (
-				40CC03C9BCB48488089A9EE9 /* AppControlStyle.swift */,
-				5C206A0EE7214E279BEA9D70 /* HintView.swift */, 037EBBE72BAA4EF9FCC0AC98, B30B70C9ED71D40074C2EE12, 988C839710CC62FD7916C58C, BB0F48F5D1954E8B931652B2, BA1D00000000000000000002,
-				4CF1A05BDDB1404FA41C8C5F,
+				40CC03C9BCB48488089A9EE9 /* Sources/BoundlessTranslator/Application/AppControlStyle.swift */,
+				5C206A0EE7214E279BEA9D70 /* Sources/BoundlessTranslator/Application/HintView.swift */,
+				037EBBE72BAA4EF9FCC0AC98 /* Sources/BoundlessTranslator/Settings/SettingsTipController.swift */,
+				B30B70C9ED71D40074C2EE12 /* Sources/BoundlessTranslator/Settings/SettingsTip.swift */,
+				988C839710CC62FD7916C58C /* Sources/BoundlessTranslator/Application/HintSurface.swift */,
+				BB0F48F5D1954E8B931652B2 /* Sources/BoundlessTranslator/Application/AppBrand.swift */,
+				BA1D00000000000000000002 /* Sources/BoundlessTranslator/Application/WindowBranding.swift */,
+				4CF1A05BDDB1404FA41C8C5F /* Sources/BoundlessTranslator/Settings/LanguageSetupHintController.swift */,
 				AE9956D17D86815BB7C30066 /* Sources/BoundlessTranslator/Application/AppController.swift */,
 				043A5FB33203FD8EC61FEF2F /* Sources/BoundlessTranslator/Application/AppDelegate.swift */,
 				4E56FFCD7180A850FA2EF63E /* Sources/BoundlessTranslator/Application/ApplicationOpenCoordinator.swift */,
@@ -331,9 +336,9 @@
 				F879B09DCCD8DDE936ECA508 /* Sources/BoundlessTranslator/ImageViewer/ImageViewerWindowController.swift */,
 				BC32C7465AF94956AE05D53F /* Sources/BoundlessTranslator/ImageViewer/ScreenshotTip.swift */,
 				9083AB9A7B5345D581157FB5 /* Sources/BoundlessTranslator/ImageViewer/ScreenshotTipController.swift */,
-				4D2E61952C500CD3627188CB,
-				3C19556856123C8BF5801AC8,
-				3809DE42D1BF5068D977036D,
+				4D2E61952C500CD3627188CB /* Sources/BoundlessTranslator/ImageViewer/ImageTextDocument.swift */,
+				3C19556856123C8BF5801AC8 /* Sources/BoundlessTranslator/ImageViewer/ImageTextLayout.swift */,
+				3809DE42D1BF5068D977036D /* Sources/BoundlessTranslator/ImageViewer/ImageTextRecognizer.swift */,
 				02409D0738175CC51E07AF81 /* Sources/BoundlessTranslator/ImageViewer/ImageTextView.swift */,
 				0A8C05DE93DB4C0C94AAB202 /* Sources/BoundlessTranslator/ImageViewer/ImageRecognitionProgressView.swift */,
 				1FC8BEE88306B60F60D7F364 /* Sources/BoundlessTranslator/ImageViewer/ScreenshotTranslationController.swift */,
@@ -385,7 +390,7 @@
 				FD3DFD9CA7AC9C641249D11D /* Sources/BoundlessTranslator/Translation/Speech/TranslationSpeechController.swift */,
 				4094056A25EE459A40ED73D4 /* Sources/BoundlessTranslator/Translation/SupportedLanguageCatalog.swift */,
 				E54AA557131C2A6DBA679B8A /* Sources/BoundlessTranslator/Translation/TranslationCoordinator.swift */,
-				B4BE5B5E69F82F4FC3BD9C8C,
+				B4BE5B5E69F82F4FC3BD9C8C /* Sources/BoundlessTranslator/Translation/TranslationTextSplitter.swift */,
 				D32F517F7A9B2E3B039D0588 /* Sources/BoundlessTranslator/Translation/TranslationFailure.swift */,
 				1D97BD48C6E9946F0EC1489D /* Sources/BoundlessTranslator/Translation/TranslationRequest.swift */,
 				17609B673069CAD1C1D5DBAB /* Sources/BoundlessTranslator/Translation/UI/OverflowAwareScrollView.swift */,
@@ -555,13 +560,15 @@
 			isa = PBXSourcesBuildPhase;
 			buildActionMask = 2147483647;
 			files = (
-				AE841E46E963871AC11745FE,
-				77748859BF854E96A550C2BA,
-				F5B956D3A19923C3FDD30750,
-				0BDEA8BD4D6E93C9CDAE5F11,
-				D28BABCC7CCA81316979D22F,
-				E64036AFB7FFEEF07E4DCE7C /* AppControlStyle.swift in Sources */,
-				CB712F468DDD48C1B578D883 /* HintView.swift in Sources */, BB0F48F5D1954E8B931652B1, BA1D00000000000000000001,
+				AE841E46E963871AC11745FE /* Sources/BoundlessTranslator/Settings/SettingsTipController.swift in Sources */,
+				77748859BF854E96A550C2BA /* Sources/BoundlessTranslator/Settings/LanguageSetupHintController.swift in Sources */,
+				F5B956D3A19923C3FDD30750 /* Sources/BoundlessTranslator/Settings/SettingsTip.swift in Sources */,
+				0BDEA8BD4D6E93C9CDAE5F11 /* Sources/BoundlessTranslator/Application/HintSurface.swift in Sources */,
+				D28BABCC7CCA81316979D22F /* Sources/BoundlessTranslator/Translation/TranslationTextSplitter.swift in Sources */,
+				E64036AFB7FFEEF07E4DCE7C /* Sources/BoundlessTranslator/Application/AppControlStyle.swift in Sources */,
+				CB712F468DDD48C1B578D883 /* Sources/BoundlessTranslator/Application/HintView.swift in Sources */,
+				BB0F48F5D1954E8B931652B1 /* Sources/BoundlessTranslator/Application/AppBrand.swift in Sources */,
+				BA1D00000000000000000001 /* Sources/BoundlessTranslator/Application/WindowBranding.swift in Sources */,
 				29EC1FEDE045C99581AC25B7 /* Sources/BoundlessTranslator/Application/AppController.swift in Sources */,
 				E02A10F40359FAC98596F09C /* Sources/BoundlessTranslator/Application/AppDelegate.swift in Sources */,
 				799D4C537E1435B6EF4751D6 /* Sources/BoundlessTranslator/Application/ApplicationOpenCoordinator.swift in Sources */,
@@ -580,9 +587,9 @@
 				D8ECBB747AB5C6668CB61D29 /* Sources/BoundlessTranslator/ImageViewer/ImageViewerWindowController.swift in Sources */,
 				7EE7C01A478A4C75AD590FA1 /* Sources/BoundlessTranslator/ImageViewer/ScreenshotTip.swift in Sources */,
 				FD147C18A659470980382360 /* Sources/BoundlessTranslator/ImageViewer/ScreenshotTipController.swift in Sources */,
-				636092C146070C1950A6DA61,
-				12489BC041204119E649BD00,
-				D09E630A22D6B6FAAE0C1850,
+				636092C146070C1950A6DA61 /* Sources/BoundlessTranslator/ImageViewer/ImageTextDocument.swift in Sources */,
+				12489BC041204119E649BD00 /* Sources/BoundlessTranslator/ImageViewer/ImageTextLayout.swift in Sources */,
+				D09E630A22D6B6FAAE0C1850 /* Sources/BoundlessTranslator/ImageViewer/ImageTextRecognizer.swift in Sources */,
 				EC1E53D064BC6BA8F7BA23DA /* Sources/BoundlessTranslator/ImageViewer/ImageTextView.swift in Sources */,
 				0A8C05DE93DB4C0C94AAB201 /* Sources/BoundlessTranslator/ImageViewer/ImageRecognitionProgressView.swift in Sources */,
 				F8DD5994994A4F8F847F5A38 /* Sources/BoundlessTranslator/ImageViewer/ScreenshotTranslationController.swift in Sources */,
@@ -742,7 +749,7 @@
 				CODE_SIGN_ENTITLEMENTS = Resources/Sandbox.entitlements;
 				CODE_SIGN_STYLE = Automatic;
 				COMBINE_HIDPI_IMAGES = YES;
-				CURRENT_PROJECT_VERSION = 10;
+				CURRENT_PROJECT_VERSION = 51;
 				DEBUG_INFORMATION_FORMAT = "dwarf-with-dsym";
 				DEVELOPMENT_TEAM = "$(BOUNDLESS_TRANSLATOR_APP_STORE_TEAM_ID)";
 				ENABLE_HARDENED_RUNTIME = YES;
@@ -755,7 +762,7 @@
 					"@executable_path/../Frameworks",
 				);
 				MACOSX_DEPLOYMENT_TARGET = 15.0;
-				MARKETING_VERSION = 1.0;
+				MARKETING_VERSION = 1.0.1;
 				SDKROOT = macosx;
 				SWIFT_ACTIVE_COMPILATION_CONDITIONS = "$(inherited) SUBSCRIPTION_REQUIRED";
 				SWIFT_VERSION = 6.0;
@@ -772,7 +779,7 @@
 				CODE_SIGN_IDENTITY = "-";
 				CODE_SIGN_STYLE = Manual;
 				COMBINE_HIDPI_IMAGES = YES;
-				CURRENT_PROJECT_VERSION = 10;
+				CURRENT_PROJECT_VERSION = 51;
 				ENABLE_HARDENED_RUNTIME = YES;
 				GENERATE_INFOPLIST_FILE = NO;
 				INFOPLIST_FILE = Resources/Info.plist;
@@ -782,7 +789,7 @@
 					"@executable_path/../Frameworks",
 				);
 				MACOSX_DEPLOYMENT_TARGET = 15.0;
-				MARKETING_VERSION = 1.0;
+				MARKETING_VERSION = 1.0.1;
 				ONLY_ACTIVE_ARCH = YES;
 				SDKROOT = macosx;
 				SWIFT_OPTIMIZATION_LEVEL = "-Onone";
@@ -819,7 +826,7 @@
 				CODE_SIGN_INJECT_BASE_ENTITLEMENTS = NO;
 				CODE_SIGN_STYLE = Manual;
 				COMBINE_HIDPI_IMAGES = YES;
-				CURRENT_PROJECT_VERSION = 10;
+				CURRENT_PROJECT_VERSION = 51;
 				ENABLE_HARDENED_RUNTIME = YES;
 				GENERATE_INFOPLIST_FILE = NO;
 				INFOPLIST_FILE = Resources/Info.plist;
@@ -829,7 +836,7 @@
 					"@executable_path/../Frameworks",
 				);
 				MACOSX_DEPLOYMENT_TARGET = 15.0;
-				MARKETING_VERSION = 1.0;
+				MARKETING_VERSION = 1.0.1;
 				OTHER_CODE_SIGN_FLAGS = "--timestamp";
 				SDKROOT = macosx;
 				SWIFT_VERSION = 6.0;
