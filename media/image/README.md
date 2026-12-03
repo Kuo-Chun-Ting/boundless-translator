@@ -29,15 +29,24 @@
 
 ## 目前採用版本
 
-正式採用選字、截圖、字典與設定四張 [Glass 圖片](../../app-store/image/index.html)。
+選字、截圖、查字典與設定各有英文、繁中、簡中三版，皆為 2560 × 1600。可從[三語對照](../../app-store/image/index.html)開啟各張原圖。英文 PNG 在 `app-store/image/`，繁中與簡中分別在其 `zh-tw/`、`zh-cn/` 子目錄。三語沿用同一組 App 畫面。
 
 字典採用 Claude 的金色光塵（dust）樣式，提示為「See definitions in your Mac’s built-in dictionary.」。來源是 `glass/dictionary-blur-options.html` 的 `#option-2-dust`，成圖為 `03-dictionary.png`。原始截圖保留，模板只留下 dust 版面。
 
+只重製字典時，加上 `--dictionary-dust`。
+
+## 修改一句譯文
+
+從 [圖片語言檔](locales/) 選擇 `en.json`、`zh-TW.json` 或 `zh-CN.json`，修改需要的字串。例如，`hover_over_word` 是截圖頁右上方的操作提示。`\n` 表示手動斷行。影片字卡另存於[影片語言檔](../video/src/shared/locales/)。
+
+在專案根目錄執行下列指令，將繁中四張商店圖另存至 `app-store/image/next-zh-tw/`，再從這一套 PNG 裁出兩張首頁圖。輸出目錄都必須尚未存在。
+
 ```sh
-node media/image/render.cjs --write --out image/next
+node media/image/render.cjs --lang zh-TW --write --out image/next-zh-tw
+node media/image/render-home.cjs --lang zh-TW --source app-store/image/next-zh-tw --write --out app-store/image/home-next-zh-tw
 ```
 
-只重製字典時，加上 `--dictionary-dust`。
+改英文或簡中時，將 `--lang` 換成 `en` 或 `zh-CN`，並選新的輸出目錄。首頁快捷鍵圖以兩個金框指出欄位，操作說明放在圖下方。
 
 ## 截圖構圖
 
@@ -45,6 +54,8 @@ node media/image/render.cjs --write --out image/next
 
 ## 安裝與檢查
 
-在本目錄執行 `npm ci`，首次使用執行 `npx playwright install chromium`。`npm run check` 只比對正式 Glass 四張，不覆寫成品。
+在本目錄執行 `npm ci`，首次使用執行 `npx playwright install chromium`。`npm run check` 逐像素比對四張正式英文商店圖；`npm run check -- --lang zh-TW`、`npm run check -- --lang zh-CN` 比對對應語言的四張圖。首頁產圖需要 FFmpeg，以 `node render-home.cjs --lang zh-TW` 等指令比對該語言兩張 JPG。
 
-另存成品必須同時提供 `--write --out <新目錄>`。相對路徑以 `app-store/` 為基準，也可指定絕對路徑。目錄已存在即拒絕寫入；不提供 `--out` 也不會覆蓋舊圖。直接輸出四張 Glass PNG。原 `--recording` 仍可使用，效果與預設相同。若渲染失敗留下不完整目錄，檢查後清理或另選新目錄重跑。原創菜單用 `node original-kit/render.cjs` 重製，會更新 `../assets/original-kit/` 的菜單圖片與預覽。
+要在瀏覽器內檢視可編輯的 HTML 排版，在專案根目錄執行 `python3 -m http.server --bind 127.0.0.1 8000`，再開啟 [Glass 模板繁中預覽](http://127.0.0.1:8000/media/image/glass/recording.html?lang=zh-TW)。三個模板皆可用 `?lang=` 選擇語言。瀏覽器透過本機 HTTP 載入 JSON。
+
+另存成品必須同時提供 `--write --out <新目錄>`。商店圖的相對輸出路徑以 `app-store/` 為基準，首頁圖的相對路徑以執行目錄為基準；兩者都接受絕對路徑。目錄已存在即拒絕寫入。商店圖的 `--recording` 仍可使用，效果與預設相同。若渲染失敗留下不完整目錄，檢查後清理或另選新目錄重跑。原創菜單用 `node original-kit/render.cjs` 重製，會更新 `../assets/original-kit/` 的菜單圖片與預覽。

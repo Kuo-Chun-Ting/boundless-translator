@@ -1,6 +1,6 @@
 # App Store 預覽與官網影片
 
-App Store 的成品是 [preview.mp4](../../app-store/video/preview.mp4)，29.9 秒，使用 shoo 字卡音效與底部單行音樂署名。署名含曲名、作者、來源、授權網址與節錄／淡入淡出說明。在 Remotion Studio 選 `PreviewShoo` 可預覽商店影片，選 `FirstTimeSetup` 可預覽官網「開始使用」頁的教學。
+App Store 完整宣傳片有[英文](../../app-store/video/preview.mp4)、[繁中](../../app-store/video/preview-zh-tw.mp4)與[簡中](../../app-store/video/preview-zh-cn.mp4)三版。三版均為 29.9 秒，共用場景、配樂、shoo 字卡音效，以及片尾底部的單行英文音樂署名。在 Remotion Studio 選 `PreviewShoo` 可預覽商店影片，選 `FirstTimeSetup` 可預覽官網「開始使用」頁的教學。
 
 新版先另存；使用者明確要求取代後才更新正式檔。來源維護一份，提交依使用者指示。
 
@@ -17,8 +17,9 @@ npm run render -- my-preview.mp4
 ```
 
 - `prepare-media.sh` 將 `../assets/recording/` 轉成 `public/media/` 的 30 fps 代理檔；檔案已更新則跳過。
-- `npm run render -- my-preview.mp4 --encode-only` 只重新編碼同名母帶，限母帶存在且輸出 MP4 尚不存在時使用。
-- 成品寫到 `../../app-store/video/`，檔案已存在即拒絕覆蓋。母帶放 `out/<成品名稱>-master.mov`，屬於可重製暫存，不納入 Git；清除後須先完整渲染。
+- 成品按指定檔名寫到 `../../app-store/video/`。已有同名檔時，請改用新檔名。
+- `--lang` 可選 `en`（預設）、`zh-TW` 或 `zh-CN`。例如修改 [zh-TW.json](src/shared/locales/zh-TW.json) 的 `open_dictionary` 後，執行 `npm run render -- preview-v2-zh-tw.mp4 --lang zh-TW`，即可在兩段查字典示範中看到新譯文。
+- 僅重做 MP4 編碼時，在相同指令加上 `--encode-only`。英文使用 `out/<檔名去掉 .mp4>-master.mov`，中文使用 `out/<檔名去掉 .mp4>-master.<語言>.mov`。此模式需要同名、同語言的現有母帶，以及尚未使用的成品路徑。改譯文後請執行完整渲染。
 - `prepare-sfx.sh`、`prepare-card-sfx.sh` 從 `sfx-source/` 重製音效。操作音效在 `public/sfx/ui/`，字卡音效在 `public/sfx/kenney/`，配樂在 `public/audio/`。
 - 單格檢查：`npx remotion still PreviewShoo /tmp/preview.png --frame=140`。
 
@@ -39,7 +40,7 @@ npm run render -- my-preview.mp4
 
 首頁和商店場景用英文計算停格長度。改英文時要核對商店片長與首頁剪點；繁簡中文沿用相同格數。更換錄影時，依新代理檔重新量測時間軸、鏡頭、游標與字典遮蔽；若解析度變更，同步調整 `src/shared/theme.ts` 的 `SOURCE`。格數以 30 fps 代理檔為準。
 
-## 官網影片的語言
+## 影片的語言
 
 英、繁中、簡中的字卡、章節和片尾標語各放在 [locales](src/shared/locales/) 裡的一個 JSON 檔。相同的字卡代號可用在不同影片。例如改 `zh-TW.json` 的 `open_dictionary`，選字、截圖與首次設定教學就會一起用新譯文。音樂署名保留原文。
 

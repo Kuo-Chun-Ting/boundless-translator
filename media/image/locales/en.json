@@ -1,0 +1,14 @@
+{
+  "selected_text_title": "Selected Text Translation",
+  "selected_text_description": "Select text in any app. Press a shortcut to translate.",
+  "screenshot_title": "Screenshot Translation",
+  "screenshot_description": "If you can’t select text, take a screenshot to translate it.",
+  "take_screenshot": "Take a screenshot",
+  "hover_over_word": "Hover over a word",
+  "select_phrase": "Select a phrase",
+  "dictionary_title": "Dictionary",
+  "dictionary_description": "Look up words with the built-in macOS dictionary.",
+  "dictionary_definitions_note": "See definitions in your\nMac’s built-in dictionary.",
+  "settings_title": "Settings",
+  "settings_description": "Multilingual support. Customizable shortcuts."
+}

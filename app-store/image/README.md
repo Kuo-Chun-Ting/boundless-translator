@@ -1,13 +1,13 @@
 # App Store 圖片
 
-正式採用 [Glass 四張圖](index.html)，尺寸皆為 2560 × 1600：
+[圖片總覽](index.html)可開啟英文、繁體中文與簡體中文三套完整圖片。英文原檔位於本目錄，兩套中文分別放在 `zh-tw/` 和 `zh-cn/`。四張皆為 2560 × 1600。
 
 - [01-selection.png](01-selection.png)：選字翻譯。
 - [02-screenshot.png](02-screenshot.png)：截圖翻譯，採用 1:1 構圖。
 - [03-dictionary.png](03-dictionary.png)：字典整合，釋義以金色光塵遮蔽。
 - [04-settings.png](04-settings.png)：設定。
 
-截圖頁副標為「If you can’t select text, take a screenshot to translate it.」。製作來源只維護這四張 Glass 圖片。
+三套圖片沿用同一組實拍畫面。查字典圖的兩個情境小標和字典提示依語言顯示。設定圖的介面保留英文，首頁版本另外框出兩個快捷鍵欄位。
 
 新版先另存供 review；使用者明確要求取代後，才更新 `image/` 的正式檔案。提交依使用者指示，只有已提交版本能從 Git 找回。
 

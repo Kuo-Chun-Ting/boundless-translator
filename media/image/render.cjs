@@ -1,58 +1,53 @@
 const fs = require('node:fs');
 const path = require('node:path');
 const {pathToFileURL} = require('node:url');
+const {parseArgs} = require('node:util');
 const {chromium} = require('playwright');
 const {PNG} = require('pngjs');
 
 const appStore = path.resolve(__dirname, '../../app-store');
-const write = process.argv.includes('--write');
-const dictionaryDust = process.argv.includes('--dictionary-dust');
+const {values: options} = parseArgs({options: {
+  lang: {type: 'string', default: 'en'},
+  write: {type: 'boolean'},
+  out: {type: 'string'},
+  'dictionary-dust': {type: 'boolean'},
+  recording: {type: 'boolean'},
+}});
+const [language] = Intl.getCanonicalLocales(options.lang);
+const referenceDirectory = path.join(appStore, 'image', language === 'en' ? '' : language.toLowerCase());
 
 /** @returns {string | undefined} */
 function createOutputDirectory() {
-  for (const arg of process.argv.slice(2)) {
-    if (arg.startsWith('--') && !['--write', '--out', '--dictionary-dust', '--recording'].includes(arg)) {
-      throw Error(`Unknown option: ${arg}`);
-    }
-  }
-  const index = process.argv.indexOf('--out');
-  const value = index === -1 ? undefined : process.argv[index + 1];
-  if (!write && index !== -1) throw Error('--out requires --write.');
-  if (!write) return undefined;
-  if (!value || value.startsWith('--')) throw Error('--write requires --out <new-directory>.');
-  const directory = path.resolve(appStore, value);
+  if (!options.write && options.out !== undefined) throw Error('--out requires --write.');
+  if (!options.write) return undefined;
+  if (!options.out) throw Error('--write requires --out <new-directory>.');
+  const directory = path.resolve(appStore, options.out);
   if (fs.existsSync(directory)) throw Error(`Refusing to overwrite existing directory: ${directory}`);
   fs.mkdirSync(path.dirname(directory), {recursive: true});
   fs.mkdirSync(directory);
   return directory;
 }
 
-/** @param {string} output @param {string | undefined} directory @returns {string} */
-function outputPath(output, directory) {
-  if (!directory) return path.join(appStore, output);
-  return path.join(directory, path.basename(output));
-}
-
-/** @returns {Array<{source: string, output: string, kind?: string}>} */
+/** @returns {Array<{source: string, selector?: string, output: string, kind?: string}>} */
 function listPages() {
-  if (dictionaryDust) return [{
-    source: 'glass/dictionary-blur-options.html', selector: '#option-2-dust',
-    output: 'image/03-dictionary.png',
-  }];
+  const dictionary = {source: 'glass/dictionary-blur-options.html', selector: '#option-2-dust', output: '03-dictionary.png'};
+  if (options['dictionary-dust']) return [dictionary];
   return [
     ...[['selection', '01-selection'], ['screenshot', '02-screenshot']].map(([selector, name]) => ({
       source: 'glass/recording.html', selector: `#${selector}`,
-      output: `image/${name}.png`,
+      output: `${name}.png`,
       kind: selector === 'screenshot' ? 'recording-menu' : undefined,
     })),
-    {source: 'glass/dictionary-blur-options.html', selector: '#option-2-dust', output: 'image/03-dictionary.png'},
-    {source: 'glass/04-settings.html', output: 'image/04-settings.png'},
+    dictionary,
+    {source: 'glass/04-settings.html', output: '04-settings.png'},
   ];
 }
 
 /** @param {import('playwright').Page} page @param {string} source @returns {Promise<Buffer>} */
 async function renderLayout(page, source, selector = '.slide', selectedScreenshot) {
-  await page.goto(pathToFileURL(path.join(__dirname, source)).href);
+  const url = pathToFileURL(path.join(__dirname, source));
+  url.searchParams.set('lang', language);
+  await page.goto(url.href);
   if (selector === '#option-2-dust') {
     // Keep the approved image's document Y origin at 1.6x rasterization.
     // Moving it from 1032 to 0 changes subpixel rounding, even after scrolling.
@@ -60,6 +55,7 @@ async function renderLayout(page, source, selector = '.slide', selectedScreensho
     await page.evaluate(() => { document.body.style.paddingTop = '1032px'; });
   }
   await page.evaluate(async () => {
+    await window.imageCopyReady;
     await document.fonts.ready;
     await Promise.all([...document.querySelectorAll('img, image')].map(element => {
       const image = new Image();
@@ -136,23 +132,24 @@ function countDifferentPixels(actual, expected) {
 
 /** @returns {Promise<void>} */
 async function main() {
+  const strings = JSON.parse(fs.readFileSync(path.join(__dirname, 'locales', language + '.json'), 'utf8'));
   const directory = createOutputDirectory();
   const browser = await chromium.launch({headless: true});
   try {
     const page = await browser.newPage({viewport: {width: 1600, height: 1000}, deviceScaleFactor: 1.6});
+    await page.addInitScript(copy => { window.imageStrings = copy; }, strings);
     let failures = 0;
     for (const job of listPages()) {
       let output = await renderLayout(page, job.source, job.selector, job.kind === 'recording-menu');
       if (job.kind) output = await renderBeams(page, output, job.kind);
-      const destination = outputPath(job.output, directory);
-      if (write) {
-        fs.mkdirSync(path.dirname(destination), {recursive: true});
+      const destination = path.join(directory ?? referenceDirectory, job.output);
+      if (options.write) {
         fs.writeFileSync(destination, output, {flag: 'wx'});
         console.log(`Wrote ${path.relative(appStore, destination)}`);
       } else {
         const different = countDifferentPixels(output, fs.readFileSync(destination));
         if (different) failures++;
-        console.log(`${job.output}: ${different} different pixels`);
+        console.log(`${path.relative(appStore, destination)}: ${different} different pixels`);
       }
     }
     if (failures) process.exitCode = 1;

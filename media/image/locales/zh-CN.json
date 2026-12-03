@@ -1,0 +1,14 @@
+{
+  "selected_text_title": "选词翻译",
+  "selected_text_description": "在任何 App 中选中文字，按下快捷键就能翻译。",
+  "screenshot_title": "截图翻译",
+  "screenshot_description": "无法选中文字时，截个图就能翻译。",
+  "take_screenshot": "截个图",
+  "hover_over_word": "鼠标停在词上",
+  "select_phrase": "选中一段文字",
+  "dictionary_title": "查词典",
+  "dictionary_description": "用 macOS 内置词典查单词。",
+  "dictionary_definitions_note": "用 Mac 内置词典查看释义",
+  "settings_title": "设置",
+  "settings_description": "支持多种语言，也能自定义快捷键。"
+}

@@ -1,0 +1,21 @@
+<!doctype html>
+<html lang="en">
+<meta charset="utf-8">
+<title>Shortcut field outlines</title>
+<style>
+  :root { --gold: #e8b255; --glow: rgba(232, 178, 85, .55); }
+  * { box-sizing: border-box; }
+  body { margin: 0; }
+  /* Bounds of the two shortcut buttons in the 1600 × 900 home crop. */
+  .target {
+    position: absolute; left: 945px; top: 420px; width: 202px; height: 52px;
+    border: 3px solid var(--gold); border-radius: 15px;
+    box-shadow: 0 0 0 2px white, 0 0 14px var(--glow);
+  }
+  .target + .target { top: 496px; }
+</style>
+<body>
+  <div class="target"></div>
+  <div class="target"></div>
+</body>
+</html>

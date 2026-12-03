@@ -1,6 +1,12 @@
 # 預覽影片
 
-正式採用 [preview.mp4](preview.mp4)：29.9 秒，截圖翻譯字卡使用「咻」（shoo）音效，片尾使用底部單行音樂署名。
+正式採用的英文版與兩支中文審閱版均為 29.9 秒。截圖翻譯字卡使用「咻」（shoo）音效，片尾使用底部單行音樂署名。
+
+| 語言 | 完整影片 |
+| --- | --- |
+| 英文 | [preview.mp4](preview.mp4) |
+| 繁體中文 | [preview-zh-tw.mp4](preview-zh-tw.mp4) |
+| 簡體中文 | [preview-zh-cn.mp4](preview-zh-cn.mp4) |
 
 規格：1920 × 1080、30 fps、H.264 High Level 4.0、約 11 Mbps、AAC 256 kbps 48 kHz。
 
