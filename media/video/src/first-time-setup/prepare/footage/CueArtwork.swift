@@ -1,4 +1,5 @@
 import AppKit
+import CoreText
 
 struct Cue: Decodable {
     let text: String
@@ -9,6 +10,7 @@ func draw(_ cue: Cue, to destination: URL) throws {
     let ink = NSColor(calibratedWhite: 0.17, alpha: 1)
     let label = NSAttributedString(string: cue.text, attributes: [
         .font: NSFont.systemFont(ofSize: 30, weight: .semibold),
+        NSAttributedString.Key(kCTLanguageAttributeName as String): CommandLine.arguments[3],
         .foregroundColor: ink,
     ])
     let width = ceil(label.size().width) + 72

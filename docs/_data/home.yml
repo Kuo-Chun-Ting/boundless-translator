@@ -24,6 +24,7 @@ en:
   shortcuts_summary: In Preferences, click a shortcut and press new keys to change it.
 zh-TW:
   language: 繁體中文
+  video_suffix: -zh-tw
   dark_mode: 深色模式
   play: 播放
   lang_label: 語言
@@ -48,6 +49,7 @@ zh-TW:
   shortcuts_summary: 在偏好設定點快捷鍵，再按新的組合鍵就能更換。
 zh-CN:
   language: 简体中文
+  video_suffix: -zh-cn
   dark_mode: 深色模式
   play: 播放
   lang_label: 语言

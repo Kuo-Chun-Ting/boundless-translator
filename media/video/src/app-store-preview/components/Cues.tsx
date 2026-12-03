@@ -1,7 +1,7 @@
 import type React from "react";
 import { interpolate, useCurrentFrame } from "remotion";
 import type { View } from "../timeline/Stage";
-import { clamp, enter, exit, font } from "../../shared/theme";
+import { clamp, enter, exit, font, labelFont } from "../../shared/theme";
 import { gold } from "../../shared/theme";
 
 // White speech bubbles stand out against the cream menu. Their gold rim
@@ -175,6 +175,7 @@ export const GoldLabel: React.FC<LabelProps> = ({
           padding: "14px 22px 15px",
           borderRadius: 14,
           ...text,
+          fontFamily: labelFont,
           whiteSpace: "nowrap",
           ...cueSurface,
           opacity: v,
@@ -281,7 +282,7 @@ export const GoldCard: React.FC<CardProps> = ({
           transformOrigin: o.origin,
         }}
       >
-        <div style={text}>{title}</div>
+        <div style={{ ...text, fontFamily: labelFont }}>{title}</div>
         {keys ? (
           <div style={{ display: "flex", gap: 10 }}>
             {keys.map((k, i) => {

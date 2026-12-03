@@ -1,6 +1,6 @@
 import type React from "react";
 import { AbsoluteFill, Easing, interpolate, useCurrentFrame } from "remotion";
-import { colors, font } from "../../shared/theme";
+import { colors, labelFont } from "../../shared/theme";
 
 // A feature chapter opens on the Glass background alone, like the brand end
 // card: the feature name, set as the end card sets "Boundless Translator",
@@ -33,7 +33,7 @@ export const FeatureTitle: React.FC<{ readonly children: string }> = ({
     <AbsoluteFill style={{ alignItems: "center", justifyContent: "center" }}>
       <div
         style={{
-          fontFamily: font,
+          fontFamily: labelFont,
           fontSize: 88,
           fontWeight: 600,
           letterSpacing: -2,

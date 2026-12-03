@@ -85,7 +85,7 @@ def main() -> None:
 
     destination = PUBLIC / "media/setup/mix.m4a"
     destination.parent.mkdir(parents=True, exist_ok=True)
-    with TemporaryDirectory(dir=destination.parent) as temp:
+    with TemporaryDirectory(prefix=".setup-audio-", dir=VIDEO) as temp:
         mix = Path(temp) / destination.name
         render_mix(sounds, start / FPS, mix)
         mix.replace(destination)

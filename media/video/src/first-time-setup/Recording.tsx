@@ -1,3 +1,4 @@
+import type { Lang } from "../shared/locales";
 import timeline from "./timeline.json";
 import { Video } from "@remotion/media";
 import {
@@ -36,9 +37,9 @@ const cues: Record<string, Cue[]> = {
   ],
 };
 
-const artwork = (name: string) => staticFile(`media/setup/${name}.png`);
+const artwork = (lang: Lang, name: string) => staticFile(`media/setup/${lang}/${name}.png`);
 
-function Hint({ cue }: { cue: Cue }) {
+function Hint({ cue, lang }: { cue: Cue; lang: Lang }) {
   const frame = useCurrentFrame();
   const duration = cue.until - cue.from;
   const opacity = interpolate(
@@ -48,7 +49,7 @@ function Hint({ cue }: { cue: Cue }) {
   );
   return (
     <Img
-      src={artwork(cue.art)}
+      src={artwork(lang, cue.art)}
       style={{
         position: "absolute",
         top: cue.top,
@@ -84,7 +85,7 @@ function Clip({ id, trimBefore = 0 }: { id: string; trimBefore?: number }) {
   );
 }
 
-export function Recording({ id }: { id: string }) {
+export function Recording({ id, lang }: { id: string; lang: Lang }) {
   const veil = veils[id];
   return (
     <AbsoluteFill style={{ backgroundColor: "black" }}>
@@ -118,13 +119,13 @@ export function Recording({ id }: { id: string }) {
           durationInFrames={cue.until - cue.from}
           name={cue.art}
         >
-          <Hint cue={cue} />
+          <Hint cue={cue} lang={lang} />
         </Sequence>
       ))}
       {veil ? (
         <Sequence from={veil.from} name="Dictionary cover">
           <Img
-            src={artwork(`dictionary-${id}`)}
+            src={artwork(lang, `dictionary-${id}`)}
             style={{ position: "absolute", top: veil.top, left: veil.left }}
           />
         </Sequence>

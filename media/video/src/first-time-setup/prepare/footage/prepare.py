@@ -13,7 +13,7 @@ HERE = Path(__file__).resolve().parent
 SETUP = HERE.parent.parent
 VIDEO = SETUP.parents[1]
 MEDIA = VIDEO.parent
-APP_STORE = MEDIA.parent / "app-store"
+LOCALES = VIDEO / "src/shared/locales"
 RAW = MEDIA / "assets/recording"
 OUTPUT = VIDEO / "public/media/setup"
 SCREEN = "screenshot translation permission setting.mov"
@@ -56,7 +56,7 @@ def prepare_clip(clip):
         "[mask];[px][mask]alphamerge[redact];"
         "[clean][redact]overlay=shortest=1,pad=1920:1080:(ow-iw)/2:0:black[v]"
     )
-    with tempfile.TemporaryDirectory(dir=OUTPUT) as work:
+    with tempfile.TemporaryDirectory(prefix=".setup-clip-", dir=VIDEO) as work:
         staged = Path(work) / dest.name
         ffmpeg("-ss", start, "-i", RAW / source, "-filter_complex_threads", 2,
                "-filter_complex", graph, "-map", "[v]", "-t", round(end - start, 4),
@@ -74,39 +74,61 @@ def prepare_clip(clip):
     print(f"Prepared {dest.name}", flush=True)
 
 
-def prepare_artwork():
-    cues = HERE / "cues.json"
+def prepare_artwork(work):
+    cue_file = HERE / "cues.json"
     renderer = HERE / "CueArtwork.swift"
-    names = json.loads(cues.read_text())
-    if any(not (OUTPUT / f"{name}.png").exists() or
-           (OUTPUT / f"{name}.png").stat().st_mtime < max(cues.stat().st_mtime, renderer.stat().st_mtime)
-           for name in names):
-        with tempfile.TemporaryDirectory(dir=OUTPUT) as work:
-            subprocess.run(["swift", "-module-cache-path", work, str(renderer), str(cues), work], check=True)
-            for name in names:
-                (Path(work) / f"{name}.png").replace(OUTPUT / f"{name}.png")
+    cues = json.loads(cue_file.read_text())
+    # These assets control the preview still sampled for the two dictionary covers.
+    preview_sources = [VIDEO / "src/Root.tsx", VIDEO / "public/media/preview-selected.mp4"]
+    for folder in ("app-store-preview", "shared"):
+        preview_sources.extend(p for p in (VIDEO / "src" / folder).rglob("*") if p.is_file())
+    cue_renderer = work / "render-cue"
+    for locale in sorted(LOCALES.glob("*.json")):
+        lang = locale.stem
+        dest = OUTPUT / lang
+        dest.mkdir(exist_ok=True)
+        strings = json.loads(locale.read_text())
+        latest = max(p.stat().st_mtime for p in (cue_file, renderer, locale, Path(__file__)))
+        if any(not (dest / f"{name}.png").exists() or
+               (dest / f"{name}.png").stat().st_mtime < latest for name in cues):
+            translated = {name: {**cue, "text": strings[cue["text"]]} for name, cue in cues.items()}
+            if not cue_renderer.exists():
+                subprocess.run(["swiftc", "-module-cache-path", work / "swift-cache", renderer, "-o", cue_renderer],
+                               check=True)
+            source = work / "cues.json"
+            source.write_text(json.dumps(translated, ensure_ascii=False))
+            subprocess.run([cue_renderer, source, work, lang], check=True)
+            for name in cues:
+                (work / f"{name}.png").replace(dest / f"{name}.png")
 
-    # The original overlay sampled the preview from 10s for 0.75s. Both appearances
-    # come after this excerpt's end, so the published overlay holds its last frame.
-    preview = APP_STORE / "video/preview.mp4"
-    for name, width, height in [("03", 368, 132), ("08", 356, 156)]:
-        dest = OUTPUT / f"dictionary-{name}.png"
-        if dest.exists() and dest.stat().st_mtime > max(preview.stat().st_mtime, Path(__file__).stat().st_mtime):
+        sizes = [("03", 368, 132), ("08", 356, 156)]
+        latest = max(p.stat().st_mtime for p in [*preview_sources, locale, Path(__file__)])
+        if all((dest / f"dictionary-{name}.png").exists() and
+               (dest / f"dictionary-{name}.png").stat().st_mtime >= latest for name, _, _ in sizes):
             continue
-        graph = (
-            f"crop=608:224:556:430,scale={width}:{height}:force_original_aspect_ratio=increase,"
-            f"crop={width}:{height},format=rgba,"
-            "geq=r='r(X,Y)':g='g(X,Y)':b='b(X,Y)':a='255*min(1,min(min(X,W-1-X),min(Y,H-1-Y))/6)',"
-            "format=rgba"
-        )
-        with tempfile.TemporaryDirectory(dir=OUTPUT) as work:
-            staged = Path(work) / dest.name
-            ffmpeg("-ss", 10, "-t", 0.75, "-i", preview, "-vf", graph, "-an", "-update", 1, staged)
-            staged.replace(dest)
+
+        # Both original covers hold the last frame of the 10.00–10.75 s preview excerpt.
+        still = work / "dictionary.png"
+        subprocess.run([
+            VIDEO / "node_modules/.bin/remotion", "still", "src/index.ts", "PreviewShoo", still,
+            "--frame=322", "--props=" + json.dumps({"lang": lang}),
+        ], cwd=VIDEO, check=True)
+        for name, width, height in sizes:
+            graph = (
+                f"crop=608:224:556:430,scale={width}:{height}:force_original_aspect_ratio=increase,"
+                f"crop={width}:{height},format=rgba,"
+                "geq=r='r(X,Y)':g='g(X,Y)':b='b(X,Y)':a='255*min(1,min(min(X,W-1-X),min(Y,H-1-Y))/6)',"
+                "format=rgba"
+            )
+            staged = work / f"dictionary-{name}.png"
+            ffmpeg("-i", still, "-vf", graph, "-frames:v", 1, staged)
+            staged.replace(dest / staged.name)
 
 
 if __name__ == "__main__":
     OUTPUT.mkdir(parents=True, exist_ok=True)
-    prepare_artwork()
+    subprocess.run([VIDEO / "prepare-media.sh"], cwd=VIDEO, check=True)
+    with tempfile.TemporaryDirectory(prefix=".setup-artwork-", dir=VIDEO) as directory:
+        prepare_artwork(Path(directory))
     with ThreadPoolExecutor(max_workers=3) as pool:
         list(pool.map(prepare_clip, CLIPS))

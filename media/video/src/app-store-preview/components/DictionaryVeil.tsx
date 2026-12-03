@@ -2,8 +2,8 @@ import type React from "react";
 import { useMemo } from "react";
 import { interpolate } from "remotion";
 import type { View } from "../timeline/Stage";
-import { clamp, enter, font } from "../../shared/theme";
-export const NOTE = ["See definitions in your", "Mac’s built-in dictionary."];
+import { clamp, enter, labelFont } from "../../shared/theme";
+import { t, type Lang } from "../../shared/locales";
 
 // The Mac dictionary is third-party content, so its definitions are hidden
 // under the same gold dust as the Glass dictionary image
@@ -81,6 +81,7 @@ const Sparkle: React.FC<{ readonly size: number }> = ({ size }) => (
 );
 
 export const DictionaryVeil: React.FC<{
+  readonly lang: Lang;
   readonly view: View;
   // Definitions only, in source pixels; the dictionary name and headword stay clear.
   readonly rect: Rect;
@@ -94,7 +95,7 @@ export const DictionaryVeil: React.FC<{
   // grow animation; and whether to show the note (off for such a cover).
   readonly to?: number;
   readonly note?: boolean;
-}> = ({ view, rect, from, seed, fadeIn = 8, to, note = true }) => {
+}> = ({ lang, view, rect, from, seed, fadeIn = 8, to, note = true }) => {
   const w = rect.x1 - rect.x0;
   const h = rect.y1 - rect.y0;
   const motes = useMotes(w, h, seed);
@@ -170,7 +171,7 @@ export const DictionaryVeil: React.FC<{
             alignItems: "center",
             justifyContent: "center",
             gap: 12 * s,
-            fontFamily: font,
+            fontFamily: labelFont,
             fontSize: 30 * s,
             lineHeight: 1.36,
             fontWeight: 600,
@@ -180,11 +181,7 @@ export const DictionaryVeil: React.FC<{
           }}
         >
           <Sparkle size={30 * s} />
-          <div>
-            {NOTE[0]}
-            <br />
-            {NOTE[1]}
-          </div>
+          <div style={{ whiteSpace: "pre-line" }}>{t(lang, "dictionary_definitions_note")}</div>
         </div>
       ) : null}
     </div>

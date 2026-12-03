@@ -9,10 +9,11 @@ import { clamp, colors, enter, exit } from "./theme";
 
 // Ambient layer shared by every scene: the slanted glass plane and blue beam
 // from the Glass feature images, drifting slowly for the whole video.
-export const GlassBackground: React.FC = () => {
+export const GlassBackground: React.FC<{ readonly frames?: number }> = ({ frames }) => {
   const frame = useCurrentFrame();
   const { durationInFrames, width, height } = useVideoConfig();
-  const drift = interpolate(frame, [0, durationInFrames], [0, -48]);
+  const total = frames ?? durationInFrames;
+  const drift = interpolate(frame, [0, total], [0, -48]);
   return (
     <AbsoluteFill style={{ background: colors.page }}>
       <svg

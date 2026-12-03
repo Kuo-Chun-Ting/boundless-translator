@@ -1,4 +1,5 @@
 import { Easing } from "remotion";
+import timing from "./film-timing.json";
 
 // Glass palette from media/image/glass/*.html.
 export const colors = {
@@ -12,6 +13,8 @@ export const colors = {
 
 export const font =
   '-apple-system, BlinkMacSystemFont, "SF Pro Display", "Helvetica Neue", sans-serif';
+
+export const labelFont = `var(--video-label-font, ${font})`;
 
 export const SOURCE = { w: 3024, h: 1964 };
 
@@ -39,7 +42,7 @@ export const windowShadow =
 // Mac App Store app preview: 1920 × 1080, 15–30 s, ≤ 30 fps.
 export const WIDTH = 1920;
 export const HEIGHT = 1080;
-export const FPS = 30;
+export const FPS = timing.fps;
 
 // The recording window.
 export const STAGE = { x: 80, y: 44, w: 1760, h: 992 };

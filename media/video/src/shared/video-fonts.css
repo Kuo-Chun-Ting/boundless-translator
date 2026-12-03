@@ -1,0 +1,3 @@
+/* On macOS, -apple-system can use the system language for Chinese fallback. */
+[lang="zh-TW"] { --video-label-font: "PingFang TC"; }
+[lang="zh-CN"] { --video-label-font: "PingFang SC"; }

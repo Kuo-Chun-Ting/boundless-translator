@@ -1,7 +1,9 @@
 import AppKit
+import CoreText
 
 let title = NSAttributedString(string: CommandLine.arguments[1], attributes: [
     .font: NSFont.systemFont(ofSize: 84, weight: .semibold),
+    NSAttributedString.Key(kCTLanguageAttributeName as String): CommandLine.arguments[3],
     .foregroundColor: NSColor(calibratedRed: 0.063, green: 0.16, blue: 0.36, alpha: 1),
 ])
 let width = Int(ceil(title.size().width)) + 72

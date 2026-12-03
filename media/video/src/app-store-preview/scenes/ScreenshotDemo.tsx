@@ -1,6 +1,7 @@
 import { Audio } from "@remotion/media";
 import type React from "react";
 import { staticFile } from "remotion";
+import { t, type Lang } from "../../shared/locales";
 import { SceneFade } from "../../shared/Glass";
 import { outFrame, Stage } from "../timeline/Stage";
 import { type CamPos, timeline } from "../timeline/beats";
@@ -14,7 +15,7 @@ import {
   KEY_STAGGER,
 } from "../components/Cues";
 import { STAGE } from "../../shared/theme";
-import { NOTE, DictionaryVeil } from "../components/DictionaryVeil";
+import { DictionaryVeil } from "../components/DictionaryVeil";
 import { holdFor, readChars, readTime, FADE } from "../timeline/read";
 import { AfterTitle, FeatureTitle, TITLE_HOLD } from "../components/FeatureTitle";
 
@@ -33,11 +34,6 @@ const MENU: CamPos = { x: 2070, y: 1010, w: 1900 };
 // dictionary that opens over its top-left corner.
 const WINDOW: CamPos = { x: 1512, y: 990, w: 2300 };
 
-const TITLE = "Screenshot Translation";
-const SHOT = "Take a screenshot to translate";
-const HOVER = "Hover to translate";
-const SENTENCE = "Select to translate";
-const LOOKUP = "Open dictionary";
 const RESULT = "香氣十足的烤蔬菜和慢燉咖哩。附有沙拉和湯。";
 
 // No extra instruction or reading hold while travelling to the capture area.
@@ -47,26 +43,26 @@ const T = timeline(WIDE, [
   { id: "title", at: 18, dur: TITLE_HOLD, freeze: true },
   // The first key goes down as the press segment starts (the last key lands on
   // the real ⌘⇧2 at 24), so the hold alone carries the reading time.
-  { id: "card-shot", at: 18, dur: holdFor(SHOT, 1, 0), freeze: true },
+  { id: "card-shot", at: 18, dur: holdFor(t("en", "take_screenshot_to_translate"), 1, 0), freeze: true },
   { id: "press", at: 18, dur: 10 }, // ⌘⇧2 at 24 and the crosshair at real speed
   { id: "travel", at: 28, dur: TRAVEL, rate: 35 / TRAVEL, move: MENU },
   { id: "drag", at: 63, dur: 25, rate: 2 },
   { id: "window", at: 113, dur: 16, rate: 21 / 16, move: WINDOW },
-  { id: "cue-hover", at: 134, dur: holdFor(HOVER), freeze: true },
+  { id: "cue-hover", at: 134, dur: holdFor(t("en", "hover_to_translate")), freeze: true },
   // Cut the first hover on 焼き (frames 135–191).
   { id: "hover", at: 192, dur: 40, rate: 2.25 }, // 野菜, then カレー
-  { id: "card-sentence", at: 281, dur: holdFor(SENTENCE), freeze: true }, // also reads 咖哩
+  { id: "card-sentence", at: 281, dur: holdFor(t("en", "select_sentence_to_translate")), freeze: true }, // also reads 咖哩
   { id: "select", at: 285, dur: 23 },
   { at: 308, dur: 10, rate: 2.6 }, // translation arrives
   { at: 334, dur: readChars(RESULT), freeze: true }, // read the translation
   // One cue covers the whole lookup: approach the word, reveal its card,
   // then click the book. Keep the recorded hover instead of jumping to it.
-  { id: "card-dict", at: 375, dur: holdFor(LOOKUP), freeze: true },
+  { id: "card-dict", at: 375, dur: holdFor(t("en", "open_dictionary")), freeze: true },
   { id: "dict-hover", at: 375, dur: 19 },
   { id: "to-book", at: 394, dur: 14, rate: 2 },
   { id: "click", at: 422, dur: 16 }, // click at 431
   // The note fades in at frame 436, 2 output frames before this hold.
-  { at: 438, dur: FADE + readTime(NOTE.join(" ")) - 2, freeze: true },
+  { at: 438, dur: FADE + readTime(t("en", "dictionary_definitions_note")) - 2, freeze: true },
 ]);
 
 export const MENU_FRAMES = T.total;
@@ -81,11 +77,12 @@ const BOOK = { x: 958, y: 962 };
 const CARD_RESULTS = [198, 239, 333, 394];
 
 export const ScreenshotDemo: React.FC<{
+  readonly lang?: Lang;
   readonly cardSound: string;
   // Frames between the sound's start and its main hit, so the hit lands on
   // the card (card-slide-4 swishes for 3 frames before the card lands).
   readonly cardLead: number;
-}> = ({ cardSound, cardLead }) => {
+}> = ({ lang = "en", cardSound, cardLead }) => {
   const { start, end } = T;
   const PRESS = outFrame(T.segments, 24) - KEY_STAGGER * 2;
   const RELEASE = outFrame(T.segments, 115);
@@ -102,7 +99,7 @@ export const ScreenshotDemo: React.FC<{
   const DICTIONARY_SETTLED = outFrame(T.segments, 437) + 1;
   return (
     <SceneFade fadeIn={8} fadeOut={6}>
-      <FeatureTitle>{TITLE}</FeatureTitle>
+      <FeatureTitle>{t(lang, "screenshot_title")}</FeatureTitle>
       <AfterTitle>
         <Stage
           src="menu-screenshot"
@@ -117,7 +114,7 @@ export const ScreenshotDemo: React.FC<{
                 side="above"
                 from={start("card-shot")}
                 to={end("press") - 2}
-                title={SHOT}
+                title={t(lang, "take_screenshot_to_translate")}
                 keys={["⌘", "⇧", "2"]}
                 press={PRESS}
               />
@@ -141,7 +138,7 @@ export const ScreenshotDemo: React.FC<{
                 from={start("cue-hover")}
                 to={end("hover")}
               >
-                {HOVER}
+                {t(lang, "hover_to_translate")}
               </GoldLabel>
               <GoldHover
                 view={view}
@@ -169,7 +166,7 @@ export const ScreenshotDemo: React.FC<{
                 side="above"
                 from={start("card-sentence")}
                 to={end("select") - 2}
-                title={SENTENCE}
+                title={t(lang, "select_sentence_to_translate")}
               />
 
               <GoldHover
@@ -191,7 +188,7 @@ export const ScreenshotDemo: React.FC<{
                 side="right"
                 from={start("card-dict")}
                 to={DICTIONARY_OPENS - 6}
-                title={LOOKUP}
+                title={t(lang, "open_dictionary")}
               />
               <GoldClick
                 view={view}
@@ -203,6 +200,7 @@ export const ScreenshotDemo: React.FC<{
               {/* While the popup grows it is not yet where the definitions veil sits:
                   cover the whole popup until it has settled. */}
               <DictionaryVeil
+                lang={lang}
                 view={view}
                 rect={{ x0: 505, y0: 380, x1: 1255, y1: 1155 }}
                 from={DICTIONARY_OPENS}
@@ -212,6 +210,7 @@ export const ScreenshotDemo: React.FC<{
                 seed={119}
               />
               <DictionaryVeil
+                lang={lang}
                 view={view}
                 rect={{ x0: 584, y0: 486, x1: 1214, y1: 778 }}
                 from={DICTIONARY_OPENS}

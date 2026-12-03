@@ -1,0 +1,22 @@
+{
+  "select_text_to_translate": "Select text to translate",
+  "select_text_again": "Select the text again",
+  "take_screenshot_to_translate": "Take a screenshot to translate",
+  "capture_region": "Capture a region",
+  "hover_to_translate": "Hover to translate",
+  "select_sentence_to_translate": "Select to translate",
+  "drag_to_translate_passage": "Drag to translate a passage",
+  "open_dictionary": "Open dictionary",
+  "dictionary_definitions_note": "See definitions in your\nMac’s built-in dictionary.",
+  "pin_window": "Pin the window",
+  "switch_apps": "Switch apps",
+  "unpin_to_close": "Unpin to close it",
+  "recognition_model_hint": "On your first few captures, your Mac may need time to prepare its text recognition models.",
+  "first_time_setup": "First-Time Setup",
+  "choose_languages": "Choose Your Languages",
+  "allow_accessibility": "Allow Accessibility Access",
+  "allow_screen_recording": "Allow Screen Recording",
+  "selected_text_title": "Selected Text Translation",
+  "screenshot_title": "Screenshot Translation",
+  "brand_tagline": "Translate in any app or website."
+}

@@ -1,3 +1,4 @@
+import { t, type Lang } from "../shared/locales";
 import {
   AbsoluteFill,
   Img,
@@ -12,7 +13,7 @@ import { GlassBackground } from "../shared/Glass";
 import { PREVIEW_TOTAL_FRAMES } from "../app-store-preview/scenes/Preview";
 import { clamp } from "../shared/theme";
 
-const ChapterCard = ({ id }: { id: string }) => {
+const ChapterCard = ({ id, lang }: { id: string; lang: Lang }) => {
   const frame = useCurrentFrame();
   const { fps, durationInFrames } = useVideoConfig();
   const rise = interpolate(frame, [0, 0.4 * fps], [18, 0], clamp);
@@ -38,18 +39,18 @@ const ChapterCard = ({ id }: { id: string }) => {
         style={{ width: "100%", height: "100%" }}
       />
       <Img
-        src={staticFile("media/setup/setup-heading.png")}
+        src={staticFile(`media/setup/${lang}/setup-heading.png`)}
         style={labelStyle(-42)}
       />
       <Img
-        src={staticFile(`media/setup/subtitle-${id}.png`)}
+        src={staticFile(`media/setup/${lang}/subtitle-${id}.png`)}
         style={labelStyle(58)}
       />
     </AbsoluteFill>
   );
 };
 
-export const SetupTitle = ({ id }: { id: string }) => {
+export const SetupTitle = ({ id, lang }: { id: string; lang: Lang }) => {
   const { durationInFrames } = useVideoConfig();
   if (id === "09") {
     // The setup guide originally used the final 45 frames of the App Store preview.
@@ -63,9 +64,9 @@ export const SetupTitle = ({ id }: { id: string }) => {
         >
           <GlassBackground />
         </Sequence>
-        <BrandCard tagline="Translate in any app or website." end />
+        <BrandCard tagline={t(lang, "brand_tagline")} end />
       </>
     );
   }
-  return <ChapterCard id={id} />;
+  return <ChapterCard id={id} lang={lang} />;
 };
