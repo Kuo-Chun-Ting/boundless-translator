@@ -1,6 +1,6 @@
 # App Store 預覽與官網影片
 
-App Store 完整宣傳片有[英文](../../app-store/video/preview.mp4)、[繁中](../../app-store/video/preview-zh-tw.mp4)與[簡中](../../app-store/video/preview-zh-cn.mp4)三版。三版均為 29.9 秒，共用場景、配樂、shoo 字卡音效，以及片尾底部的單行英文音樂署名。在 Remotion Studio 選 `PreviewShoo` 可預覽商店影片，選 `FirstTimeSetup` 可預覽官網「開始使用」頁的教學。
+App Store 完整宣傳片有[英文](../../app-store/video/preview.mp4)、[繁中](../../app-store/video/preview-zh-tw.mp4)、[簡中](../../app-store/video/preview-zh-cn.mp4)與[日文](../../app-store/video/preview-ja.mp4)四版。各版均為 29.9 秒，共用場景、配樂、shoo 字卡音效，以及片尾底部的單行英文音樂署名。在 Remotion Studio 選 `PreviewShoo` 可預覽商店影片，選 `FirstTimeSetup` 可預覽官網「開始使用」頁的教學。
 
 新版先另存；使用者明確要求取代後才更新正式檔。來源維護一份，提交依使用者指示。
 
@@ -18,8 +18,8 @@ npm run render -- my-preview.mp4
 
 - `prepare-media.sh` 將 `../assets/recording/` 轉成 `public/media/` 的 30 fps 代理檔；檔案已更新則跳過。
 - 成品按指定檔名寫到 `../../app-store/video/`。已有同名檔時，請改用新檔名。
-- `--lang` 可選 `en`（預設）、`zh-TW` 或 `zh-CN`。例如修改 [zh-TW.json](src/shared/locales/zh-TW.json) 的 `open_dictionary` 後，執行 `npm run render -- preview-v2-zh-tw.mp4 --lang zh-TW`，即可在兩段查字典示範中看到新譯文。
-- 僅重做 MP4 編碼時，在相同指令加上 `--encode-only`。英文使用 `out/<檔名去掉 .mp4>-master.mov`，中文使用 `out/<檔名去掉 .mp4>-master.<語言>.mov`。此模式需要同名、同語言的現有母帶，以及尚未使用的成品路徑。改譯文後請執行完整渲染。
+- `--lang` 可選 `en`（預設）、`zh-TW`、`zh-CN` 或 `ja`。例如修改 [zh-TW.json](src/shared/locales/zh-TW.json) 的 `open_dictionary` 後，執行 `npm run render -- preview-v2-zh-tw.mp4 --lang zh-TW`，即可在兩段查字典示範中看到新譯文。
+- 僅重做 MP4 編碼時，在相同指令加上 `--encode-only`。英文使用 `out/<檔名去掉 .mp4>-master.mov`，其他語言使用 `out/<檔名去掉 .mp4>-master.<語言>.mov`。此模式需要同名、同語言的現有母帶，以及尚未使用的成品路徑。改譯文後請執行完整渲染。
 - `prepare-sfx.sh`、`prepare-card-sfx.sh` 從 `sfx-source/` 重製音效。操作音效在 `public/sfx/ui/`，字卡音效在 `public/sfx/kenney/`，配樂在 `public/audio/`。
 - 單格檢查：`npx remotion still PreviewShoo /tmp/preview.png --frame=140`。
 
@@ -38,13 +38,13 @@ npm run render -- my-preview.mp4
 | `src/app-store-preview/timeline/` | 片段、定格、鏡頭與閱讀時間計算 |
 | `src/shared/theme.ts` | 1920 × 1080、30 fps、色彩與動態曲線 |
 
-首頁和商店場景用英文計算停格長度。改英文時要核對商店片長與首頁剪點；繁簡中文沿用相同格數。更換錄影時，依新代理檔重新量測時間軸、鏡頭、游標與字典遮蔽；若解析度變更，同步調整 `src/shared/theme.ts` 的 `SOURCE`。格數以 30 fps 代理檔為準。
+首頁和商店場景用英文計算停格長度。改英文時要核對商店片長與首頁剪點；其他語言沿用相同格數。更換錄影時，依新代理檔重新量測時間軸、鏡頭、游標與字典遮蔽；若解析度變更，同步調整 `src/shared/theme.ts` 的 `SOURCE`。格數以 30 fps 代理檔為準。
 
 ## 影片的語言
 
-英、繁中、簡中的字卡、章節和片尾標語各放在 [locales](src/shared/locales/) 裡的一個 JSON 檔。相同的字卡代號可用在不同影片。例如改 `zh-TW.json` 的 `open_dictionary`，選字和截圖影片就會一起用新譯文。首次設定教學的步驟字幕另放在 `src/first-time-setup/captions/`。音樂署名保留原文。
+英文、繁中、簡中和日文的字卡、章節和片尾標語各放在 [locales](src/shared/locales/) 裡的一個 JSON 檔。相同的字卡代號可用在不同影片。例如改 `zh-TW.json` 的 `open_dictionary`，選字和截圖影片就會一起用新譯文。首次設定教學的步驟字幕另放在 `src/first-time-setup/captions/`。音樂署名保留原文。
 
-在本目錄先跑 `./prepare-media.sh`，再用下列指令把單一語言的四支影片另存到 `out/localized/`。語言可填 `en`、`zh-TW` 或 `zh-CN`。
+在本目錄先跑 `./prepare-media.sh`，再用下列指令把單一語言的四支影片另存到 `out/localized/`。語言可填 `en`、`zh-TW`、`zh-CN` 或 `ja`。
 
 ```sh
 WEBSITE_VIDEO_DIR=out/localized ./render-website.sh selected selected 120 zh-TW
@@ -53,7 +53,7 @@ WEBSITE_VIDEO_DIR=out/localized ./render-website.sh pin-window pin 120 zh-TW
 npm run render:setup -- --lang zh-TW
 ```
 
-確認剪點、音效、字卡位置及章節跳轉後，首頁 MP4 放在 `docs/assets/home/`，首次設定的 MP4、JPG 和字幕 VTT 放在 `docs/assets/`（皆相對專案根目錄）。英文用原名，中文檔名加上 `-zh-tw` 或 `-zh-cn`。首頁共用三張封面，首次設定的封面依語言輸出。
+確認剪點、音效、字卡位置及章節跳轉後，首頁 MP4 放在 `docs/assets/home/`，首次設定的 MP4、JPG 和字幕 VTT 放在 `docs/assets/`（皆相對專案根目錄）。英文用原名，其他語言依序使用 `-zh-tw`、`-zh-cn`、`-ja` 後綴。首頁共用三張封面，首次設定的封面依語言輸出。
 
 新增語言時，依英文檔補齊代號，並在 [locales.ts](src/shared/locales.ts) 登記語言。需要指定地區字形時，在 [video-fonts.css](src/shared/video-fonts.css) 設定該語言的字型。確認四支成片與教學封面後，在 `docs/_data/home.yml` 該語言的 `video_suffix` 填入檔名後綴。省略這個欄位時，該語言的網頁會播放英文版。
 
@@ -77,23 +77,25 @@ npm run dev
 npm run render:setup -- setup-review.mp4
 ```
 
-成品會另存到 `../assets/recording/setup-review.mp4`。每次請用新檔名。步驟字幕不燒進畫面：有字幕檔的語言會在影片旁另寫一個同名的 `.vtt`。MP4 放到 `docs/assets/` 後，執行 `python3 update-setup-page.py`，三語的 VTT 和「開始使用」頁的步驟列會一起更新；只改步驟文字或時間時，也只要重跑這支，不必重算 MP4。頁面找到同名 VTT 就會加上字幕軌；字幕外觀與大小在 `docs/assets/site.css` 的 `#setup-video::cue`。官網「開始使用」頁使用 [first-time-setup.mp4](../../docs/assets/first-time-setup.mp4)，發布時再替換。
+成品會另存到 `../assets/recording/setup-review.mp4`。每次請用新檔名。步驟字幕不燒進畫面：有字幕檔的語言會在影片旁另寫一個同名的 `.vtt`。MP4 放到 `docs/assets/` 後，執行 `python3 update-setup-page.py`，各語言的 VTT 和「開始使用」頁的步驟列會一起更新；只改步驟文字或時間時，也只要重跑這支，不必重算 MP4。頁面找到同名 VTT 就會加上字幕軌；字幕外觀與大小在 `docs/assets/site.css` 的 `#setup-video::cue`。官網「開始使用」頁使用 [first-time-setup.mp4](../../docs/assets/first-time-setup.mp4)，發布時再替換。
 
 | 想調整的內容 | 修改位置 |
 | --- | --- |
 | 段落順序、長度與章節名稱 | `src/first-time-setup/timeline.json`。後續段落、音效起點與 MP4 章節會依格數重算。 |
-| 停格 | `src/first-time-setup/timeline.json` 各片段的 `holds`：`at` 是原始錄影的格數，停住它前一格 `frames` 格；`frames` 欄是原始長度加上所有停格。步驟、字典遮蔽與音效都以原始格數記錄，會自動往後移。字幕停留時間不足時，在下一步的起點加停格；若那一格正在播放視窗動畫，改停在該步點擊的前一格。 |
+| 停格 | `src/first-time-setup/timeline.json` 各片段的 `holds`：`at` 是原始錄影的格數，停住它前一格 `frames` 格；`frames` 欄是原始長度加上所有停格。步驟、字典遮蔽與音效都以原始格數記錄，會自動往後移。現有停格是在剪輯時依操作與當時的字幕閱讀時間決定的；新增語言沿用這些停格。 |
 | 過場標題、出場動畫及品牌片尾 | `src/first-time-setup/Titles.tsx`、`src/first-time-setup/prepare/titles/prepare.py` |
 | 字典遮蔽的位置與出現時間 | `src/first-time-setup/Recording.tsx`。時間是該片段原始錄影的格數。 |
 | 原始錄影剪點及個資遮罩 | `src/first-time-setup/prepare/footage/prepare.py`、`src/first-time-setup/prepare/footage/masks.py`。改剪點時，一併核對該段的格數、步驟字幕和音效位置。 |
-| 步驟字幕與頁面步驟列 | 每一步的起點在 `src/first-time-setup/steps.json`，是該片段原始錄影的格數；字幕顯示到下一步開始，每章最後一步用 `until` 結束。文字在 `src/first-time-setup/captions/<語言>.json`，取自「開始使用」頁已定稿的步驟，三語各一份。字幕和頁面步驟列由 `setup_steps.py` 產生，同一句、同一時間：標籤顯示步驟起點。點步驟列時從起點後 1 毫秒播放，避免 Chrome 同時顯示上一句字幕；每章最後一列的 `data-end` 是字幕結束的時間。官網參考 Netflix 的閱讀速度上限（英文每秒 20 字元，中文每秒 9 字），每句至少停留 5/6 秒。中文採自訂計字方式：略過空白，半形英文字母和數字各算半字，標點（含半形）各算一字；不足時輸出會失敗，並列出太短的句子。教學沒有字卡。 |
+| 步驟字幕與頁面步驟列 | 每一步的起點在 `src/first-time-setup/steps.json`，是該片段原始錄影的格數；字幕顯示到下一步開始，每章最後一步用 `until` 結束。文字在 `src/first-time-setup/captions/<語言>.json`，取自「開始使用」頁已定稿的步驟，每種語言各一份。字幕和頁面步驟列由 `setup_steps.py` 產生，同一句、同一時間：標籤顯示步驟起點。點步驟列時從起點後 1 毫秒播放，避免 Chrome 同時顯示上一句字幕；每章最後一列的 `data-end` 是字幕結束的時間。新增語言時，在原步驟翻出完整意思，沿用同一組時間點。教學沒有字卡。 |
 | 點擊、快捷鍵、快門、滑鼠停留音效 | `src/first-time-setup/prepare/audio/cues.json`。配樂、音量與淡入淡出在 `src/first-time-setup/prepare/audio/prepare.py`。 |
+
+從專案根目錄執行 `python3 -m pytest media/video/tests/` 可驗證字幕與步驟列的產生規則。
 
 改了錄影、提示圖或混音素材後，重新執行 `--prepare-only` 再預覽。完整輸出會自行準備素材。錄影來自 `../assets/recording/` 的三支設定 MOV，字典遮蔽沿用商店預覽畫面。音軌從原始配樂及音效重混，封裝時直接保留產出的 AAC。
 
 教學片尾的背景沿用商店預覽最後 45 格。`Titles.tsx` 透過 `Preview.tsx` 的 `PREVIEW_TOTAL_FRAMES` 定位；調整商店預覽長度時，也要檢查教學片尾。
 
-若修改章節起點，發布時請同步更新三語「開始使用」頁的 `data-start` 和顯示時間。
+若修改章節起點，發布時請同步更新各語言「開始使用」頁的 `data-start` 和顯示時間。
 
 ## 首頁功能影片
 

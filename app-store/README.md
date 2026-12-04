@@ -7,6 +7,6 @@
 | 查看影片與上架版本 | [video/README.md](video/README.md) |
 | 準備送審 | [submission-guide.md](submission-guide.md) |
 
-英文四張行銷圖放在 `image/`，繁中與簡中各放在 `image/zh-tw/` 和 `image/zh-cn/`。三語完整宣傳片都在 `video/`。這些檔案可供檢查與上傳，實際上架版本以 App Store Connect 為準。
+英文四張行銷圖放在 `image/`，繁中、簡中和日文分別放在 `image/zh-tw/`、`image/zh-cn/` 和 `image/ja/`。四種語言的完整宣傳片都在 `video/`。這些檔案可供檢查與上傳，實際上架版本以 App Store Connect 為準。
 
 錄影、原始素材與製作指令見[圖片與影片製作說明](../media/README.md)。

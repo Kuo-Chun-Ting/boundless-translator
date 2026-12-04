@@ -74,3 +74,29 @@ zh-CN:
   dictionary_summary: 选中原文的字词，点击书本图标，就能查 Mac 内置词典。
   pin_summary: 点击图钉，切换到其他 App 时翻译也不会关闭。
   shortcuts_summary: 在设置中点击快捷键，再按新的组合键就能更换。
+ja:
+  language: 日本語
+  video_suffix: -ja
+  image_suffix: -ja
+  dark_mode: ダークモード
+  play: 再生
+  lang_label: 言語
+  nav: サイトナビゲーション
+  skip: 本文へ移動
+  setup: はじめに
+  support: サポート
+  requirements: システム要件
+  privacy: プライバシーポリシー
+  description: Macでテキストを選ぶか、スクリーンショットを撮ると翻訳できます。ウインドウの切り替えもコピー＆ペーストも不要です。
+  download: App Storeからダウンロード
+  features: 機能
+  selected: 選択テキストの翻訳
+  screenshot: スクリーンショット翻訳
+  dictionary: 辞書
+  pin: ウインドウを固定
+  shortcuts: ショートカットの変更
+  selected_summary: 使っているアプリでテキストを選び、ショートカットキーを押すと翻訳できます。
+  screenshot_summary: テキストを選べないときは、ショートカットキーを押して翻訳したい範囲を囲みます。
+  dictionary_summary: 原文の単語を選んで本のアイコンをクリックすると、Macの辞書で意味を調べられます。
+  pin_summary: ピンをクリックすると、ほかのアプリに切り替えても訳文が表示されたままになります。
+  shortcuts_summary: 「設定」で変更したいショートカットをクリックし、新しいキーの組み合わせを押します。

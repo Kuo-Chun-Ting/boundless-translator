@@ -1,3 +1,4 @@
-/* On macOS, -apple-system can use the system language for Chinese fallback. */
+/* Use each language's glyph forms regardless of the Mac's system language. */
+[lang="ja"] { --video-label-font: "Hiragino Sans"; }
 [lang="zh-TW"] { --video-label-font: "PingFang TC"; }
 [lang="zh-CN"] { --video-label-font: "PingFang SC"; }

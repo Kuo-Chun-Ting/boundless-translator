@@ -1,0 +1,14 @@
+{
+  "selected_text_title": "選択テキストの翻訳",
+  "selected_text_description": "アプリでテキストを選択し、ショートカットを押すと翻訳できます。",
+  "screenshot_title": "スクリーンショット翻訳",
+  "screenshot_description": "選択できないテキストは、スクリーンショットを撮って翻訳できます。",
+  "take_screenshot": "スクリーンショットを撮る",
+  "hover_over_word": "単語にポインタを合わせる",
+  "select_phrase": "語句を選択する",
+  "dictionary_title": "辞書で調べる",
+  "dictionary_description": "macOS標準の辞書で単語の意味を調べられます。",
+  "dictionary_definitions_note": "Mac標準の辞書で意味を確認",
+  "settings_title": "設定",
+  "settings_description": "翻訳に使う言語やショートカットを変更できます。"
+}

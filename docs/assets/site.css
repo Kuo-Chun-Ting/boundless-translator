@@ -17,6 +17,7 @@
 }
 :root:lang(zh) { --tracking: .01em; }
 :root:lang(zh-CN) { --cjk-font: "PingFang SC"; }
+:root:lang(ja) { --cjk-font: "Hiragino Sans"; }
 * { box-sizing: border-box; }
 body { margin: 0; min-height: 100vh; display: flex; flex-direction: column; }
 main { flex: 1; }
@@ -92,6 +93,7 @@ h1, h2, h3 { color: var(--ink); font-weight: 700; letter-spacing: var(--tracking
    The browser's own size is 5% of that height, so 16 / 360 / 5% = 88.9%. Never below 13 px on a phone. */
 #setup-video::cue { background: rgba(8, 8, 8, .62); color: #e9e9e9; font: 400 max(13px, 88.9%)/1.35 -apple-system, BlinkMacSystemFont, "Helvetica Neue", "PingFang TC", sans-serif; }
 :root:lang(zh-CN) #setup-video::cue { font-family: -apple-system, BlinkMacSystemFont, "Helvetica Neue", "PingFang SC", sans-serif; }
+:root:lang(ja) #setup-video::cue { font-family: -apple-system, BlinkMacSystemFont, "Helvetica Neue", "Hiragino Sans", sans-serif; }
 
 @media (max-width: 600px) {
   .site-header { flex-wrap: wrap; gap: 0 18px; padding-block: 12px; }

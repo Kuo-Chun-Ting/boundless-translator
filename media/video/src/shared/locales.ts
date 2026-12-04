@@ -1,8 +1,9 @@
 import en from "./locales/en.json";
+import ja from "./locales/ja.json";
 import zhTW from "./locales/zh-TW.json";
 import zhCN from "./locales/zh-CN.json";
 
-const locales = { en, "zh-TW": zhTW, "zh-CN": zhCN };
+const locales = { en, ja, "zh-TW": zhTW, "zh-CN": zhCN };
 export type Lang = keyof typeof locales;
 
 export function t(lang: Lang, id: keyof typeof en): string {

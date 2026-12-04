@@ -1,0 +1,18 @@
+{
+  "select_text_to_translate": "翻訳したいテキストを選択",
+  "take_screenshot_to_translate": "翻訳したい範囲を撮影",
+  "hover_to_translate": "単語にカーソルを合わせて翻訳",
+  "select_sentence_to_translate": "文を選択して翻訳",
+  "open_dictionary": "辞書を開く",
+  "dictionary_definitions_note": "Macの内蔵辞書で\n言葉の意味を確認",
+  "pin_window": "ウインドウを固定",
+  "switch_apps": "アプリを切り替える",
+  "unpin_to_close": "固定を解除して閉じる",
+  "first_time_setup": "初期設定",
+  "choose_languages": "翻訳元と翻訳先の言語を選ぶ",
+  "allow_accessibility": "アクセシビリティを許可",
+  "allow_screen_recording": "画面収録を許可",
+  "selected_text_title": "選択テキストの翻訳",
+  "screenshot_title": "スクリーンショット翻訳",
+  "brand_tagline": "どのアプリでも、どのサイトでも翻訳。"
+}

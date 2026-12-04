@@ -93,7 +93,6 @@ def main():
     if args.prepare_only:
         return
 
-    # Check reading time before the long render.
     captions = subtitles(lang) if track else None
     dest.mkdir(parents=True, exist_ok=True)
     with TemporaryDirectory(prefix=".setup-render-", dir=dest) as directory:
