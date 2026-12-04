@@ -9,7 +9,7 @@ import re
 from setup_steps import chapter_starts, step_rows, subtitles
 
 DOCS = Path(__file__).resolve().parents[2] / "docs"
-LANGS = ("en", "zh-TW", "zh-CN", "ja", "ko", "vi")
+LANGS = ("en", "zh-TW", "zh-CN", "ja", "ko", "vi", "th", "fr")
 
 
 def chapter_button(match, start):

@@ -16,6 +16,7 @@
   --shadow: 0 18px 40px -24px #0009;
 }
 :root:lang(zh) { --tracking: .01em; }
+:root:lang(th) { --tracking: normal; }
 :root:lang(zh-CN) { --cjk-font: "PingFang SC"; }
 :root:lang(ja) { --cjk-font: "Hiragino Sans"; }
 :root:lang(ko) { --cjk-font: "Apple SD Gothic Neo"; }
@@ -136,12 +137,13 @@ h1, h2, h3 { color: var(--ink); font-weight: 700; letter-spacing: var(--tracking
 .language-grid { list-style: none; padding: 0 !important; display: grid; grid-template-columns: repeat(4, minmax(0, 1fr)); gap: 4px 16px; margin: 10px 0 0; color: var(--muted); font-size: .9rem; }
 @media (max-width: 600px) { .language-grid { grid-template-columns: repeat(3, minmax(0, 1fr)); } }
 /* Leave room for longer language names. */
-:is(:lang(en), :lang(vi)) .language-grid { grid-template-columns: repeat(3, minmax(0, 1fr)); }
-@media (max-width: 600px) { :is(:lang(en), :lang(vi)) .language-grid { grid-template-columns: repeat(2, minmax(0, 1fr)); } }
+:is(:lang(en), :lang(vi), :lang(fr)) .language-grid { grid-template-columns: repeat(3, minmax(0, 1fr)); }
+@media (max-width: 600px) { :is(:lang(en), :lang(vi), :lang(fr)) .language-grid { grid-template-columns: repeat(2, minmax(0, 1fr)); } }
 .prose .language-grid li { margin: 0; }
 details .labels > li:last-child { border-bottom: 0; }
-:root:lang(en) .labels > li { padding-left: 9.5em; }
+:root:is(:lang(en), :lang(th)) .labels > li { padding-left: 9.5em; }
 :root:lang(vi) .labels > li { padding-left: 11.5em; }
+:root:lang(fr) .labels > li { padding-left: 13em; }
 .prose a[href^="http"]::after { content: "↗"; margin-left: 1px; font-size: .8em; }
 @media (max-width: 600px) {
   .labels > li { padding-left: 0 !important; }

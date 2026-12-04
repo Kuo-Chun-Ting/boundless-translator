@@ -29,7 +29,7 @@
 
 ## 目前採用版本
 
-選字、截圖、查字典與設定各有英文、繁中、簡中、日文、韓文與越南文六版，皆為 2560 × 1600。可從[六語對照](../../app-store/image/index.html)開啟各張原圖。英文 PNG 在 `app-store/image/`，其餘語言分別在 `zh-tw/`、`zh-cn/`、`ja/`、`ko/`、`vi/` 子目錄。六語沿用同一組 App 畫面。
+選字、截圖、查字典與設定各有英文、繁中、簡中、日文、韓文、越南文、泰文與法文八版，皆為 2560 × 1600。可從[八語對照](../../app-store/image/index.html)開啟各張原圖。英文 PNG 在 `app-store/image/`，其餘語言分別在 `zh-tw/`、`zh-cn/`、`ja/`、`ko/`、`vi/`、`th/`、`fr/` 子目錄。八語沿用同一組 App 畫面。
 
 字典採用 Claude 的金色光塵（dust）樣式，提示為「See definitions in your Mac’s built-in dictionary.」。來源是 `glass/dictionary-blur-options.html` 的 `#option-2-dust`，成圖為 `03-dictionary.png`。原始截圖保留，模板只留下 dust 版面。
 
@@ -37,7 +37,7 @@
 
 ## 修改一句譯文
 
-從 [圖片語言檔](locales/) 選擇 `en.json`、`zh-TW.json`、`zh-CN.json`、`ja.json`、`ko.json` 或 `vi.json`，修改需要的字串。例如，`hover_over_word` 是截圖頁右上方的操作提示。`\n` 表示手動斷行。影片字卡另存於[影片語言檔](../video/src/shared/locales/)。
+從 [圖片語言檔](locales/) 選擇 `en.json`、`zh-TW.json`、`zh-CN.json`、`ja.json`、`ko.json`、`vi.json`、`th.json` 或 `fr.json`，修改需要的字串。例如，`hover_over_word` 是截圖頁右上方的操作提示。`\n` 表示手動斷行。影片字卡另存於[影片語言檔](../video/src/shared/locales/)。
 
 在專案根目錄執行下列指令，將繁中四張商店圖另存至 `app-store/image/next-zh-tw/`，再從這一套 PNG 裁出兩張首頁圖。輸出目錄都必須尚未存在。
 
@@ -46,7 +46,7 @@ node media/image/render.cjs --lang zh-TW --write --out image/next-zh-tw
 node media/image/render-home.cjs --lang zh-TW --source app-store/image/next-zh-tw --write --out app-store/image/home-next-zh-tw
 ```
 
-產製其他語言時，將 `--lang` 換成對應的語言代碼（`en`、`zh-CN`、`ja`、`ko` 或 `vi`），並選新的輸出目錄。首頁快捷鍵圖以兩個金框指出欄位，操作說明放在圖下方。
+產製其他語言時，將 `--lang` 換成對應的語言代碼（`en`、`zh-CN`、`ja`、`ko`、`vi`、`th` 或 `fr`），並選新的輸出目錄。首頁快捷鍵圖以兩個金框指出欄位，操作說明放在圖下方。
 
 ## 截圖構圖
 

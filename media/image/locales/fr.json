@@ -1,0 +1,14 @@
+{
+  "selected_text_title": "Traduction du texte sélectionné",
+  "selected_text_description": "Sélectionnez du texte dans une app, puis utilisez votre raccourci pour le traduire.",
+  "screenshot_title": "Traduction par capture d’écran",
+  "screenshot_description": "Si le texte ne peut pas être sélectionné, capturez la zone à traduire.",
+  "take_screenshot": "Faites une capture d’écran",
+  "hover_over_word": "Survolez un mot",
+  "select_phrase": "Sélectionnez une expression",
+  "dictionary_title": "Dictionnaire",
+  "dictionary_description": "Recherchez un mot dans le dictionnaire intégré à macOS.",
+  "dictionary_definitions_note": "Consultez les définitions dans le\ndictionnaire intégré de votre Mac.",
+  "settings_title": "Réglages",
+  "settings_description": "Choisissez vos langues et personnalisez vos raccourcis clavier."
+}

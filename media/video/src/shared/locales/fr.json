@@ -1,0 +1,18 @@
+{
+  "select_text_to_translate": "Sélectionnez le texte à traduire",
+  "take_screenshot_to_translate": "Capturez la zone à traduire",
+  "hover_to_translate": "Survolez un mot pour le traduire",
+  "select_sentence_to_translate": "Sélectionnez une phrase",
+  "open_dictionary": "Ouvrez le dictionnaire",
+  "dictionary_definitions_note": "Consultez les définitions dans le\ndictionnaire intégré de votre Mac.",
+  "pin_window": "Épinglez la fenêtre",
+  "switch_apps": "Changez d’app",
+  "unpin_to_close": "Désépinglez pour fermer",
+  "first_time_setup": "Configuration initiale",
+  "choose_languages": "Choisissez vos langues",
+  "allow_accessibility": "Autorisez l’accès aux fonctions d’accessibilité",
+  "allow_screen_recording": "Autorisez l’enregistrement de l’écran",
+  "selected_text_title": "Traduction du texte sélectionné",
+  "screenshot_title": "Traduction par capture d’écran",
+  "brand_tagline": "Traduisez dans toutes vos apps et sur tous les sites web."
+}

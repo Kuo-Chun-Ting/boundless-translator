@@ -152,3 +152,55 @@ vi:
   dictionary_summary: Chọn một từ trong văn bản gốc rồi bấm vào biểu tượng quyển sách để tra từ điển trên máy Mac.
   pin_summary: Bấm vào biểu tượng ghim để giữ cửa sổ bản dịch mở khi chuyển sang ứng dụng khác.
   shortcuts_summary: Trong phần Cài đặt, bấm vào phím tắt muốn đổi rồi nhấn tổ hợp phím mới.
+th:
+  language: ไทย
+  video_suffix: -th
+  image_suffix: -th
+  dark_mode: โหมดมืด
+  play: เล่น
+  lang_label: ภาษา
+  nav: เมนูเว็บไซต์
+  skip: ข้ามไปยังเนื้อหา
+  setup: เริ่มต้นใช้งาน
+  support: บริการช่วยเหลือ
+  requirements: ความต้องการของระบบ
+  privacy: นโยบายความเป็นส่วนตัว
+  description: เลือกข้อความหรือจับภาพหน้าจอเพื่อแปลบน Mac ได้เลย โดยไม่ต้องสลับหน้าต่างหรือคัดลอกแล้ววาง
+  download: ดาวน์โหลดบน App Store
+  features: คุณสมบัติ
+  selected: แปลข้อความที่เลือก
+  screenshot: แปลภาพหน้าจอ
+  dictionary: พจนานุกรม
+  pin: ปักหมุดหน้าต่าง
+  shortcuts: เปลี่ยนปุ่มลัด
+  selected_summary: เลือกข้อความในแอปที่ใช้อยู่ แล้วกดปุ่มลัดเพื่อแปล
+  screenshot_summary: ถ้าเลือกข้อความไม่ได้ ให้กดปุ่มลัดแล้วลากเลือกบริเวณที่ต้องการแปล
+  dictionary_summary: เลือกคำในข้อความต้นฉบับ แล้วคลิกไอคอนหนังสือเพื่อดูความหมายในพจนานุกรมของ Mac
+  pin_summary: คลิกรูปหมุดเพื่อให้หน้าต่างคำแปลเปิดค้างไว้เมื่อสลับไปใช้แอปอื่น
+  shortcuts_summary: ในการตั้งค่า ให้คลิกปุ่มลัดที่ต้องการเปลี่ยน แล้วกดปุ่มชุดใหม่พร้อมกัน
+fr:
+  language: Français
+  video_suffix: -fr
+  image_suffix: -fr
+  dark_mode: Mode sombre
+  play: Lire la vidéo
+  lang_label: Langue
+  nav: Navigation
+  skip: Aller au contenu
+  setup: Premiers pas
+  support: Assistance
+  requirements: Configuration requise
+  privacy: Politique de confidentialité
+  description: Sur votre Mac, traduisez une sélection de texte ou une capture d’écran sans changer de fenêtre ni faire de copier-coller.
+  download: Télécharger dans le Mac App Store
+  features: Fonctionnalités
+  selected: Traduction du texte sélectionné
+  screenshot: Traduction par capture d’écran
+  dictionary: Dictionnaire
+  pin: Épingler la fenêtre
+  shortcuts: Raccourcis personnalisés
+  selected_summary: Sélectionnez du texte dans une app, puis appuyez sur le raccourci pour le traduire.
+  screenshot_summary: Si le texte ne peut pas être sélectionné, appuyez sur le raccourci et délimitez la zone à traduire.
+  dictionary_summary: Sélectionnez un mot du texte source, puis cliquez sur l’icône du livre pour consulter le dictionnaire de votre Mac.
+  pin_summary: Cliquez sur l’épingle pour garder la traduction à l’écran quand vous passez à une autre app.
+  shortcuts_summary: Dans les réglages, cliquez sur le raccourci à modifier, puis appuyez sur la nouvelle combinaison de touches.

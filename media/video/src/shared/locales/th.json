@@ -1,0 +1,18 @@
+{
+  "select_text_to_translate": "เลือกข้อความเพื่อแปล",
+  "take_screenshot_to_translate": "จับภาพบริเวณที่ต้องการแปล",
+  "hover_to_translate": "วางเมาส์เหนือคำเพื่อแปล",
+  "select_sentence_to_translate": "เลือกประโยคเพื่อแปล",
+  "open_dictionary": "เปิดพจนานุกรม",
+  "dictionary_definitions_note": "ดูความหมายในพจนานุกรม\nที่มาพร้อมกับ Mac",
+  "pin_window": "ปักหมุดหน้าต่าง",
+  "switch_apps": "สลับแอป",
+  "unpin_to_close": "เลิกปักหมุดเพื่อปิดหน้าต่าง",
+  "first_time_setup": "การตั้งค่าครั้งแรก",
+  "choose_languages": "เลือกภาษาที่ใช้แปล",
+  "allow_accessibility": "อนุญาตการช่วยการเข้าถึง",
+  "allow_screen_recording": "อนุญาตการบันทึกหน้าจอ",
+  "selected_text_title": "แปลข้อความที่เลือก",
+  "screenshot_title": "แปลภาพหน้าจอ",
+  "brand_tagline": "แปลได้ในทุกแอปและทุกเว็บไซต์"
+}

@@ -1,0 +1,14 @@
+{
+  "selected_text_title": "แปลข้อความที่เลือก",
+  "selected_text_description": "เลือกข้อความในแอปที่ใช้อยู่ แล้วกดปุ่มลัดเพื่อแปล",
+  "screenshot_title": "แปลภาพหน้าจอ",
+  "screenshot_description": "ถ้าเลือกข้อความไม่ได้ ให้จับภาพบริเวณที่ต้องการแปล",
+  "take_screenshot": "จับภาพหน้าจอ",
+  "hover_over_word": "วางเมาส์เหนือคำ",
+  "select_phrase": "เลือกวลี",
+  "dictionary_title": "พจนานุกรม",
+  "dictionary_description": "ค้นหาความหมายของคำในพจนานุกรมที่มาพร้อมกับ macOS",
+  "dictionary_definitions_note": "ดูความหมายในพจนานุกรม\nที่มาพร้อมกับ Mac",
+  "settings_title": "การตั้งค่า",
+  "settings_description": "เลือกภาษาที่จะแปลและตั้งปุ่มลัดได้เอง"
+}

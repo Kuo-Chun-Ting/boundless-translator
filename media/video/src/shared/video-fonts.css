@@ -1,5 +1,6 @@
 /* Use each language's glyph forms regardless of the Mac's system language. */
 [lang="ja"] { --video-label-font: "Hiragino Sans"; }
 [lang="ko"] { --video-label-font: "Apple SD Gothic Neo"; }
+[lang="th"] { --video-label-font: "Thonburi"; }
 [lang="zh-TW"] { --video-label-font: "PingFang TC"; }
 [lang="zh-CN"] { --video-label-font: "PingFang SC"; }
