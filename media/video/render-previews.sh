@@ -1,8 +1,8 @@
 #!/bin/sh
-# Usage: ./render-previews.sh filename.mp4 [--lang en|zh-TW|zh-CN|ja] [--encode-only]
+# Usage: ./render-previews.sh filename.mp4 [--lang <locale>] [--encode-only]
 set -eu
 cd "$(dirname "$0")"
-name=${1:?usage: render-previews.sh filename.mp4 [--lang en|zh-TW|zh-CN|ja] [--encode-only]}
+name=${1:?usage: render-previews.sh filename.mp4 [--lang <locale>] [--encode-only]}
 shift
 case "$name" in
   */*|.*) echo 'Use an MP4 filename without a directory.' >&2; exit 1 ;;

@@ -1,6 +1,6 @@
 # App Store 預覽與官網影片
 
-App Store 完整宣傳片有[英文](../../app-store/video/preview.mp4)、[繁中](../../app-store/video/preview-zh-tw.mp4)、[簡中](../../app-store/video/preview-zh-cn.mp4)與[日文](../../app-store/video/preview-ja.mp4)四版。各版均為 29.9 秒，共用場景、配樂、shoo 字卡音效，以及片尾底部的單行英文音樂署名。在 Remotion Studio 選 `PreviewShoo` 可預覽商店影片，選 `FirstTimeSetup` 可預覽官網「開始使用」頁的教學。
+App Store 完整宣傳片有[英文](../../app-store/video/preview.mp4)、[繁中](../../app-store/video/preview-zh-tw.mp4)、[簡中](../../app-store/video/preview-zh-cn.mp4)、[日文](../../app-store/video/preview-ja.mp4)、[韓文](../../app-store/video/preview-ko.mp4)與[越文](../../app-store/video/preview-vi.mp4)六版。各版均為 29.9 秒，共用場景、配樂、shoo 字卡音效，以及片尾底部的單行英文音樂署名。在 Remotion Studio 選 `PreviewShoo` 可預覽商店影片，選 `FirstTimeSetup` 可預覽官網「開始使用」頁的教學。
 
 新版先另存；使用者明確要求取代後才更新正式檔。來源維護一份，提交依使用者指示。
 
@@ -18,7 +18,7 @@ npm run render -- my-preview.mp4
 
 - `prepare-media.sh` 將 `../assets/recording/` 轉成 `public/media/` 的 30 fps 代理檔；檔案已更新則跳過。
 - 成品按指定檔名寫到 `../../app-store/video/`。已有同名檔時，請改用新檔名。
-- `--lang` 可選 `en`（預設）、`zh-TW`、`zh-CN` 或 `ja`。例如修改 [zh-TW.json](src/shared/locales/zh-TW.json) 的 `open_dictionary` 後，執行 `npm run render -- preview-v2-zh-tw.mp4 --lang zh-TW`，即可在兩段查字典示範中看到新譯文。
+- `--lang` 可選 `en`（預設）、`zh-TW`、`zh-CN`、`ja`、`ko` 或 `vi`。例如修改 [zh-TW.json](src/shared/locales/zh-TW.json) 的 `open_dictionary` 後，執行 `npm run render -- preview-v2-zh-tw.mp4 --lang zh-TW`，即可在兩段查字典示範中看到新譯文。
 - 僅重做 MP4 編碼時，在相同指令加上 `--encode-only`。英文使用 `out/<檔名去掉 .mp4>-master.mov`，其他語言使用 `out/<檔名去掉 .mp4>-master.<語言>.mov`。此模式需要同名、同語言的現有母帶，以及尚未使用的成品路徑。改譯文後請執行完整渲染。
 - `prepare-sfx.sh`、`prepare-card-sfx.sh` 從 `sfx-source/` 重製音效。操作音效在 `public/sfx/ui/`，字卡音效在 `public/sfx/kenney/`，配樂在 `public/audio/`。
 - 單格檢查：`npx remotion still PreviewShoo /tmp/preview.png --frame=140`。
@@ -42,9 +42,9 @@ npm run render -- my-preview.mp4
 
 ## 影片的語言
 
-英文、繁中、簡中和日文的字卡、章節和片尾標語各放在 [locales](src/shared/locales/) 裡的一個 JSON 檔。相同的字卡代號可用在不同影片。例如改 `zh-TW.json` 的 `open_dictionary`，選字和截圖影片就會一起用新譯文。首次設定教學的步驟字幕另放在 `src/first-time-setup/captions/`。音樂署名保留原文。
+各語言的字卡、章節和片尾標語各放在 [locales](src/shared/locales/) 裡的一個 JSON 檔。相同的字卡代號可用在不同影片。例如改 `zh-TW.json` 的 `open_dictionary`，選字和截圖影片就會一起用新譯文。首次設定教學的步驟字幕另放在 `src/first-time-setup/captions/`。音樂署名保留原文。
 
-在本目錄先跑 `./prepare-media.sh`，再用下列指令把單一語言的四支影片另存到 `out/localized/`。語言可填 `en`、`zh-TW`、`zh-CN` 或 `ja`。
+在本目錄先跑 `./prepare-media.sh`，再用下列指令把單一語言的四支影片另存到 `out/localized/`。語言可填 `en`、`zh-TW`、`zh-CN`、`ja`、`ko` 或 `vi`。
 
 ```sh
 WEBSITE_VIDEO_DIR=out/localized ./render-website.sh selected selected 120 zh-TW
@@ -53,7 +53,7 @@ WEBSITE_VIDEO_DIR=out/localized ./render-website.sh pin-window pin 120 zh-TW
 npm run render:setup -- --lang zh-TW
 ```
 
-確認剪點、音效、字卡位置及章節跳轉後，首頁 MP4 放在 `docs/assets/home/`，首次設定的 MP4、JPG 和字幕 VTT 放在 `docs/assets/`（皆相對專案根目錄）。英文用原名，其他語言依序使用 `-zh-tw`、`-zh-cn`、`-ja` 後綴。首頁共用三張封面，首次設定的封面依語言輸出。
+確認剪點、音效、字卡位置及章節跳轉後，首頁 MP4 放在 `docs/assets/home/`，首次設定的 MP4、JPG 和字幕 VTT 放在 `docs/assets/`（皆相對專案根目錄）。英文用原名，其他語言依序使用 `-zh-tw`、`-zh-cn`、`-ja`、`-ko`、`-vi` 後綴。首頁共用三張封面，首次設定的封面依語言輸出。
 
 新增語言時，依英文檔補齊代號，並在 [locales.ts](src/shared/locales.ts) 登記語言。需要指定地區字形時，在 [video-fonts.css](src/shared/video-fonts.css) 設定該語言的字型。確認四支成片與教學封面後，在 `docs/_data/home.yml` 該語言的 `video_suffix` 填入檔名後綴。省略這個欄位時，該語言的網頁會播放英文版。
 

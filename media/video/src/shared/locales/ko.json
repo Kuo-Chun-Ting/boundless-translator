@@ -1,0 +1,18 @@
+{
+  "select_text_to_translate": "번역할 텍스트 선택",
+  "take_screenshot_to_translate": "번역할 영역 캡처",
+  "hover_to_translate": "단어에 마우스를 올려 번역",
+  "select_sentence_to_translate": "문장을 선택해 번역",
+  "open_dictionary": "사전 열기",
+  "dictionary_definitions_note": "Mac 내장 사전에서\n단어 뜻 확인",
+  "pin_window": "윈도우 고정",
+  "switch_apps": "다른 앱으로 전환",
+  "unpin_to_close": "고정을 해제하고 닫기",
+  "first_time_setup": "처음 설정하기",
+  "choose_languages": "번역 언어 선택",
+  "allow_accessibility": "손쉬운 사용 허용",
+  "allow_screen_recording": "화면 기록 허용",
+  "selected_text_title": "선택한 텍스트 번역",
+  "screenshot_title": "스크린샷 번역",
+  "brand_tagline": "어떤 앱이나 웹사이트에서든 번역하세요."
+}

@@ -1,0 +1,18 @@
+{
+  "select_text_to_translate": "Chọn văn bản để dịch",
+  "take_screenshot_to_translate": "Chụp vùng cần dịch",
+  "hover_to_translate": "Di chuột lên từ để dịch",
+  "select_sentence_to_translate": "Chọn câu để dịch",
+  "open_dictionary": "Mở từ điển",
+  "dictionary_definitions_note": "Tra nghĩa của từ bằng\ntừ điển có sẵn trên Mac",
+  "pin_window": "Ghim cửa sổ",
+  "switch_apps": "Chuyển ứng dụng",
+  "unpin_to_close": "Bỏ ghim để đóng",
+  "first_time_setup": "Thiết lập lần đầu",
+  "choose_languages": "Chọn ngôn ngữ dịch",
+  "allow_accessibility": "Cấp quyền Trợ năng",
+  "allow_screen_recording": "Cho phép ghi màn hình",
+  "selected_text_title": "Dịch văn bản đã chọn",
+  "screenshot_title": "Dịch ảnh chụp màn hình",
+  "brand_tagline": "Dịch ngay trong mọi ứng dụng và trên mọi trang web."
+}

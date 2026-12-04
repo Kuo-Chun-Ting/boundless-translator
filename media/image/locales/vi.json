@@ -1,0 +1,14 @@
+{
+  "selected_text_title": "Dịch văn bản đã chọn",
+  "selected_text_description": "Chọn văn bản trong ứng dụng bất kỳ rồi nhấn phím tắt để dịch.",
+  "screenshot_title": "Dịch ảnh chụp màn hình",
+  "screenshot_description": "Nếu không chọn được văn bản, hãy chụp phần màn hình cần dịch.",
+  "take_screenshot": "Chụp màn hình",
+  "hover_over_word": "Di chuột lên một từ",
+  "select_phrase": "Chọn một cụm từ",
+  "dictionary_title": "Tra từ điển",
+  "dictionary_description": "Tra nghĩa của từ bằng từ điển có sẵn trên macOS.",
+  "dictionary_definitions_note": "Xem nghĩa trong từ điển\ncó sẵn trên máy Mac.",
+  "settings_title": "Cài đặt",
+  "settings_description": "Thay đổi ngôn ngữ và phím tắt dùng để dịch."
+}

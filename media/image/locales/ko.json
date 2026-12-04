@@ -1,0 +1,14 @@
+{
+  "selected_text_title": "선택한 텍스트 번역",
+  "selected_text_description": "어떤 앱에서든 텍스트를 선택하고 단축키를 눌러 번역하세요.",
+  "screenshot_title": "스크린샷 번역",
+  "screenshot_description": "텍스트를 선택할 수 없을 때는 스크린샷을 찍어 번역하세요.",
+  "take_screenshot": "스크린샷 찍기",
+  "hover_over_word": "단어 위에 마우스 올리기",
+  "select_phrase": "구절 선택하기",
+  "dictionary_title": "사전에서 찾기",
+  "dictionary_description": "macOS 내장 사전에서 단어의 뜻을 찾아보세요.",
+  "dictionary_definitions_note": "Mac 내장 사전에서 뜻 확인하기",
+  "settings_title": "설정",
+  "settings_description": "번역에 사용할 언어와 단축키를 변경하세요."
+}

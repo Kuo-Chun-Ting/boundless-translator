@@ -100,3 +100,55 @@ ja:
   dictionary_summary: 原文の単語を選んで本のアイコンをクリックすると、Macの辞書で意味を調べられます。
   pin_summary: ピンをクリックすると、ほかのアプリに切り替えても訳文が表示されたままになります。
   shortcuts_summary: 「設定」で変更したいショートカットをクリックし、新しいキーの組み合わせを押します。
+ko:
+  language: 한국어
+  video_suffix: -ko
+  image_suffix: -ko
+  dark_mode: 다크 모드
+  play: 재생
+  lang_label: 언어
+  nav: 사이트 메뉴
+  skip: 본문으로 건너뛰기
+  setup: 시작하기
+  support: 지원
+  requirements: 시스템 요구 사항
+  privacy: 개인정보 처리방침
+  description: Mac에서 텍스트를 선택하거나 화면을 캡처해 번역하세요. 창을 바꾸거나 복사해서 붙여넣을 필요가 없습니다.
+  download: App Store에서 다운로드
+  features: 기능
+  selected: 선택한 텍스트 번역
+  screenshot: 스크린샷 번역
+  dictionary: 사전
+  pin: 윈도우 고정
+  shortcuts: 단축키 변경
+  selected_summary: 사용 중인 앱에서 텍스트를 선택하고 단축키를 누르면 번역됩니다.
+  screenshot_summary: 텍스트를 선택할 수 없을 때는 단축키를 누르고 번역할 영역을 드래그하세요.
+  dictionary_summary: 원문에서 단어를 선택하고 책 아이콘을 클릭하면 Mac 사전에서 뜻을 찾아볼 수 있습니다.
+  pin_summary: 핀을 클릭하면 다른 앱으로 전환해도 번역 창이 열려 있습니다.
+  shortcuts_summary: 설정에서 바꾸려는 단축키를 클릭하고 새 키 조합을 누르세요.
+vi:
+  language: Tiếng Việt
+  video_suffix: -vi
+  image_suffix: -vi
+  dark_mode: Chế độ tối
+  play: Phát
+  lang_label: Ngôn ngữ
+  nav: Điều hướng trang
+  skip: Chuyển đến nội dung
+  setup: Bắt đầu
+  support: Hỗ trợ
+  requirements: Yêu cầu hệ thống
+  privacy: Chính sách quyền riêng tư
+  description: Chọn văn bản hoặc chụp một vùng màn hình để dịch ngay trên máy Mac. Bạn không cần chuyển cửa sổ hay sao chép rồi dán.
+  download: Tải về trên App Store
+  features: Tính năng
+  selected: Dịch văn bản đã chọn
+  screenshot: Dịch ảnh chụp màn hình
+  dictionary: Từ điển
+  pin: Ghim cửa sổ
+  shortcuts: Tùy chỉnh phím tắt
+  selected_summary: Chọn văn bản trong ứng dụng bạn đang dùng rồi nhấn phím tắt để dịch.
+  screenshot_summary: Nếu không chọn được văn bản, hãy nhấn phím tắt rồi kéo để chọn vùng cần dịch.
+  dictionary_summary: Chọn một từ trong văn bản gốc rồi bấm vào biểu tượng quyển sách để tra từ điển trên máy Mac.
+  pin_summary: Bấm vào biểu tượng ghim để giữ cửa sổ bản dịch mở khi chuyển sang ứng dụng khác.
+  shortcuts_summary: Trong phần Cài đặt, bấm vào phím tắt muốn đổi rồi nhấn tổ hợp phím mới.
