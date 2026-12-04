@@ -1,77 +1,24 @@
 import type { Lang } from "../shared/locales";
 import timeline from "./timeline.json";
 import { Video } from "@remotion/media";
-import {
-  AbsoluteFill,
-  Freeze,
-  Img,
-  interpolate,
-  Sequence,
-  staticFile,
-  useCurrentFrame,
-} from "remotion";
-
-type Cue = {
-  art: string;
-  from: number;
-  until: number;
-  left: number | "center";
-  top: number;
-};
-
-// Clip-local frames. Artwork text and keycaps are editable in prepare/footage/cues.json.
-const cues: Record<string, Cue[]> = {
-  "03": [
-    { art: "select", from: 14, until: 106, left: 444, top: 284 },
-    { art: "retry", from: 468, until: 543, left: 446, top: 284 },
-    { art: "lookup", from: 582, until: 648, left: 960, top: 406 },
-  ],
-  "05": [{ art: "capture", from: 128, until: 162, left: 820, top: 302 }],
-  "07": [
-    { art: "capture", from: 2, until: 66, left: 812, top: 302 },
-    { art: "hint", from: 141, until: 300, left: "center", top: 644 },
-  ],
-  "08": [
-    { art: "hover", from: -3, until: 72, left: 734, top: 622 },
-    { art: "drag", from: 103, until: 172, left: 452, top: 618 },
-  ],
-};
+import { AbsoluteFill, Freeze, Img, Sequence, staticFile } from "remotion";
 
 const artwork = (lang: Lang, name: string) => staticFile(`media/setup/${lang}/${name}.png`);
 
-function Hint({ cue, lang }: { cue: Cue; lang: Lang }) {
-  const frame = useCurrentFrame();
-  const duration = cue.until - cue.from;
-  const opacity = interpolate(
-    frame,
-    [0, 5, duration - 6, duration],
-    [0, 1, 1, 0],
-  );
-  return (
-    <Img
-      src={artwork(lang, cue.art)}
-      style={{
-        position: "absolute",
-        top: cue.top,
-        opacity,
-        left: cue.left === "center" ? "50%" : cue.left,
-        transform:
-          cue.left === "center"
-            ? "translateX(round(down, -50%, 2px))"
-            : undefined,
-      }}
-    />
-  );
-}
+type Hold = { at: number; frames: number };
 
-// The paragraph hold fills the difference between the live clip and its edited length.
-const passage = timeline.find((part) => part.hold)!;
-const holdFrom = passage.hold!.at;
-const holdFrames = passage.frames - passage.hold!.sourceFrames;
+// A hold freezes the frame before source frame `at` so the current step's subtitle stays
+// readable. Times here, in steps.json and in the audio cue sheet are source frames.
+const holdsOf = (id: string): Hold[] =>
+  timeline.find((part) => part.id === id)?.holds ?? [];
 
+const outputFrame = (id: string, source: number) =>
+  source + holdsOf(id).reduce((sum, hold) => sum + (source >= hold.at ? hold.frames : 0), 0);
+
+// Source frames where the dictionary cover appears.
 const veils: Record<string, { from: number; left: number; top: number }> = {
   "03": { from: 724, left: 920, top: 484 },
-  "08": { from: 281 + holdFrames, left: 686, top: 650 },
+  "08": { from: 281, left: 686, top: 650 },
 };
 
 function Clip({ id, trimBefore = 0 }: { id: string; trimBefore?: number }) {
@@ -85,45 +32,47 @@ function Clip({ id, trimBefore = 0 }: { id: string; trimBefore?: number }) {
   );
 }
 
+function HeldClip({ id }: { id: string }) {
+  const holds = holdsOf(id);
+  const frames = timeline.find((part) => part.id === id)!.frames;
+  const sourceFrames = frames - holds.reduce((sum, hold) => sum + hold.frames, 0);
+  const pieces = [];
+  let source = 0;
+  for (const hold of holds) {
+    pieces.push(
+      <Sequence key={`play-${source}`} from={outputFrame(id, source)} durationInFrames={hold.at - source}>
+        <Clip id={id} trimBefore={source} />
+      </Sequence>,
+      <Sequence
+        key={`hold-${hold.at}`}
+        from={outputFrame(id, hold.at) - hold.frames}
+        durationInFrames={hold.frames}
+        name="Hold"
+      >
+        <Freeze frame={0}>
+          <Clip id={id} trimBefore={hold.at - 1} />
+        </Freeze>
+      </Sequence>,
+    );
+    source = hold.at;
+  }
+  if (source < sourceFrames) {
+    pieces.push(
+      <Sequence key={`play-${source}`} from={outputFrame(id, source)}>
+        <Clip id={id} trimBefore={source} />
+      </Sequence>,
+    );
+  }
+  return <>{pieces}</>;
+}
+
 export function Recording({ id, lang }: { id: string; lang: Lang }) {
   const veil = veils[id];
   return (
     <AbsoluteFill style={{ backgroundColor: "black" }}>
-      {id === passage.id ? (
-        <>
-          <Sequence durationInFrames={holdFrom}>
-            <Clip id={id} />
-          </Sequence>
-          {holdFrames > 0 && (
-            <Sequence
-              from={holdFrom}
-              durationInFrames={holdFrames}
-              name="Hold translated passage"
-            >
-              <Freeze frame={0}>
-                <Clip id={id} trimBefore={holdFrom - 1} />
-              </Freeze>
-            </Sequence>
-          )}
-          <Sequence from={holdFrom + holdFrames}>
-            <Clip id={id} trimBefore={holdFrom} />
-          </Sequence>
-        </>
-      ) : (
-        <Clip id={id} />
-      )}
-      {cues[id]?.map((cue) => (
-        <Sequence
-          key={cue.from}
-          from={cue.from}
-          durationInFrames={cue.until - cue.from}
-          name={cue.art}
-        >
-          <Hint cue={cue} lang={lang} />
-        </Sequence>
-      ))}
+      <HeldClip id={id} />
       {veil ? (
-        <Sequence from={veil.from} name="Dictionary cover">
+        <Sequence from={outputFrame(id, veil.from)} name="Dictionary cover">
           <Img
             src={artwork(lang, `dictionary-${id}`)}
             style={{ position: "absolute", top: veil.top, left: veil.left }}

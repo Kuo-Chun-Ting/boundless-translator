@@ -1,9 +1,15 @@
 {% assign t = site.data.home[page.lang] %}
 {% assign asset = '/assets/first-time-setup' | append: t.video_suffix %}
+{% assign subtitles = asset | append: '.vtt' %}
+{% assign has_subtitles = site.static_files | where: "path", subtitles | first %}
 <div class="demo-player">
 <video id="setup-video" controls playsinline preload="metadata" width="1920" height="1080"
        aria-label="{{ include.title }}" poster="{{ asset | append: '.jpg' | relative_url }}"
-       src="{{ asset | append: '.mp4' | relative_url }}"></video>
+       src="{{ asset | append: '.mp4' | relative_url }}">
+{%- if has_subtitles %}
+<track kind="subtitles" srclang="{{ page.lang }}" label="{{ t.language }}" src="{{ subtitles | relative_url }}" default>
+{%- endif %}
+</video>
 <button type="button" hidden aria-label="{{ t.play }} {{ include.title }}"><span aria-hidden="true">▶</span></button>
 </div>
 <script defer src="{{ '/assets/setup-video.js' | relative_url }}?v={{ site.time | date: '%s' }}"></script>

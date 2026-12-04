@@ -22,7 +22,7 @@ SCREEN = "screenshot translation permission setting.mov"
 CLIPS = [
     ("01", "language setting.mov", 0, 10.02, language_masks()),
     ("03", "selected translation permission setting.mov", 0, 26.43, accessibility_masks()),
-    ("05", SCREEN, 4.05, 12.5, screen_recording_masks(25.6)),
+    ("05", SCREEN, 8.45, 12.5, screen_recording_masks(25.6)),
     ("06", SCREEN, 13.3, 25.8, screen_recording_masks(25.16)),
     ("07", SCREEN, 25.8, 35.85, screen_recording_masks(25.6)),
     ("08", SCREEN, 42.05, 53.65, screen_recording_masks(25.6)),
@@ -75,31 +75,14 @@ def prepare_clip(clip):
 
 
 def prepare_artwork(work):
-    cue_file = HERE / "cues.json"
-    renderer = HERE / "CueArtwork.swift"
-    cues = json.loads(cue_file.read_text())
     # These assets control the preview still sampled for the two dictionary covers.
     preview_sources = [VIDEO / "src/Root.tsx", VIDEO / "public/media/preview-selected.mp4"]
     for folder in ("app-store-preview", "shared"):
         preview_sources.extend(p for p in (VIDEO / "src" / folder).rglob("*") if p.is_file())
-    cue_renderer = work / "render-cue"
     for locale in sorted(LOCALES.glob("*.json")):
         lang = locale.stem
         dest = OUTPUT / lang
         dest.mkdir(exist_ok=True)
-        strings = json.loads(locale.read_text())
-        latest = max(p.stat().st_mtime for p in (cue_file, renderer, locale, Path(__file__)))
-        if any(not (dest / f"{name}.png").exists() or
-               (dest / f"{name}.png").stat().st_mtime < latest for name in cues):
-            translated = {name: {**cue, "text": strings[cue["text"]]} for name, cue in cues.items()}
-            if not cue_renderer.exists():
-                subprocess.run(["swiftc", "-module-cache-path", work / "swift-cache", renderer, "-o", cue_renderer],
-                               check=True)
-            source = work / "cues.json"
-            source.write_text(json.dumps(translated, ensure_ascii=False))
-            subprocess.run([cue_renderer, source, work, lang], check=True)
-            for name in cues:
-                (work / f"{name}.png").replace(dest / f"{name}.png")
 
         sizes = [("03", 368, 132), ("08", 356, 156)]
         latest = max(p.stat().st_mtime for p in [*preview_sources, locale, Path(__file__)])

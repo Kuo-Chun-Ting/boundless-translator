@@ -20,19 +20,24 @@ class Sound(NamedTuple):
 
 
 def sounds_for_part(
-    start_frame: int, frames: int, cues: dict[str, list[int]], hold: dict | None
+    start_frame: int, frames: int, cues: dict[str, list[int]], holds: list[dict]
 ) -> Iterator[Sound]:
+    # Cue times are on the source recording; each earlier hold delays them.
+    def delay(source_frame):
+        return sum(hold["frames"] for hold in holds if source_frame >= hold["at"])
+
     def output_frame(source_frame):
-        if hold and source_frame >= hold["at"]:
-            return source_frame + frames - hold["sourceFrames"]
-        return source_frame
+        return source_frame + delay(source_frame)
+
+    def output_ms(source_ms):
+        return source_ms + round(delay(source_ms * FPS / 1000) * 1000 / FPS)
 
     start_ms = round(start_frame * 1000 / FPS)
-    for ms in cues.get("shortcutMs", []):
+    for ms in map(output_ms, cues.get("shortcutMs", [])):
         if ms < frames * 1000 / FPS:
             for index, gain in enumerate((0.375, 0.350, 0.375)):
                 yield Sound(start_ms + ms + 55 * index, f"ui/key-{index + 1}.wav", gain)
-    for ms in cues.get("shutterMs", []):
+    for ms in map(output_ms, cues.get("shutterMs", [])):
         if ms < frames * 1000 / FPS:
             yield Sound(start_ms + ms, "ui/shutter-cc0.wav", 0.224)
     for source in cues.get("cardFrames", []):
@@ -80,7 +85,7 @@ def main() -> None:
     start = 0
     for part in parts:
         frames = part["frames"]
-        sounds.extend(sounds_for_part(start, frames, cue_sheet.get(part["id"], {}), part.get("hold")))
+        sounds.extend(sounds_for_part(start, frames, cue_sheet.get(part["id"], {}), part.get("holds", [])))
         start += frames
 
     destination = PUBLIC / "media/setup/mix.m4a"

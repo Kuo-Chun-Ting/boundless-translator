@@ -42,7 +42,7 @@ npm run render -- my-preview.mp4
 
 ## 影片的語言
 
-英、繁中、簡中的字卡、章節和片尾標語各放在 [locales](src/shared/locales/) 裡的一個 JSON 檔。相同的字卡代號可用在不同影片。例如改 `zh-TW.json` 的 `open_dictionary`，選字、截圖與首次設定教學就會一起用新譯文。音樂署名保留原文。
+英、繁中、簡中的字卡、章節和片尾標語各放在 [locales](src/shared/locales/) 裡的一個 JSON 檔。相同的字卡代號可用在不同影片。例如改 `zh-TW.json` 的 `open_dictionary`，選字和截圖影片就會一起用新譯文。首次設定教學的步驟字幕另放在 `src/first-time-setup/captions/`。音樂署名保留原文。
 
 在本目錄先跑 `./prepare-media.sh`，再用下列指令把單一語言的四支影片另存到 `out/localized/`。語言可填 `en`、`zh-TW` 或 `zh-CN`。
 
@@ -53,7 +53,7 @@ WEBSITE_VIDEO_DIR=out/localized ./render-website.sh pin-window pin 120 zh-TW
 npm run render:setup -- --lang zh-TW
 ```
 
-確認剪點、音效、字卡位置及章節跳轉後，首頁 MP4 放在 `docs/assets/home/`，首次設定的 MP4 和 JPG 放在 `docs/assets/`（皆相對專案根目錄）。英文用原名，中文檔名加上 `-zh-tw` 或 `-zh-cn`。首頁共用三張封面，首次設定的封面依語言輸出。
+確認剪點、音效、字卡位置及章節跳轉後，首頁 MP4 放在 `docs/assets/home/`，首次設定的 MP4、JPG 和字幕 VTT 放在 `docs/assets/`（皆相對專案根目錄）。英文用原名，中文檔名加上 `-zh-tw` 或 `-zh-cn`。首頁共用三張封面，首次設定的封面依語言輸出。
 
 新增語言時，依英文檔補齊代號，並在 [locales.ts](src/shared/locales.ts) 登記語言。需要指定地區字形時，在 [video-fonts.css](src/shared/video-fonts.css) 設定該語言的字型。確認四支成片與教學封面後，在 `docs/_data/home.yml` 該語言的 `video_suffix` 填入檔名後綴。省略這個欄位時，該語言的網頁會播放英文版。
 
@@ -77,16 +77,16 @@ npm run dev
 npm run render:setup -- setup-review.mp4
 ```
 
-成品會另存到 `../assets/recording/setup-review.mp4`。每次請用新檔名。官網「開始使用」頁使用 [first-time-setup.mp4](../../docs/assets/first-time-setup.mp4)，發布時再替換。
+成品會另存到 `../assets/recording/setup-review.mp4`。每次請用新檔名。步驟字幕不燒進畫面：有字幕檔的語言會在影片旁另寫一個同名的 `.vtt`。MP4 放到 `docs/assets/` 後，執行 `python3 update-setup-page.py`，三語的 VTT 和「開始使用」頁的步驟列會一起更新；只改步驟文字或時間時，也只要重跑這支，不必重算 MP4。頁面找到同名 VTT 就會加上字幕軌；字幕外觀與大小在 `docs/assets/site.css` 的 `#setup-video::cue`。官網「開始使用」頁使用 [first-time-setup.mp4](../../docs/assets/first-time-setup.mp4)，發布時再替換。
 
 | 想調整的內容 | 修改位置 |
 | --- | --- |
 | 段落順序、長度與章節名稱 | `src/first-time-setup/timeline.json`。後續段落、音效起點與 MP4 章節會依格數重算。 |
-| 譯文停格時間 | 在時間軸調整 `08` 的 `frames`。超出原始錄影長度的部分就是停格；之後的字典畫面、點擊與片尾會跟著移動。 |
+| 停格 | `src/first-time-setup/timeline.json` 各片段的 `holds`：`at` 是原始錄影的格數，停住它前一格 `frames` 格；`frames` 欄是原始長度加上所有停格。步驟、字典遮蔽與音效都以原始格數記錄，會自動往後移。字幕停留時間不足時，在下一步的起點加停格；若那一格正在播放視窗動畫，改停在該步點擊的前一格。 |
 | 過場標題、出場動畫及品牌片尾 | `src/first-time-setup/Titles.tsx`、`src/first-time-setup/prepare/titles/prepare.py` |
-| 操作提示的文字代號和按鍵 | `src/first-time-setup/prepare/footage/cues.json`。各語言顯示的文字在 `src/shared/locales/`。 |
-| 操作提示的位置、出現時間及字典遮蔽 | `src/first-time-setup/Recording.tsx`。時間以各剪輯片段的第一格為零。 |
-| 原始錄影剪點及個資遮罩 | `src/first-time-setup/prepare/footage/prepare.py`、`src/first-time-setup/prepare/footage/masks.py`。改剪點時，一併核對該段的格數和提示、音效位置。 |
+| 字典遮蔽的位置與出現時間 | `src/first-time-setup/Recording.tsx`。時間是該片段原始錄影的格數。 |
+| 原始錄影剪點及個資遮罩 | `src/first-time-setup/prepare/footage/prepare.py`、`src/first-time-setup/prepare/footage/masks.py`。改剪點時，一併核對該段的格數、步驟字幕和音效位置。 |
+| 步驟字幕與頁面步驟列 | 每一步的起點在 `src/first-time-setup/steps.json`，是該片段原始錄影的格數；字幕顯示到下一步開始，每章最後一步用 `until` 結束。文字在 `src/first-time-setup/captions/<語言>.json`，取自「開始使用」頁已定稿的步驟，三語各一份。字幕和頁面步驟列由 `setup_steps.py` 產生，同一句、同一時間：標籤顯示步驟起點。點步驟列時從起點後 1 毫秒播放，避免 Chrome 同時顯示上一句字幕；每章最後一列的 `data-end` 是字幕結束的時間。官網參考 Netflix 的閱讀速度上限（英文每秒 20 字元，中文每秒 9 字），每句至少停留 5/6 秒。中文採自訂計字方式：略過空白，半形英文字母和數字各算半字，標點（含半形）各算一字；不足時輸出會失敗，並列出太短的句子。教學沒有字卡。 |
 | 點擊、快捷鍵、快門、滑鼠停留音效 | `src/first-time-setup/prepare/audio/cues.json`。配樂、音量與淡入淡出在 `src/first-time-setup/prepare/audio/prepare.py`。 |
 
 改了錄影、提示圖或混音素材後，重新執行 `--prepare-only` 再預覽。完整輸出會自行準備素材。錄影來自 `../assets/recording/` 的三支設定 MOV，字典遮蔽沿用商店預覽畫面。音軌從原始配樂及音效重混，封裝時直接保留產出的 AAC。

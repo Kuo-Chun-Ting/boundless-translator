@@ -8,6 +8,8 @@ import subprocess
 import sys
 from tempfile import TemporaryDirectory
 
+from setup_steps import subtitles
+
 PROJECT = Path(__file__).resolve().parent
 SETUP = PROJECT / "src/first-time-setup"
 DESTINATION = PROJECT.parent / "assets/recording"
@@ -51,11 +53,12 @@ def check_recording_lengths(parts):
             "ffprobe", "-v", "error", "-select_streams", "v:0", "-show_entries",
             "stream=nb_frames", "-of", "csv=p=0", proxy,
         ]))
-        hold = part.get("hold")
-        expected = hold["sourceFrames"] if hold else part["frames"]
+        holds = part.get("holds", [])
+        expected = part["frames"] - sum(hold["frames"] for hold in holds)
         if actual != expected:
             raise ValueError(f"{proxy.name} contains {actual} frames; the timeline expects {expected}.")
-        if hold and (not 0 < hold["at"] < actual or part["frames"] < actual):
+        # A hold may sit after the last frame to freeze it, but not before the first.
+        if any(not 0 < hold["at"] <= actual or hold["frames"] <= 0 for hold in holds):
             raise ValueError(f"Invalid hold in scene {part['id']}.")
 
 
@@ -75,8 +78,10 @@ def main():
         parser.error("Pass an MP4 filename without a directory.")
     output = dest / filename
     poster = output.with_suffix(".jpg") if args.lang else None
+    # Languages with step captions get a WebVTT file beside the film.
+    track = output.with_suffix(".vtt") if (SETUP / "captions" / f"{lang}.json").exists() else None
     if not args.prepare_only and (output == DESTINATION / "first-time-setup.mp4" or output.exists()
-                                  or (poster and poster.exists())):
+                                  or (poster and poster.exists()) or (track and track.exists())):
         parser.error(f"Choose a new filename. {output} or its poster is reserved or already exists.")
     timeline = json.loads((SETUP / "timeline.json").read_text())
     (PROJECT / "out").mkdir(exist_ok=True)
@@ -88,6 +93,8 @@ def main():
     if args.prepare_only:
         return
 
+    # Check reading time before the long render.
+    captions = subtitles(lang) if track else None
     dest.mkdir(parents=True, exist_ok=True)
     with TemporaryDirectory(prefix=".setup-render-", dir=dest) as directory:
         work = Path(directory)
@@ -106,19 +113,26 @@ def main():
             "-c", "copy", "-bsf:v", "h264_metadata=transfer_characteristics=13",
             "-color_trc", "iec61966-2-1", "-movflags", "+faststart", candidate,
         ], check=True)
+        still = work / "poster.jpg"
         if poster:
-            still = work / "poster.jpg"
             subprocess.run([
                 "ffmpeg", "-v", "error", "-i", candidate, "-vf", "select=eq(n\\,30),scale=1280:720",
                 "-frames:v", "1", "-q:v", "3", still,
             ], check=True)
-        os.link(candidate, output)  # Atomic and fails if another render created the same name.
-        if poster:
-            try:
-                os.link(still, poster)
-            except OSError:
-                output.unlink()
-                raise
+        if track:
+            (work / "captions.vtt").write_text(captions)
+        # Each link is atomic and fails if another render created the same name. If one fails,
+        # remove what this run already published so the same filename can be retried.
+        published = []
+        try:
+            for source, target in ((candidate, output), (work / "captions.vtt", track), (still, poster)):
+                if target:
+                    os.link(source, target)
+                    published.append(target)
+        except OSError:
+            for target in published:
+                target.unlink()
+            raise
     print(output)
 
 

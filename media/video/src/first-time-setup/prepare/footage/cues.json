@@ -1,9 +1,0 @@
-{
-  "select": {"text": "select_text_to_translate", "keys": ["⌘", "⇧", "1"]},
-  "retry": {"text": "select_text_again", "keys": ["⌘", "⇧", "1"]},
-  "lookup": {"text": "open_dictionary", "keys": []},
-  "capture": {"text": "capture_region", "keys": ["⌘", "⇧", "2"]},
-  "hint": {"text": "recognition_model_hint", "keys": []},
-  "hover": {"text": "hover_to_translate", "keys": []},
-  "drag": {"text": "drag_to_translate_passage", "keys": []}
-}

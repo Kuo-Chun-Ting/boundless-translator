@@ -88,6 +88,10 @@ h1, h2, h3 { color: var(--ink); font-weight: 700; letter-spacing: var(--tracking
 .setup-steps summary { display: flex; align-items: center; gap: 10px; }
 .setup-steps button { font: 500 .8rem/1 ui-monospace, monospace; color: var(--link); background: var(--surface); border: 1px solid var(--line); border-radius: 999px; padding: 6px 10px; cursor: pointer; }
 .setup-steps button:hover { border-color: var(--link); }
+/* Subtitles grow with the player, full screen included, at YouTube's size: 16 px per 360 px of film height.
+   The browser's own size is 5% of that height, so 16 / 360 / 5% = 88.9%. Never below 13 px on a phone. */
+#setup-video::cue { background: rgba(8, 8, 8, .62); color: #e9e9e9; font: 400 max(13px, 88.9%)/1.35 -apple-system, BlinkMacSystemFont, "Helvetica Neue", "PingFang TC", sans-serif; }
+:root:lang(zh-CN) #setup-video::cue { font-family: -apple-system, BlinkMacSystemFont, "Helvetica Neue", "PingFang SC", sans-serif; }
 
 @media (max-width: 600px) {
   .site-header { flex-wrap: wrap; gap: 0 18px; padding-block: 12px; }
@@ -102,6 +106,19 @@ h1, h2, h3 { color: var(--ink); font-weight: 700; letter-spacing: var(--tracking
 .setup-steps li::before { content: counter(step); position: absolute; left: 0; top: .15em; display: grid; place-items: center; width: 26px; height: 26px; border-radius: 50%; background: color-mix(in srgb, var(--link) 12%, var(--surface)); color: var(--link); font-size: .8rem; font-weight: 700; line-height: 1; }
 .setup-steps li:not(:last-child)::after { content: ""; position: absolute; left: 12.5px; top: calc(.15em + 30px); bottom: calc(4px - .15em); width: 1px; background: color-mix(in srgb, var(--link) 30%, var(--line)); }
 .setup-steps li:last-child { padding-bottom: 4px; }
+/* Steps that seek the film: the whole row is the button; the playing step lights up. */
+.setup-steps li:has(> .row) { padding-bottom: 6px; }
+.setup-steps li:has(> .row)::before { top: .55em; transition: background .2s, color .2s; }
+.setup-steps li:has(> .row)::after { top: calc(.55em + 30px); }
+.setup-steps .row { all: unset; box-sizing: border-box; display: flex; align-items: center; gap: 12px; width: calc(100% + 10px); padding: 5px 6px 5px 10px; margin-left: -10px; border-radius: 10px; cursor: pointer; color: var(--body); font: inherit; line-height: 1.6; }
+.setup-steps .row .text { flex: 1; }
+.setup-steps .row .time { flex: none; font: 500 .8rem/1 ui-monospace, monospace; color: var(--link); border: 1px solid var(--line); border-radius: 999px; padding: 6px 10px; transition: background .2s, color .2s, border-color .2s; }
+.setup-steps .row:hover { background: color-mix(in srgb, var(--link) 6%, transparent); }
+.setup-steps .row:hover .time { border-color: var(--link); }
+.setup-steps .row:focus-visible { outline: 2px solid var(--link); }
+.setup-steps li.now::before { background: var(--link); color: var(--surface); }
+.setup-steps li.now .row { background: color-mix(in srgb, var(--link) 10%, transparent); color: var(--ink); }
+.setup-steps li.now .time { background: var(--link); border-color: var(--link); color: var(--surface); }
 
 /* Open cards: divider under the title. FAQ answers are quieter than questions.
    .labels: a list of bold labels with descriptions, in two columns. */

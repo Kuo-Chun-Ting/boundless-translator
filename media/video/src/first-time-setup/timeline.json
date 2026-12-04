@@ -1,12 +1,12 @@
 [
   {"id": "00", "frames": 60, "chapter": "choose_languages"},
-  {"id": "01", "frames": 301, "name": "Language preferences"},
+  {"id": "01", "frames": 328, "name": "Language preferences", "holds": [{"at": 80, "frames": 27}]},
   {"id": "02", "frames": 60, "chapter": "allow_accessibility"},
-  {"id": "03", "frames": 793, "name": "Selected text and dictionary"},
+  {"id": "03", "frames": 918, "name": "Selected text and dictionary", "holds": [{"at": 165, "frames": 27}, {"at": 228, "frames": 42}, {"at": 288, "frames": 11}, {"at": 356, "frames": 4}, {"at": 440, "frames": 41}]},
   {"id": "04", "frames": 60, "chapter": "allow_screen_recording"},
-  {"id": "05", "frames": 253, "name": "Request recording permission"},
-  {"id": "06", "frames": 375, "name": "Grant permission and reopen"},
+  {"id": "05", "frames": 248, "name": "Request recording permission", "holds": [{"at": 32, "frames": 60}, {"at": 72, "frames": 36}, {"at": 121, "frames": 31}]},
+  {"id": "06", "frames": 440, "name": "Grant permission and reopen", "holds": [{"at": 59, "frames": 12}, {"at": 120, "frames": 10}, {"at": 159, "frames": 43}]},
   {"id": "07", "frames": 302, "name": "Capture and prepare recognition"},
-  {"id": "08", "frames": 388, "name": "Hover, select and open dictionary", "hold": {"at": 189, "sourceFrames": 343}},
+  {"id": "08", "frames": 388, "name": "Hover, select and open dictionary", "holds": [{"at": 189, "frames": 45}]},
   {"id": "09", "frames": 45, "name": "Credits"}
 ]
