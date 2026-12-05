@@ -7,6 +7,9 @@
 <html lang="{{ page.lang }}">
   <head>
     <meta charset="utf-8">
+    {% if page.url == '/' %}
+    <meta name="google-site-verification" content="IUM8DDwetDx_dlDSEnPbWgYDcJGZBKoArckpkAAPnQM" />
+    {% endif %}
     <meta name="viewport" content="width=device-width, initial-scale=1">
     <meta name="description" content="{% if page.kind == 'home' %}{{ t.description | escape }}{% else %}{{ page.title | escape }} · {{ site.title }}{% endif %}">
     <link rel="icon" href="{{ '/assets/home/ghost.png' | relative_url }}">
