@@ -2,6 +2,7 @@ title: Boundless Translator
 description: Privacy policy and support
 url: https://kuo-chun-ting.github.io
 baseurl: /boundless-translator
+ga4_measurement_id: G-ZFRRBDYJFV
 exclude:
   - Gemfile
   - Gemfile.lock

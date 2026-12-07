@@ -9,6 +9,11 @@ en:
   support: Support
   requirements: System Requirements
   privacy: Privacy Policy
+  analytics_title: Website analytics
+  analytics_prompt: May we use Google Analytics cookies to help improve this website?
+  analytics_allow: "Allow"
+  analytics_decline: "Decline"
+  analytics_settings: "Analytics settings"
   description: Translate without switching windows or copying and pasting. Select text or take a screenshot on your Mac.
   download: Download on the App Store
   selected: Selected Text Translation
@@ -35,6 +40,11 @@ zh-TW:
   support: 支援
   requirements: 系統需求
   privacy: 隱私權政策
+  analytics_title: 網站統計
+  analytics_prompt: 可以使用 Google Analytics Cookie 改善網站嗎？
+  analytics_allow: "同意"
+  analytics_decline: "拒絕"
+  analytics_settings: "網站統計設定"
   description: 不用切換視窗，也不用複製貼上，在 Mac 上選取文字或截圖就能翻譯。
   download: 在 App Store 下載
   selected: 選字翻譯
@@ -61,6 +71,11 @@ zh-CN:
   support: 支持
   requirements: 系统要求
   privacy: 隐私政策
+  analytics_title: 网站统计
+  analytics_prompt: 可以使用 Google Analytics Cookie 来改进网站吗？
+  analytics_allow: "同意"
+  analytics_decline: "拒绝"
+  analytics_settings: "网站统计设置"
   description: 无需切换窗口，也无需复制粘贴，在 Mac 上选中文字或截图就能翻译。
   download: 在 App Store 下载
   selected: 选词翻译
@@ -87,6 +102,11 @@ ja:
   support: サポート
   requirements: システム要件
   privacy: プライバシーポリシー
+  analytics_title: アクセス解析
+  analytics_prompt: サイト改善のため、Google アナリティクスの Cookie を使用してもよろしいですか？
+  analytics_allow: "同意する"
+  analytics_decline: "拒否する"
+  analytics_settings: "アクセス解析の設定"
   description: Macでテキストを選ぶか、スクリーンショットを撮ると翻訳できます。ウインドウの切り替えもコピー＆ペーストも不要です。
   download: App Storeからダウンロード
   features: 機能
@@ -113,6 +133,11 @@ ko:
   support: 지원
   requirements: 시스템 요구 사항
   privacy: 개인정보 처리방침
+  analytics_title: 방문 통계
+  analytics_prompt: 사이트 개선을 위해 Google 애널리틱스 쿠키를 사용해도 될까요?
+  analytics_allow: "동의"
+  analytics_decline: "거부"
+  analytics_settings: "방문 통계 설정"
   description: Mac에서 텍스트를 선택하거나 화면을 캡처해 번역하세요. 창을 바꾸거나 복사해서 붙여넣을 필요가 없습니다.
   download: App Store에서 다운로드
   features: 기능
@@ -139,6 +164,11 @@ vi:
   support: Hỗ trợ
   requirements: Yêu cầu hệ thống
   privacy: Chính sách quyền riêng tư
+  analytics_title: Thống kê truy cập
+  analytics_prompt: Bạn có cho phép dùng cookie của Google Analytics để cải thiện trang web này không?
+  analytics_allow: "Cho phép"
+  analytics_decline: "Từ chối"
+  analytics_settings: "Cài đặt thống kê"
   description: Chọn văn bản hoặc chụp một vùng màn hình để dịch ngay trên máy Mac. Bạn không cần chuyển cửa sổ hay sao chép rồi dán.
   download: Tải về trên App Store
   features: Tính năng
@@ -165,6 +195,11 @@ th:
   support: บริการช่วยเหลือ
   requirements: ความต้องการของระบบ
   privacy: นโยบายความเป็นส่วนตัว
+  analytics_title: สถิติเข้าชมเว็บไซต์
+  analytics_prompt: อนุญาตให้ใช้คุกกี้ของ Google Analytics เพื่อปรับปรุงเว็บไซต์นี้ไหม
+  analytics_allow: "อนุญาต"
+  analytics_decline: "ปฏิเสธ"
+  analytics_settings: "ตั้งค่าการเก็บสถิติ"
   description: เลือกข้อความหรือจับภาพหน้าจอเพื่อแปลบน Mac ได้เลย โดยไม่ต้องสลับหน้าต่างหรือคัดลอกแล้ววาง
   download: ดาวน์โหลดบน App Store
   features: คุณสมบัติ
@@ -191,6 +226,11 @@ fr:
   support: Assistance
   requirements: Configuration requise
   privacy: Politique de confidentialité
+  analytics_title: Statistiques du site
+  analytics_prompt: Acceptez-vous les cookies de Google Analytics pour nous aider à améliorer ce site ?
+  analytics_allow: "Accepter"
+  analytics_decline: "Refuser"
+  analytics_settings: "Réglages des statistiques"
   description: Sur votre Mac, traduisez une sélection de texte ou une capture d’écran sans changer de fenêtre ni faire de copier-coller.
   download: Télécharger dans le Mac App Store
   features: Fonctionnalités

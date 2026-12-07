@@ -2,16 +2,20 @@
 layout: page
 kind: privacy
 title: Privacy Policy
-lead: Effective September 11, 2026 · Last updated October 18, 2026
+lead: Effective September 11, 2026 · Last updated December 7, 2026
 lang: en
 permalink: /en/privacy/
 ---
 
 - No account required
 - Your text, screenshots and translations are not collected
-- No ads, tracking or analytics
+- No ads, tracking or analytics in the Mac app
 - Text recognition happens on your Mac
 {: .highlights}
+
+## Website analytics
+
+If you allow analytics, this website uses Google Analytics 4. Google receives the addresses of pages you visit, how you arrived and external links you click, including the App Store link. Google also receives device and browser information and estimates your approximate location from your IP address. Analytics cookies help distinguish visits. The site remembers your choice in this browser. You can change it at any time in **Analytics settings** at the bottom of any page.
 
 ## Data Collection
 

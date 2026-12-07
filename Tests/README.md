@@ -13,6 +13,9 @@ Run these commands from the repository root. Public entries live in `Scripts/`; 
 | `Scripts/run_script_tests.sh` | Shell orchestration and Xcode project checks, without real publishing |
 | `Scripts/run_release_tests.sh` | Build/notarize a DMG, then verify the package and launch an installed copy |
 | `Scripts/verify.sh` | Run all eight entries and report every failed or unavailable level |
+| `node --test Tests/Website/AnalyticsConsent.test.cjs` | Consent, withdrawal, preview isolation and desktop/mobile layout in Chrome. Uses Playwright from `media/image` and a local production Jekyll build. |
+
+For the consent tests, use the Ruby/Bundler environment from the website preview script and build with `JEKYLL_ENV=production bundle exec jekyll build --source docs --destination Build/Website/GA4Review` from the repository root. Install the existing Playwright dependency with `npm ci --prefix media/image` if needed. The tests intercept all browser requests, including the Google tag.
 
 Production code changes require Unit and Component before delivery. Test-only changes run only the changed levels; GUI/E2E run the changed cases. Shared test tools require affected groups, and script changes require their Shell tests. Other levels run on request. See [project workflow](../AGENTS.md). No entry uploads to App Store Connect.
 

@@ -2,16 +2,20 @@
 layout: page
 kind: privacy
 title: Chính sách quyền riêng tư
-lead: Có hiệu lực từ ngày 11 tháng 9 năm 2026 · Cập nhật lần cuối ngày 18 tháng 10 năm 2026
+lead: Có hiệu lực từ ngày 11 tháng 9 năm 2026 · Cập nhật lần cuối ngày 7 tháng 12 năm 2026
 lang: vi
 permalink: /vi/privacy/
 ---
 
 - Không cần tài khoản
 - Không thu thập văn bản, ảnh chụp màn hình hay bản dịch của bạn
-- Không quảng cáo, theo dõi hay phân tích lượt sử dụng
+- Ứng dụng Mac không có quảng cáo, theo dõi hay phân tích lượt sử dụng
 - Nhận dạng văn bản ngay trên máy Mac
 {: .highlights}
+
+## Thống kê lượt truy cập trang web
+
+Trang web chỉ dùng Google Analytics 4 khi bạn đồng ý. Google nhận địa chỉ các trang bạn xem, nguồn truy cập và các liên kết ngoài bạn nhấp vào, bao gồm liên kết App Store. Google cũng nhận thông tin về thiết bị và trình duyệt, đồng thời ước tính vị trí gần đúng từ địa chỉ IP của bạn. Cookie giúp phân biệt các lượt truy cập. Lựa chọn của bạn được lưu trong trình duyệt này. Bạn có thể thay đổi bất cứ lúc nào trong mục “Cài đặt thống kê” ở cuối mỗi trang.
 
 ## Thu thập dữ liệu
 

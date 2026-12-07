@@ -2,16 +2,20 @@
 layout: page
 kind: privacy
 title: Politique de confidentialité
-lead: En vigueur depuis le 11 septembre 2026 · Mise à jour le 18 octobre 2026
+lead: En vigueur depuis le 11 septembre 2026 · Mise à jour le 7 décembre 2026
 lang: fr
 permalink: /fr/privacy/
 ---
 
 - Aucun compte à créer
 - Aucune collecte de vos textes, captures d’écran ou traductions
-- Ni publicité, ni suivi, ni mesure d’audience
+- L’app Mac ne contient ni publicité, ni suivi, ni mesure d’audience
 - Reconnaissance du texte sur votre Mac
 {: .highlights}
+
+## Statistiques du site
+
+Si vous donnez votre accord, ce site utilise Google Analytics 4. Google reçoit les adresses des pages consultées, la provenance des visites et les liens externes sur lesquels vous cliquez, dont celui vers l’App Store. Google reçoit aussi des informations sur votre appareil et votre navigateur et estime votre position approximative à partir de votre adresse IP. Des cookies permettent de distinguer les visites. Votre choix est conservé dans ce navigateur. Vous pouvez le modifier à tout moment dans les « Réglages des statistiques » au bas de chaque page.
 
 ## Collecte de données
 
