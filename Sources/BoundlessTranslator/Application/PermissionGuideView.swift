@@ -39,7 +39,7 @@ struct PermissionGuideView: View {
             // open and its button keeps the Return key.
             Link(
                 localization.string("permission.setupVideo"),
-                destination: WebsiteLink.setupGuide.url(languageIdentifier: localization.languageIdentifier)
+                destination: WebsiteLink.setupGuide.url
             )
             .font(.callout)
             .accessibilityIdentifier("permissionGuide.setupVideo")

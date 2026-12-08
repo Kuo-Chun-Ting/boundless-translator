@@ -71,6 +71,7 @@
         <a href="mailto:halila@me.com">halila@me.com</a>
       </nav>
     </footer>
+    <script defer src="{{ '/assets/app-link.js' | relative_url }}?v={{ version }}"></script>
     <script defer src="{{ '/assets/analytics-consent.js' | relative_url }}?v={{ version }}"></script>
     {% unless page.kind == 'privacy' %}<script defer src="{{ '/assets/video-player.js' | relative_url }}"></script>{% endunless %}
   </body>

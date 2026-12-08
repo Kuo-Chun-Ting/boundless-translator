@@ -70,10 +70,6 @@ struct MenuBarView: View {
     }
 
     private func openSupport() {
-        openURL(
-            WebsiteLink.support.url(
-                languageIdentifier: interfaceLanguageSettings.resolvedLanguageIdentifier
-            )
-        )
+        openURL(WebsiteLink.support.url)
     }
 }

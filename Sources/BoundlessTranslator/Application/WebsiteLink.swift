@@ -7,8 +7,7 @@ enum WebsiteLink: String {
 
     static let root = URL(string: "https://kuo-chun-ting.github.io/boundless-translator/")!
 
-    func url(languageIdentifier: String) -> URL {
+    var url: URL {
         Self.root.appending(path: "go/\(rawValue)/", directoryHint: .isDirectory)
-            .appending(queryItems: [URLQueryItem(name: "lang", value: languageIdentifier)])
     }
 }

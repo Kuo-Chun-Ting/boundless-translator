@@ -4,13 +4,13 @@ import Foundation
 let testEnglishLocalization = AppLocalization(languageIdentifier: "en")
 
 @MainActor
-func makeTestInterfaceLanguageSettings(preferredLanguages: [String] = ["en"]) -> InterfaceLanguageSettings {
+func makeTestInterfaceLanguageSettings() -> InterfaceLanguageSettings {
     let suiteName = "InterfaceLanguageComponentTests.\(UUID().uuidString)"
     let defaults = UserDefaults(suiteName: suiteName)!
     defaults.removePersistentDomain(forName: suiteName)
     let settings = InterfaceLanguageSettings(
         defaults: defaults,
-        preferredLanguageIdentifiers: { preferredLanguages }
+        preferredLanguageIdentifiers: { ["en"] }
     )
     defaults.removePersistentDomain(forName: suiteName)
     return settings

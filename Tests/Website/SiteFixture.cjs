@@ -8,8 +8,8 @@ const origin = "https://kuo-chun-ting.github.io";
 const base = "/boundless-translator/";
 
 // Serve the real Jekyll output from disk. Intercept every request, including the Google tag.
-async function openSite(browser, t, { host = origin, javaScriptEnabled = true } = {}) {
-  const context = await browser.newContext({ reducedMotion: "reduce", javaScriptEnabled });
+async function openSite(browser, t, { host = origin, javaScriptEnabled = true, locale = "en-US" } = {}) {
+  const context = await browser.newContext({ reducedMotion: "reduce", javaScriptEnabled, locale });
   t.after(() => context.close());
   const tagLoads = [];
   await context.route("**/*", async route => {

@@ -127,7 +127,7 @@ struct UsageGuideView: View {
     private var featureDemosLink: some View {
         Link(
             localization.string("usage.featureDemos"),
-            destination: WebsiteLink.featureDemos.url(languageIdentifier: localization.languageIdentifier)
+            destination: WebsiteLink.featureDemos.url
         )
         .fixedSize()
         .accessibilityIdentifier("usageLink.featureDemos")
@@ -136,7 +136,7 @@ struct UsageGuideView: View {
     private var setupGuideLink: some View {
         Link(
             localization.string("usage.setupGuide"),
-            destination: WebsiteLink.setupGuide.url(languageIdentifier: localization.languageIdentifier)
+            destination: WebsiteLink.setupGuide.url
         )
         .fixedSize()
         .accessibilityIdentifier("usageLink.setupGuide")

@@ -3,45 +3,42 @@ import Testing
 @testable import BoundlessTranslator
 
 @Test @MainActor
-func test_websiteLinks_when_pressedInUsageGuide_then_openDemosAndSetupInInterfaceLanguage() async throws {
+func test_websiteLinks_when_pressedInUsageGuide_then_openDemosAndSetup() async throws {
     // Arrange
-    let localization = AppLocalization(languageIdentifier: "ja")
     let guide = UsageGuideView(translationShortcut: .commandShift1, screenshotShortcut: .commandShift2,
-                               localization: localization)
+                               localization: testEnglishLocalization)
 
     // Act & Assert
     try await verifyWebsiteButtons(in: guide, [
-        (localization.string("usage.featureDemos"), "go/features/?lang=ja"),
-        (localization.string("usage.setupGuide"), "go/setup/?lang=ja")
+        (testEnglishLocalization.string("usage.featureDemos"), "go/features/"),
+        (testEnglishLocalization.string("usage.setupGuide"), "go/setup/")
     ])
 }
 
 @Test @MainActor
-func test_websiteLinks_when_pressedInPermissionGuides_then_openSetupInSelectedLanguage() async throws {
+func test_websiteLinks_when_pressedInPermissionGuides_then_openSetup() async throws {
     // Arrange
     let settings = makeTestInterfaceLanguageSettings()
-    settings.languageIdentifier = "zh-Hant-HK"
 
     // Act & Assert
     for permission in [PermissionGuidePermission.accessibility, .screenRecording] {
         let view = PermissionGuideView(configuration: .init(permission: permission),
                                        interfaceLanguageSettings: settings, onContinue: {})
         try await verifyWebsiteButtons(in: view, [
-            (view.localization.string("permission.setupVideo"), "go/setup/?lang=zh-Hant-HK")
+            (view.localization.string("permission.setupVideo"), "go/setup/")
         ])
     }
 }
 
 @Test @MainActor
-func test_websiteLinks_when_pressedInMenuFollowingSystem_then_openSupportInResolvedLanguage() async throws {
+func test_websiteLinks_when_pressedInMenu_then_openSupport() async throws {
     // Arrange
-    let settings = makeTestInterfaceLanguageSettings(preferredLanguages: ["ja"])
-    let localization = AppLocalization(languageIdentifier: "ja")
+    let settings = makeTestInterfaceLanguageSettings()
     let menu = MenuBarView(interfaceLanguageSettings: settings, onShowPreferences: {}, onShowSubscription: nil)
 
     // Act & Assert
     try await verifyWebsiteButtons(in: VStack { menu }, [
-        (localization.string("menu.support"), "go/support/?lang=ja")
+        (testEnglishLocalization.string("menu.support"), "go/support/")
     ])
 }
 
