@@ -93,16 +93,9 @@ Launch that `.app` when testing product behavior. App Sandbox is applied through
 
 ### Tests and full verification
 
-For normal code changes:
+For daily changes, follow the [app and website test rules](AGENTS.md#工作流). See [test commands and case filters](Tests/README.md#selecting-cases).
 
-```sh
-Scripts/run_unit_tests.sh
-Scripts/run_component_tests.sh
-```
-
-GUI, E2E, StoreKit, language support, script and release checks have independent entry points directly under `Scripts/`. See [test commands and requirements](Tests/README.md).
-
-`Scripts/verify.sh` runs **all eight levels**, including real E2E and DMG release verification. It has no partial mode, attempts every level, and returns nonzero if any test fails or is skipped. It can build, notarize and temporarily install a DMG; it does not upload to App Store Connect.
+Before release, manually run the full checks listed in the [test guide](Tests/README.md). `Scripts/verify.sh` runs **all eight levels**, including real E2E and DMG release verification. It has no partial mode, attempts every level, and returns nonzero if any test fails or is skipped. It can build, notarize and temporarily install a DMG; it does not upload to App Store Connect.
 
 Local StoreKit tests temporarily skip on every macOS/Xcode version. Use `Scripts/run_storekit_tests.sh --force` for diagnostics. Under the project’s current StoreKit exception, Verify passes when all other levels pass. See [StoreKit testing](app-store/storekit-testing.md). Actual store purchases still require acceptance in TestFlight.
 
