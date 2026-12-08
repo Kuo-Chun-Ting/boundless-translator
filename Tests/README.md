@@ -15,9 +15,9 @@ Run these commands from the repository root. Public entries live in `Scripts/`; 
 | `Scripts/verify.sh` | Run all eight entries and report every failed or unavailable level |
 | `zsh Tests/Scripts/PreviewWebsiteTests.sh` | Website preview launcher (also included in Verify) |
 | `python3 -m pytest media/video/tests/test_setup_steps.py` | Website tutorial steps and subtitles (run separately from Verify) |
-| `node --test Tests/Website/AnalyticsConsent.test.cjs` | Consent, withdrawal, preview isolation and desktop/mobile layout in Chrome. Uses Playwright from `media/image` and a local production Jekyll build. |
+| `node --test Tests/Website/*.test.cjs` | App language links (including disabled JavaScript), consent, withdrawal, preview isolation and desktop/mobile layout in Chrome. Uses Playwright from `media/image` and a local production Jekyll build. |
 
-For the consent tests, use the Ruby/Bundler environment from the website preview script and build with `JEKYLL_ENV=production bundle exec jekyll build --source docs --destination Build/Website/GA4Review` from the repository root. Install the existing Playwright dependency with `npm ci --prefix media/image` if needed. The tests intercept all browser requests, including the Google tag.
+For the website tests, use the Ruby/Bundler environment from the website preview script and build with `JEKYLL_ENV=production bundle exec jekyll build --source docs --destination Build/Website/GA4Review` from the repository root. Install the existing Playwright dependency with `npm ci --prefix media/image` if needed. The tests intercept all browser requests, including the Google tag.
 
 Subscription tests construct subscribed and unsubscribed states directly. App Store archiving checks the resolved `SUBSCRIPTION_REQUIRED` setting before building; Unit and Component do not repeat under that compile condition.
 

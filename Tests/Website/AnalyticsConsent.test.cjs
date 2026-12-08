@@ -1,34 +1,15 @@
 const { before, after, test } = require("node:test");
 const assert = require("node:assert/strict");
-const { resolve, join } = require("node:path");
-const { createRequire } = require("node:module");
-const { chromium } = createRequire(resolve("media/image/package.json"))("playwright");
-
-const build = resolve(process.env.WEBSITE_BUILD || "Build/Website/GA4Review");
-const origin = "https://kuo-chun-ting.github.io";
-const base = "/boundless-translator/";
+const { join } = require("node:path");
+const { chromium, origin, base, openSite: openBrowserSite } = require("./SiteFixture.cjs");
 const stream = "G-ZFRRBDYJFV";
 let browser;
 
 before(async () => { browser = await chromium.launch({ channel: "chrome" }); });
 after(async () => { await browser?.close(); });
 
-// Serve the real Jekyll output from disk. Intercept every request, including the Google tag.
 async function openSite(t, host = origin) {
-  const context = await browser.newContext({ reducedMotion: "reduce" });
-  t.after(() => context.close());
-  const tagLoads = [];
-  await context.route("**/*", async route => {
-    const url = new URL(route.request().url());
-    if (url.origin === "https://www.googletagmanager.com") {
-      tagLoads.push(url.href);
-      return route.fulfill({ contentType: "application/javascript", body: "/* test double */" });
-    }
-    if (url.origin !== host || !url.pathname.startsWith(base)) return route.abort();
-    const file = url.pathname.slice(base.length) + (url.pathname.endsWith("/") ? "index.html" : "");
-    return route.fulfill({ path: join(build, file) });
-  });
-  const page = await context.newPage();
+  const { context, page, tagLoads } = await openBrowserSite(browser, t, { host });
   await page.goto(host + base + "zh-tw/");
   return { context, page, tagLoads };
 }

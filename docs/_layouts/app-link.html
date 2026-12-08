@@ -1,0 +1,19 @@
+{% assign translations = site.pages | where: "kind", page.destination_kind -%}
+{% assign english = translations | where: "lang", "en" | first -%}
+{% assign fallback = english.url | relative_url | append: page.fragment -%}
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="robots" content="noindex">
+  <title>{{ english.title | escape }}</title>
+  {% for translation in translations %}
+  <link rel="alternate" hreflang="{{ translation.lang | escape }}" href="{{ translation.url | relative_url | append: page.fragment | escape }}">
+  {% endfor %}
+  <noscript><meta http-equiv="refresh" content="0;url={{ fallback | escape }}"></noscript>
+  <script src="{{ '/assets/app-link.js' | relative_url }}?v={{ site.time | date: '%s' }}" defer></script>
+</head>
+<body>
+  <a href="{{ fallback | escape }}">Continue to {{ english.title | escape }}</a>
+</body>
+</html>

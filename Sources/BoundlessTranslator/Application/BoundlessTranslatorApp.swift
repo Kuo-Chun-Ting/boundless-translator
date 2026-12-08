@@ -25,7 +25,8 @@ struct BoundlessTranslatorApp: App {
 }
 
 
-private struct MenuBarView: View {
+struct MenuBarView: View {
+    @Environment(\.openURL) private var openURL
     @ObservedObject var interfaceLanguageSettings: InterfaceLanguageSettings
     let onShowPreferences: @MainActor () -> Void
     let onShowSubscription: (@MainActor () -> Void)?
@@ -69,7 +70,7 @@ private struct MenuBarView: View {
     }
 
     private func openSupport() {
-        NSWorkspace.shared.open(
+        openURL(
             WebsiteLink.support.url(
                 languageIdentifier: interfaceLanguageSettings.resolvedLanguageIdentifier
             )

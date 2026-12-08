@@ -2,50 +2,31 @@ import Foundation
 import Testing
 @testable import BoundlessTranslator
 
-@Test
-func test_url_when_interfaceIsHongKongTraditionalChinese_then_opensTraditionalChineseSupport() {
-    // Arrange
-    let link = WebsiteLink.support
-
+@Test(arguments: [
+    (WebsiteLink.setupGuide, "ja", "go/setup/?lang=ja"),
+    (.support, "zh-Hant-HK", "go/support/?lang=zh-Hant-HK"),
+    (.featureDemos, "fr-CA", "go/features/?lang=fr-CA"),
+])
+func test_url_when_openingWebsite_then_passesInterfaceLanguageToFunctionalEntry(
+    link: WebsiteLink, language: String, expected: String
+) {
     // Act
-    let result = link.url(languageIdentifier: "zh-Hant-HK")
+    let url = link.url(languageIdentifier: language)
 
     // Assert
-    #expect(result.absoluteString == "https://kuo-chun-ting.github.io/boundless-translator/zh-tw/support/")
+    #expect(url.absoluteString == "https://kuo-chun-ting.github.io/boundless-translator/" + expected)
 }
 
 @Test
-func test_url_when_interfaceIsSimplifiedChinese_then_opensSimplifiedChineseFeatureDemos() {
+func test_url_when_languageContainsReservedCharacters_then_passesSingleQueryValue() {
     // Arrange
-    let link = WebsiteLink.featureDemos
+    let language = "invalid&lang=en#fragment"
 
     // Act
-    let result = link.url(languageIdentifier: "zh-Hans")
+    let url = WebsiteLink.support.url(languageIdentifier: language)
 
     // Assert
-    #expect(result.absoluteString == "https://kuo-chun-ting.github.io/boundless-translator/zh-cn/#features")
-}
-
-@Test
-func test_url_when_interfaceIsJapanese_then_opensEnglishSetupGuide() {
-    // Arrange
-    let link = WebsiteLink.setupGuide
-
-    // Act
-    let result = link.url(languageIdentifier: "ja")
-
-    // Assert
-    #expect(result.absoluteString == "https://kuo-chun-ting.github.io/boundless-translator/en/setup/")
-}
-
-@Test
-func test_url_when_interfaceIsEnglish_then_opensFeatureDemosOnSiteRoot() {
-    // Arrange
-    let link = WebsiteLink.featureDemos
-
-    // Act
-    let result = link.url(languageIdentifier: "en-GB")
-
-    // Assert
-    #expect(result.absoluteString == "https://kuo-chun-ting.github.io/boundless-translator/#features")
+    let parts = URLComponents(url: url, resolvingAgainstBaseURL: true)
+    #expect(parts?.queryItems == [URLQueryItem(name: "lang", value: language)])
+    #expect(parts?.fragment == nil)
 }

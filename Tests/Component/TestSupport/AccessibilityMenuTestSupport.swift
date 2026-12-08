@@ -36,13 +36,19 @@ struct AccessibilityMenu {
 
 @MainActor
 func findAccessibilityMenus(in view: NSView) async throws -> [AccessibilityMenu] {
+    try await findAccessibilityElements(in: view)
+        .filter { $0.accessibilityRole?() == .popUpButton }
+        .map { AccessibilityMenu(element: $0) }
+}
+
+@MainActor
+func findAccessibilityElements(in view: NSView) async throws -> [AnyObject] {
     _ = AccessibilityTestApplication.application
     try #require(view.window != nil)
     view.layoutSubtreeIfNeeded()
     try await AccessibilityTestApplication.enableAccessibility()
     view.layoutSubtreeIfNeeded()
-    return accessibilityDescendants(view).filter { $0.accessibilityRole?() == .popUpButton }
-        .map { AccessibilityMenu(element: $0) }
+    return accessibilityDescendants(view)
 }
 
 @MainActor
